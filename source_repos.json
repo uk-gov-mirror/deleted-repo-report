@@ -36754,6 +36754,16 @@
     "original_url": "https://github.com/nw-gmsa/Testing.replaced.2026-08-20"
   },
   {
+    "deleted_on": "2026-11-29",
+    "description": "Experiments with Claude",
+    "full_name": "uk-gov-mirror/nw-gmsa.julius",
+    "mirror_name": "nw-gmsa.julius",
+    "mirror_url": "https://github.com/uk-gov-mirror/nw-gmsa.julius",
+    "name": "julius",
+    "org": "nw-gmsa",
+    "original_url": "https://github.com/nw-gmsa/julius"
+  },
+  {
     "deleted_on": "2026-10-24",
     "description": "North West Genomics HL7/IHE Implementation Guide",
     "full_name": "uk-gov-mirror/nw-gmsa.nw-gmsa.github.com.replaced.2026-10-23",
