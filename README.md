@@ -1,7 +1,7 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3633**
-Organisations affected: **97**
+Total deleted repositories: **3721**
+Organisations affected: **98**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
 
@@ -10,14 +10,14 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 427]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
 
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
-| [ONSdigital](https://github.com/ONSdigital) | [**1070**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 87.8% |
+| [ONSdigital](https://github.com/ONSdigital) | [**1071**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 87.9% |
 | [ministryofjustice](https://github.com/ministryofjustice) | [**525**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 25.9% |
 | [nhsdigital](https://github.com/nhsdigital) | [**274**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.1% |
 | [hmrc](https://github.com/hmrc) | [**225**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
@@ -25,6 +25,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
 | [UKHomeOffice](https://github.com/UKHomeOffice) | [**117**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
+| [defra-design](https://github.com/defra-design) | [**86**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 74.1% |
 | [moj-analytical-services](https://github.com/moj-analytical-services) | [**65**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22moj-analytical-services.%22) | 78.3% |
 | [DFE-Digital](https://github.com/DFE-Digital) | [**56**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.0% |
 | [ukwa](https://github.com/ukwa) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukwa.%22) | 46.1% |
@@ -39,7 +40,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [hmcts](https://github.com/hmcts) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmcts.%22) | 1.5% |
 | [nhsd-a2si](https://github.com/nhsd-a2si) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsd-a2si.%22) | 93.8% |
 | [datasciencecampus](https://github.com/datasciencecampus) | [**28**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22datasciencecampus.%22) | 47.5% |
-| [ukforeignoffice](https://github.com/ukforeignoffice) | [**23**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukforeignoffice.%22) | 62.2% |
+| [ukforeignoffice](https://github.com/ukforeignoffice) | [**23**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukforeignoffice.%22) | 63.9% |
 | [nationalarchives](https://github.com/nationalarchives) | [**21**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nationalarchives.%22) | 3.2% |
 | [insolvencyservice](https://github.com/insolvencyservice) | [**17**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22insolvencyservice.%22) | 54.8% |
 | [nhsengland](https://github.com/nhsengland) | [**16**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsengland.%22) | 6.6% |
@@ -65,10 +66,10 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [NHSLeadership](https://github.com/NHSLeadership) | [**4**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHSLeadership.%22) | 14.8% |
 | [alphagov](https://github.com/alphagov) | [**4**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22alphagov.%22) | 0.3% |
 | [nhsbsa-data-analytics](https://github.com/nhsbsa-data-analytics) | [**4**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsbsa-data-analytics.%22) | 9.5% |
+| [nw-gmsa](https://github.com/nw-gmsa) | [**4**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nw-gmsa.%22) | 36.4% |
 | [NHSDigital-ITDev](https://github.com/NHSDigital-ITDev) | [**3**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHSDigital-ITDev.%22) | 100.0% |
 | [cabinetoffice](https://github.com/cabinetoffice) | [**3**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22cabinetoffice.%22) | 2.6% |
 | [nhsuk-archive](https://github.com/nhsuk-archive) | [**3**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsuk-archive.%22) | 1.6% |
-| [nw-gmsa](https://github.com/nw-gmsa) | [**3**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nw-gmsa.%22) | 27.3% |
 | [Birmingham-and-Solihull-ICS](https://github.com/Birmingham-and-Solihull-ICS) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Birmingham-and-Solihull-ICS.%22) | 100.0% |
 | [FoodStandardsAgency](https://github.com/FoodStandardsAgency) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22FoodStandardsAgency.%22) | 18.2% |
 | [GSS-Cogs](https://github.com/GSS-Cogs) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22GSS-Cogs.%22) | 1.0% |
@@ -85,7 +86,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [Crown-Commercial-Service](https://github.com/Crown-Commercial-Service) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Crown-Commercial-Service.%22) | 0.5% |
 | [Defra-Data-Science-Centre-of-Excellence](https://github.com/Defra-Data-Science-Centre-of-Excellence) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Defra-Data-Science-Centre-of-Excellence.%22) | 2.3% |
 | [Defra-pEPR-Modelling-Team](https://github.com/Defra-pEPR-Modelling-Team) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Defra-pEPR-Modelling-Team.%22) | 100.0% |
-| [HistoricEngland](https://github.com/HistoricEngland) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22HistoricEngland.%22) | 4.3% |
+| [HistoricEngland](https://github.com/HistoricEngland) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22HistoricEngland.%22) | 4.2% |
 | [LocalGovDigital](https://github.com/LocalGovDigital) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22LocalGovDigital.%22) | 7.1% |
 | [NHS-Blood-and-Transplant](https://github.com/NHS-Blood-and-Transplant) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHS-Blood-and-Transplant.%22) | 100.0% |
 | [NHS-Wales-CTeS](https://github.com/NHS-Wales-CTeS) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHS-Wales-CTeS.%22) | 100.0% |
@@ -109,16 +110,17 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [govuk-pay](https://github.com/govuk-pay) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22govuk-pay.%22) | 1.1% |
 | [nhs-oa-community](https://github.com/nhs-oa-community) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhs-oa-community.%22) | 3.6% |
 | [nottmhospitals](https://github.com/nottmhospitals) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nottmhospitals.%22) | 11.1% |
-| [oaknational](https://github.com/oaknational) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22oaknational.%22) | 2.9% |
+| [oaknational](https://github.com/oaknational) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22oaknational.%22) | 2.8% |
 | [technologyenhancedlearning](https://github.com/technologyenhancedlearning) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22technologyenhancedlearning.%22) | 1.7% |
 | [ukhsa-flusurvey](https://github.com/ukhsa-flusurvey) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukhsa-flusurvey.%22) | 50.0% |
 | [ukparliament](https://github.com/ukparliament) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 0.6% |
 | [wgdsu](https://github.com/wgdsu) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22wgdsu.%22) | 12.5% |
 
-## [ONSdigital](https://github.com/ONSdigital) (1070)
+## [ONSdigital](https://github.com/ONSdigital) (1071)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`dis-dataset-catalogue-tests`](https://github.com/uk-gov-mirror/ONSdigital.dis-dataset-catalogue-tests) | Smoke tests for the dataset catalogue | 2026-11-30 |
 | [`dp-image-api-client-java`](https://github.com/uk-gov-mirror/ONSdigital.dp-image-api-client-java) | A Java client library for the dp-image-api | 2026-11-27 |
 | [`dp-jwt-verifier-java`](https://github.com/uk-gov-mirror/ONSdigital.dp-jwt-verifier-java) | A Java JSON Web Token (JWT) verification library | 2026-11-27 |
 | [`dp-logging`](https://github.com/uk-gov-mirror/ONSdigital.dp-logging) |  | 2026-11-27 |
@@ -2882,6 +2884,97 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`egar-parent`](https://github.com/uk-gov-mirror/UKHomeOffice.egar-parent) | Parent pom.xml file for project dependencies |  |
 | [`kube-pttg-euro-tlr-enquiry-form`](https://github.com/uk-gov-mirror/UKHomeOffice.kube-pttg-euro-tlr-enquiry-form) | Kube project for pttg-euro-tlr-enquiry-form |  |
 
+## [defra-design](https://github.com/defra-design) (86)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`Defra-Form-Tool-Proto`](https://github.com/uk-gov-mirror/defra-design.Defra-Form-Tool-Proto) |  | 2026-11-30 |
+| [`Defra-outcomes`](https://github.com/uk-gov-mirror/defra-design.Defra-outcomes) | Accessible version of Defra outcomes framework | 2026-11-30 |
+| [`GB-notification-service`](https://github.com/uk-gov-mirror/defra-design.GB-notification-service) |  | 2026-11-30 |
+| [`Prototype-test`](https://github.com/uk-gov-mirror/defra-design.Prototype-test) | Testing the session creation for the prototype kit | 2026-11-30 |
+| [`Water-Quality-Checker`](https://github.com/uk-gov-mirror/defra-design.Water-Quality-Checker) |  | 2026-11-30 |
+| [`admin-responsibility-prototype`](https://github.com/uk-gov-mirror/defra-design.admin-responsibility-prototype) | PLEASE ADD DESCRIPTION | 2026-11-30 |
+| [`ai-patterns`](https://github.com/uk-gov-mirror/defra-design.ai-patterns) | PLEASE PROVIDE A DESCRIPTION | 2026-11-30 |
+| [`applications-and-permissions-prototype`](https://github.com/uk-gov-mirror/defra-design.applications-and-permissions-prototype) |  | 2026-11-30 |
+| [`apps-and-permissions-exotic`](https://github.com/uk-gov-mirror/defra-design.apps-and-permissions-exotic) |  | 2026-11-30 |
+| [`aqie-design-history`](https://github.com/uk-gov-mirror/defra-design.aqie-design-history) |  | 2026-11-30 |
+| [`aqie-prototype`](https://github.com/uk-gov-mirror/defra-design.aqie-prototype) | Prototype for Air Quality and Industrial Emissions | 2026-11-30 |
+| [`batteries-epr-beta`](https://github.com/uk-gov-mirror/defra-design.batteries-epr-beta) | Beta: Batteries EPR private beta prototype, built with the GOV.UK Prototype Kit. | 2026-11-30 |
+| [`batteries-epr-prototype`](https://github.com/uk-gov-mirror/defra-design.batteries-epr-prototype) |  | 2026-11-30 |
+| [`bng-credit-prototype`](https://github.com/uk-gov-mirror/defra-design.bng-credit-prototype) |  | 2026-11-30 |
+| [`btms-prototype`](https://github.com/uk-gov-mirror/defra-design.btms-prototype) |  | 2026-11-30 |
+| [`caseworking-ai-test`](https://github.com/uk-gov-mirror/defra-design.caseworking-ai-test) | A prototype for testing caseworking | 2026-11-30 |
+| [`check-for-flooding`](https://github.com/uk-gov-mirror/defra-design.check-for-flooding) |  | 2026-11-30 |
+| [`check-for-flooding-prototype`](https://github.com/uk-gov-mirror/defra-design.check-for-flooding-prototype) |  | 2026-11-30 |
+| [`check-local-aq`](https://github.com/uk-gov-mirror/defra-design.check-local-aq) | A prototype demonstrating the 'Check local air quality' beta. | 2026-11-30 |
+| [`content-proof-of-concept-prototype`](https://github.com/uk-gov-mirror/defra-design.content-proof-of-concept-prototype) | A POC prototype | 2026-11-30 |
+| [`country-stewardship-higher-tier`](https://github.com/uk-gov-mirror/defra-design.country-stewardship-higher-tier) |  | 2026-11-30 |
+| [`cpr-prototype`](https://github.com/uk-gov-mirror/defra-design.cpr-prototype) | A prototype to test potential solutions for the 3 collection & packaging reforms (CPR). | 2026-11-30 |
+| [`defra-forms-designer-history`](https://github.com/uk-gov-mirror/defra-design.defra-forms-designer-history) |  | 2026-11-30 |
+| [`defra-forms-mvp-prototype`](https://github.com/uk-gov-mirror/defra-design.defra-forms-mvp-prototype) |  | 2026-11-30 |
+| [`defra-frontend`](https://github.com/uk-gov-mirror/defra-design.defra-frontend) |  | 2026-11-30 |
+| [`design-help`](https://github.com/uk-gov-mirror/defra-design.design-help) |  | 2026-11-30 |
+| [`digital-delivery-playbook`](https://github.com/uk-gov-mirror/defra-design.digital-delivery-playbook) |  | 2026-11-30 |
+| [`digital-waste-reporting`](https://github.com/uk-gov-mirror/defra-design.digital-waste-reporting) |  | 2026-11-30 |
+| [`domestic-combustibles`](https://github.com/uk-gov-mirror/defra-design.domestic-combustibles) |  | 2026-11-30 |
+| [`dst-price-list`](https://github.com/uk-gov-mirror/defra-design.dst-price-list) | A prototype for the dst price list | 2026-11-30 |
+| [`dwt-admin-interface`](https://github.com/uk-gov-mirror/defra-design.dwt-admin-interface) | A prototype for digital waste tracking admin interface | 2026-11-30 |
+| [`dwt-regulators`](https://github.com/uk-gov-mirror/defra-design.dwt-regulators) | A Prototype for digital waste tracking regulator journeys | 2026-11-30 |
+| [`dwt-software-providers`](https://github.com/uk-gov-mirror/defra-design.dwt-software-providers) | A prototype for digital waste tracking | 2026-11-30 |
+| [`e-cites-control-prototype`](https://github.com/uk-gov-mirror/defra-design.e-cites-control-prototype) | Border force ecites control prototype  | 2026-11-30 |
+| [`echo-certifier-prototype`](https://github.com/uk-gov-mirror/defra-design.echo-certifier-prototype) | Echo certifier prototype | 2026-11-30 |
+| [`echo-prototype`](https://github.com/uk-gov-mirror/defra-design.echo-prototype) | Echo prototype | 2026-11-30 |
+| [`ehco-prototype`](https://github.com/uk-gov-mirror/defra-design.ehco-prototype) |  | 2026-11-30 |
+| [`extra-filters`](https://github.com/uk-gov-mirror/defra-design.extra-filters) | A npm module for expanding the filters of the prototype kit | 2026-11-30 |
+| [`fcp-animal-health`](https://github.com/uk-gov-mirror/defra-design.fcp-animal-health) |  | 2026-11-30 |
+| [`fcp-combined-offer`](https://github.com/uk-gov-mirror/defra-design.fcp-combined-offer) |  | 2026-11-30 |
+| [`fcp-future-grants`](https://github.com/uk-gov-mirror/defra-design.fcp-future-grants) |  | 2026-11-30 |
+| [`fcp-future-rps`](https://github.com/uk-gov-mirror/defra-design.fcp-future-rps) | Prototype for design and research experiments for Future RPS | 2026-11-30 |
+| [`fcp-grants-casework`](https://github.com/uk-gov-mirror/defra-design.fcp-grants-casework) |  | 2026-11-30 |
+| [`fcp-grants-patterns`](https://github.com/uk-gov-mirror/defra-design.fcp-grants-patterns) | Reusable patterns for grants | 2026-11-30 |
+| [`fcp-one-off-grants`](https://github.com/uk-gov-mirror/defra-design.fcp-one-off-grants) |  | 2026-11-30 |
+| [`fcp-payment-docs`](https://github.com/uk-gov-mirror/defra-design.fcp-payment-docs) |  | 2026-11-30 |
+| [`ff-ss`](https://github.com/uk-gov-mirror/defra-design.ff-ss) |  | 2026-11-30 |
+| [`find-prototype`](https://github.com/uk-gov-mirror/defra-design.find-prototype) |  | 2026-11-30 |
+| [`flood-map-for-planning-2`](https://github.com/uk-gov-mirror/defra-design.flood-map-for-planning-2) |  | 2026-11-30 |
+| [`forms-prototype`](https://github.com/uk-gov-mirror/defra-design.forms-prototype) | Prototype for Defra Forms | 2026-11-30 |
+| [`get-air-pollution-data-prototype`](https://github.com/uk-gov-mirror/defra-design.get-air-pollution-data-prototype) |  | 2026-11-30 |
+| [`ipaffs-prototype`](https://github.com/uk-gov-mirror/defra-design.ipaffs-prototype) |  | 2026-11-30 |
+| [`livestock-evolution`](https://github.com/uk-gov-mirror/defra-design.livestock-evolution) | A prototype for managing livestock | 2026-11-30 |
+| [`livestock-traceability`](https://github.com/uk-gov-mirror/defra-design.livestock-traceability) |  | 2026-11-30 |
+| [`manage-water-abstraction-prototype`](https://github.com/uk-gov-mirror/defra-design.manage-water-abstraction-prototype) | A prototype for the manage water abstraction licence service | 2026-11-30 |
+| [`manage-your-packaging-waste-responsibilities-prototype`](https://github.com/uk-gov-mirror/defra-design.manage-your-packaging-waste-responsibilities-prototype) | A prototype for the Manage your package waste responsibilities | 2026-11-30 |
+| [`marine-licensing-prototype`](https://github.com/uk-gov-mirror/defra-design.marine-licensing-prototype) |  | 2026-11-30 |
+| [`ne-landscape-recovery-data`](https://github.com/uk-gov-mirror/defra-design.ne-landscape-recovery-data) |  | 2026-11-30 |
+| [`new-cites-prototype`](https://github.com/uk-gov-mirror/defra-design.new-cites-prototype) |  | 2026-11-30 |
+| [`notification-service-prototype`](https://github.com/uk-gov-mirror/defra-design.notification-service-prototype) | Notification service for new EU regs and rest of world for Plants and animals | 2026-11-30 |
+| [`nutrient-management`](https://github.com/uk-gov-mirror/defra-design.nutrient-management) |  | 2026-11-30 |
+| [`official-controls-prototype`](https://github.com/uk-gov-mirror/defra-design.official-controls-prototype) | official-controls-prototype | 2026-11-30 |
+| [`pathway-rr-prototype`](https://github.com/uk-gov-mirror/defra-design.pathway-rr-prototype) | Prototype service on how plant health pests enter UK | 2026-11-30 |
+| [`plant-exports-prototype`](https://github.com/uk-gov-mirror/defra-design.plant-exports-prototype) | Plant exports prototype | 2026-11-30 |
+| [`plant-health-risk-register-prototype`](https://github.com/uk-gov-mirror/defra-design.plant-health-risk-register-prototype) |  | 2026-11-30 |
+| [`preview-content`](https://github.com/uk-gov-mirror/defra-design.preview-content) |  | 2026-11-30 |
+| [`prn-design-history`](https://github.com/uk-gov-mirror/defra-design.prn-design-history) | Documenting the design decisions made during alpha for Packing Recovery Notes | 2026-11-30 |
+| [`prtr-prototype`](https://github.com/uk-gov-mirror/defra-design.prtr-prototype) | Pollutant Release and Transfer Register Prototype | 2026-11-30 |
+| [`qualtrics-theme`](https://github.com/uk-gov-mirror/defra-design.qualtrics-theme) | An accessible theme for Qualtrics | 2026-11-30 |
+| [`rcr-prototype`](https://github.com/uk-gov-mirror/defra-design.rcr-prototype) |  | 2026-11-30 |
+| [`reex-applications-prototype`](https://github.com/uk-gov-mirror/defra-design.reex-applications-prototype) |  | 2026-11-30 |
+| [`reex-regulator-prototype`](https://github.com/uk-gov-mirror/defra-design.reex-regulator-prototype) |  | 2026-11-30 |
+| [`report-dead-wild-birds-prototype`](https://github.com/uk-gov-mirror/defra-design.report-dead-wild-birds-prototype) | A prototype for the report a dead wild bird service | 2026-11-30 |
+| [`rpa-mapping-improvements`](https://github.com/uk-gov-mirror/defra-design.rpa-mapping-improvements) |  | 2026-11-30 |
+| [`rpd-prototype`](https://github.com/uk-gov-mirror/defra-design.rpd-prototype) |  | 2026-11-30 |
+| [`service-refresh-assets`](https://github.com/uk-gov-mirror/defra-design.service-refresh-assets) | Resource for sharing production ready content and front end assets | 2026-11-30 |
+| [`sfi-22`](https://github.com/uk-gov-mirror/defra-design.sfi-22) |  | 2026-11-30 |
+| [`snippets`](https://github.com/uk-gov-mirror/defra-design.snippets) | A place for Defra design team to store and share useful code snippets for use in prototypes etc  | 2026-11-30 |
+| [`sustainable-development-prototype`](https://github.com/uk-gov-mirror/defra-design.sustainable-development-prototype) |  | 2026-11-30 |
+| [`trade-paper-prototype`](https://github.com/uk-gov-mirror/defra-design.trade-paper-prototype) |  | 2026-11-30 |
+| [`ucd-roadmap`](https://github.com/uk-gov-mirror/defra-design.ucd-roadmap) |  | 2026-11-30 |
+| [`user-flows`](https://github.com/uk-gov-mirror/defra-design.user-flows) | User flows for the Flood Map for Planning service | 2026-11-30 |
+| [`vet-gateway-guidance`](https://github.com/uk-gov-mirror/defra-design.vet-gateway-guidance) |  | 2026-11-30 |
+| [`water-availability-prototype`](https://github.com/uk-gov-mirror/defra-design.water-availability-prototype) | a prototype to support the creation of a service to help find water availability information | 2026-11-30 |
+| [`wrls-prototype`](https://github.com/uk-gov-mirror/defra-design.wrls-prototype) | Prototype for the Water Resources Licensing Service | 2026-11-30 |
+| [`wrls-versions`](https://github.com/uk-gov-mirror/defra-design.wrls-versions) | A prototype intended for clickable testing to explore having history + version with a new side-nav but using the old/existing layouts for the content of licence pages | 2026-11-30 |
+
 ## [moj-analytical-services](https://github.com/moj-analytical-services) (65)
 
 | Repository | Description | Deleted On |
@@ -3920,6 +4013,15 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`dependence-forming-medicines`](https://github.com/uk-gov-mirror/nhsbsa-data-analytics.dependence-forming-medicines) |  | 2026-05-08* |
 | [`medicines-used-in-mental-health`](https://github.com/uk-gov-mirror/nhsbsa-data-analytics.medicines-used-in-mental-health) |  | 2026-05-08* |
 
+## [nw-gmsa](https://github.com/nw-gmsa) (4)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`Testing`](https://github.com/uk-gov-mirror/nw-gmsa.Testing) |  | 2026-11-30 |
+| [`julius`](https://github.com/uk-gov-mirror/nw-gmsa.julius) | Experiments with Claude | 2026-11-29 |
+| [`nw-gmsa.github.com.replaced.2026-10-23`](https://github.com/uk-gov-mirror/nw-gmsa.nw-gmsa.github.com.replaced.2026-10-23) | North West Genomics HL7/IHE Implementation Guide | 2026-10-24 |
+| [`Testing.replaced.2026-08-20`](https://github.com/uk-gov-mirror/nw-gmsa.Testing.replaced.2026-08-20) |  | 2026-08-21 |
+
 ## [NHSDigital-ITDev](https://github.com/NHSDigital-ITDev) (3)
 
 | Repository | Description | Deleted On |
@@ -3943,14 +4045,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`nhsuk-homepage-exploration`](https://github.com/uk-gov-mirror/nhsuk-archive.nhsuk-homepage-exploration) |  | 2026-09-23 |
 | [`nhsuk-homepage-exploration2`](https://github.com/uk-gov-mirror/nhsuk-archive.nhsuk-homepage-exploration2) |  | 2026-09-23 |
 | [`nhs-notify-prototype.replaced.2026-09-02`](https://github.com/uk-gov-mirror/nhsuk-archive.nhs-notify-prototype.replaced.2026-09-02) | A prototype to test design assumptions for the NHS Notify service. | 2026-09-03 |
-
-## [nw-gmsa](https://github.com/nw-gmsa) (3)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`julius`](https://github.com/uk-gov-mirror/nw-gmsa.julius) | Experiments with Claude | 2026-11-29 |
-| [`nw-gmsa.github.com.replaced.2026-10-23`](https://github.com/uk-gov-mirror/nw-gmsa.nw-gmsa.github.com.replaced.2026-10-23) | North West Genomics HL7/IHE Implementation Guide | 2026-10-24 |
-| [`Testing.replaced.2026-08-20`](https://github.com/uk-gov-mirror/nw-gmsa.Testing.replaced.2026-08-20) |  | 2026-08-21 |
 
 ## [Birmingham-and-Solihull-ICS](https://github.com/Birmingham-and-Solihull-ICS) (2)
 

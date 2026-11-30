@@ -5177,6 +5177,16 @@
     "original_url": "https://github.com/ONSdigital/dis-data-admin-ui"
   },
   {
+    "deleted_on": "2026-11-30",
+    "description": "Smoke tests for the dataset catalogue",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-dataset-catalogue-tests",
+    "mirror_name": "ONSdigital.dis-dataset-catalogue-tests",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-dataset-catalogue-tests",
+    "name": "dis-dataset-catalogue-tests",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-dataset-catalogue-tests"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": null,
     "full_name": "uk-gov-mirror/ONSdigital.dis-django-behave-spike",
@@ -18103,6 +18113,866 @@
     "name": "CPA_Rulesets_POC_test2",
     "org": "defencedigital",
     "original_url": "https://github.com/defencedigital/CPA_Rulesets_POC_test2"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.Defra-Form-Tool-Proto",
+    "mirror_name": "defra-design.Defra-Form-Tool-Proto",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.Defra-Form-Tool-Proto",
+    "name": "Defra-Form-Tool-Proto",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/Defra-Form-Tool-Proto"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Accessible version of Defra outcomes framework",
+    "full_name": "uk-gov-mirror/defra-design.Defra-outcomes",
+    "mirror_name": "defra-design.Defra-outcomes",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.Defra-outcomes",
+    "name": "Defra-outcomes",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/Defra-outcomes"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.GB-notification-service",
+    "mirror_name": "defra-design.GB-notification-service",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.GB-notification-service",
+    "name": "GB-notification-service",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/GB-notification-service"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Testing the session creation for the prototype kit",
+    "full_name": "uk-gov-mirror/defra-design.Prototype-test",
+    "mirror_name": "defra-design.Prototype-test",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.Prototype-test",
+    "name": "Prototype-test",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/Prototype-test"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.Water-Quality-Checker",
+    "mirror_name": "defra-design.Water-Quality-Checker",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.Water-Quality-Checker",
+    "name": "Water-Quality-Checker",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/Water-Quality-Checker"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "PLEASE ADD DESCRIPTION",
+    "full_name": "uk-gov-mirror/defra-design.admin-responsibility-prototype",
+    "mirror_name": "defra-design.admin-responsibility-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.admin-responsibility-prototype",
+    "name": "admin-responsibility-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/admin-responsibility-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "PLEASE PROVIDE A DESCRIPTION",
+    "full_name": "uk-gov-mirror/defra-design.ai-patterns",
+    "mirror_name": "defra-design.ai-patterns",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ai-patterns",
+    "name": "ai-patterns",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ai-patterns"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.applications-and-permissions-prototype",
+    "mirror_name": "defra-design.applications-and-permissions-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.applications-and-permissions-prototype",
+    "name": "applications-and-permissions-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/applications-and-permissions-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.apps-and-permissions-exotic",
+    "mirror_name": "defra-design.apps-and-permissions-exotic",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.apps-and-permissions-exotic",
+    "name": "apps-and-permissions-exotic",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/apps-and-permissions-exotic"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.aqie-design-history",
+    "mirror_name": "defra-design.aqie-design-history",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.aqie-design-history",
+    "name": "aqie-design-history",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/aqie-design-history"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Prototype for Air Quality and Industrial Emissions",
+    "full_name": "uk-gov-mirror/defra-design.aqie-prototype",
+    "mirror_name": "defra-design.aqie-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.aqie-prototype",
+    "name": "aqie-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/aqie-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Beta: Batteries EPR private beta prototype, built with the GOV.UK Prototype Kit.",
+    "full_name": "uk-gov-mirror/defra-design.batteries-epr-beta",
+    "mirror_name": "defra-design.batteries-epr-beta",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.batteries-epr-beta",
+    "name": "batteries-epr-beta",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/batteries-epr-beta"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.batteries-epr-prototype",
+    "mirror_name": "defra-design.batteries-epr-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.batteries-epr-prototype",
+    "name": "batteries-epr-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/batteries-epr-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.bng-credit-prototype",
+    "mirror_name": "defra-design.bng-credit-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.bng-credit-prototype",
+    "name": "bng-credit-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/bng-credit-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.btms-prototype",
+    "mirror_name": "defra-design.btms-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.btms-prototype",
+    "name": "btms-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/btms-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for testing caseworking",
+    "full_name": "uk-gov-mirror/defra-design.caseworking-ai-test",
+    "mirror_name": "defra-design.caseworking-ai-test",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.caseworking-ai-test",
+    "name": "caseworking-ai-test",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/caseworking-ai-test"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.check-for-flooding",
+    "mirror_name": "defra-design.check-for-flooding",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.check-for-flooding",
+    "name": "check-for-flooding",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/check-for-flooding"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.check-for-flooding-prototype",
+    "mirror_name": "defra-design.check-for-flooding-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.check-for-flooding-prototype",
+    "name": "check-for-flooding-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/check-for-flooding-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype demonstrating the 'Check local air quality' beta.",
+    "full_name": "uk-gov-mirror/defra-design.check-local-aq",
+    "mirror_name": "defra-design.check-local-aq",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.check-local-aq",
+    "name": "check-local-aq",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/check-local-aq"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A POC prototype",
+    "full_name": "uk-gov-mirror/defra-design.content-proof-of-concept-prototype",
+    "mirror_name": "defra-design.content-proof-of-concept-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.content-proof-of-concept-prototype",
+    "name": "content-proof-of-concept-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/content-proof-of-concept-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.country-stewardship-higher-tier",
+    "mirror_name": "defra-design.country-stewardship-higher-tier",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.country-stewardship-higher-tier",
+    "name": "country-stewardship-higher-tier",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/country-stewardship-higher-tier"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype to test potential solutions for the 3 collection & packaging reforms (CPR).",
+    "full_name": "uk-gov-mirror/defra-design.cpr-prototype",
+    "mirror_name": "defra-design.cpr-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.cpr-prototype",
+    "name": "cpr-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/cpr-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.defra-forms-designer-history",
+    "mirror_name": "defra-design.defra-forms-designer-history",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.defra-forms-designer-history",
+    "name": "defra-forms-designer-history",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/defra-forms-designer-history"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.defra-forms-mvp-prototype",
+    "mirror_name": "defra-design.defra-forms-mvp-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.defra-forms-mvp-prototype",
+    "name": "defra-forms-mvp-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/defra-forms-mvp-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.defra-frontend",
+    "mirror_name": "defra-design.defra-frontend",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.defra-frontend",
+    "name": "defra-frontend",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/defra-frontend"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.design-help",
+    "mirror_name": "defra-design.design-help",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.design-help",
+    "name": "design-help",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/design-help"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.digital-delivery-playbook",
+    "mirror_name": "defra-design.digital-delivery-playbook",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.digital-delivery-playbook",
+    "name": "digital-delivery-playbook",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/digital-delivery-playbook"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.digital-waste-reporting",
+    "mirror_name": "defra-design.digital-waste-reporting",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.digital-waste-reporting",
+    "name": "digital-waste-reporting",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/digital-waste-reporting"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.domestic-combustibles",
+    "mirror_name": "defra-design.domestic-combustibles",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.domestic-combustibles",
+    "name": "domestic-combustibles",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/domestic-combustibles"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for the dst price list",
+    "full_name": "uk-gov-mirror/defra-design.dst-price-list",
+    "mirror_name": "defra-design.dst-price-list",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.dst-price-list",
+    "name": "dst-price-list",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/dst-price-list"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for digital waste tracking admin interface",
+    "full_name": "uk-gov-mirror/defra-design.dwt-admin-interface",
+    "mirror_name": "defra-design.dwt-admin-interface",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.dwt-admin-interface",
+    "name": "dwt-admin-interface",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/dwt-admin-interface"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A Prototype for digital waste tracking regulator journeys",
+    "full_name": "uk-gov-mirror/defra-design.dwt-regulators",
+    "mirror_name": "defra-design.dwt-regulators",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.dwt-regulators",
+    "name": "dwt-regulators",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/dwt-regulators"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for digital waste tracking",
+    "full_name": "uk-gov-mirror/defra-design.dwt-software-providers",
+    "mirror_name": "defra-design.dwt-software-providers",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.dwt-software-providers",
+    "name": "dwt-software-providers",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/dwt-software-providers"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Border force ecites control prototype ",
+    "full_name": "uk-gov-mirror/defra-design.e-cites-control-prototype",
+    "mirror_name": "defra-design.e-cites-control-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.e-cites-control-prototype",
+    "name": "e-cites-control-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/e-cites-control-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Echo certifier prototype",
+    "full_name": "uk-gov-mirror/defra-design.echo-certifier-prototype",
+    "mirror_name": "defra-design.echo-certifier-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.echo-certifier-prototype",
+    "name": "echo-certifier-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/echo-certifier-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Echo prototype",
+    "full_name": "uk-gov-mirror/defra-design.echo-prototype",
+    "mirror_name": "defra-design.echo-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.echo-prototype",
+    "name": "echo-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/echo-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ehco-prototype",
+    "mirror_name": "defra-design.ehco-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ehco-prototype",
+    "name": "ehco-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ehco-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A npm module for expanding the filters of the prototype kit",
+    "full_name": "uk-gov-mirror/defra-design.extra-filters",
+    "mirror_name": "defra-design.extra-filters",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.extra-filters",
+    "name": "extra-filters",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/extra-filters"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fcp-animal-health",
+    "mirror_name": "defra-design.fcp-animal-health",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-animal-health",
+    "name": "fcp-animal-health",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-animal-health"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fcp-combined-offer",
+    "mirror_name": "defra-design.fcp-combined-offer",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-combined-offer",
+    "name": "fcp-combined-offer",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-combined-offer"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fcp-future-grants",
+    "mirror_name": "defra-design.fcp-future-grants",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-future-grants",
+    "name": "fcp-future-grants",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-future-grants"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Prototype for design and research experiments for Future RPS",
+    "full_name": "uk-gov-mirror/defra-design.fcp-future-rps",
+    "mirror_name": "defra-design.fcp-future-rps",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-future-rps",
+    "name": "fcp-future-rps",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-future-rps"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fcp-grants-casework",
+    "mirror_name": "defra-design.fcp-grants-casework",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-grants-casework",
+    "name": "fcp-grants-casework",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-grants-casework"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Reusable patterns for grants",
+    "full_name": "uk-gov-mirror/defra-design.fcp-grants-patterns",
+    "mirror_name": "defra-design.fcp-grants-patterns",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-grants-patterns",
+    "name": "fcp-grants-patterns",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-grants-patterns"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fcp-one-off-grants",
+    "mirror_name": "defra-design.fcp-one-off-grants",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-one-off-grants",
+    "name": "fcp-one-off-grants",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-one-off-grants"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fcp-payment-docs",
+    "mirror_name": "defra-design.fcp-payment-docs",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fcp-payment-docs",
+    "name": "fcp-payment-docs",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fcp-payment-docs"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ff-ss",
+    "mirror_name": "defra-design.ff-ss",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ff-ss",
+    "name": "ff-ss",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ff-ss"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.find-prototype",
+    "mirror_name": "defra-design.find-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.find-prototype",
+    "name": "find-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/find-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.flood-map-for-planning-2",
+    "mirror_name": "defra-design.flood-map-for-planning-2",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.flood-map-for-planning-2",
+    "name": "flood-map-for-planning-2",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/flood-map-for-planning-2"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Prototype for Defra Forms",
+    "full_name": "uk-gov-mirror/defra-design.forms-prototype",
+    "mirror_name": "defra-design.forms-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.forms-prototype",
+    "name": "forms-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/forms-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.get-air-pollution-data-prototype",
+    "mirror_name": "defra-design.get-air-pollution-data-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.get-air-pollution-data-prototype",
+    "name": "get-air-pollution-data-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/get-air-pollution-data-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ipaffs-prototype",
+    "mirror_name": "defra-design.ipaffs-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ipaffs-prototype",
+    "name": "ipaffs-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ipaffs-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for managing livestock",
+    "full_name": "uk-gov-mirror/defra-design.livestock-evolution",
+    "mirror_name": "defra-design.livestock-evolution",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.livestock-evolution",
+    "name": "livestock-evolution",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/livestock-evolution"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.livestock-traceability",
+    "mirror_name": "defra-design.livestock-traceability",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.livestock-traceability",
+    "name": "livestock-traceability",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/livestock-traceability"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for the manage water abstraction licence service",
+    "full_name": "uk-gov-mirror/defra-design.manage-water-abstraction-prototype",
+    "mirror_name": "defra-design.manage-water-abstraction-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.manage-water-abstraction-prototype",
+    "name": "manage-water-abstraction-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/manage-water-abstraction-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for the Manage your package waste responsibilities",
+    "full_name": "uk-gov-mirror/defra-design.manage-your-packaging-waste-responsibilities-prototype",
+    "mirror_name": "defra-design.manage-your-packaging-waste-responsibilities-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.manage-your-packaging-waste-responsibilities-prototype",
+    "name": "manage-your-packaging-waste-responsibilities-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/manage-your-packaging-waste-responsibilities-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.marine-licensing-prototype",
+    "mirror_name": "defra-design.marine-licensing-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.marine-licensing-prototype",
+    "name": "marine-licensing-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/marine-licensing-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ne-landscape-recovery-data",
+    "mirror_name": "defra-design.ne-landscape-recovery-data",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ne-landscape-recovery-data",
+    "name": "ne-landscape-recovery-data",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ne-landscape-recovery-data"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.new-cites-prototype",
+    "mirror_name": "defra-design.new-cites-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.new-cites-prototype",
+    "name": "new-cites-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/new-cites-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Notification service for new EU regs and rest of world for Plants and animals",
+    "full_name": "uk-gov-mirror/defra-design.notification-service-prototype",
+    "mirror_name": "defra-design.notification-service-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.notification-service-prototype",
+    "name": "notification-service-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/notification-service-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.nutrient-management",
+    "mirror_name": "defra-design.nutrient-management",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.nutrient-management",
+    "name": "nutrient-management",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/nutrient-management"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "official-controls-prototype",
+    "full_name": "uk-gov-mirror/defra-design.official-controls-prototype",
+    "mirror_name": "defra-design.official-controls-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.official-controls-prototype",
+    "name": "official-controls-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/official-controls-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Prototype service on how plant health pests enter UK",
+    "full_name": "uk-gov-mirror/defra-design.pathway-rr-prototype",
+    "mirror_name": "defra-design.pathway-rr-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.pathway-rr-prototype",
+    "name": "pathway-rr-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/pathway-rr-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Plant exports prototype",
+    "full_name": "uk-gov-mirror/defra-design.plant-exports-prototype",
+    "mirror_name": "defra-design.plant-exports-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.plant-exports-prototype",
+    "name": "plant-exports-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/plant-exports-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.plant-health-risk-register-prototype",
+    "mirror_name": "defra-design.plant-health-risk-register-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.plant-health-risk-register-prototype",
+    "name": "plant-health-risk-register-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/plant-health-risk-register-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.preview-content",
+    "mirror_name": "defra-design.preview-content",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.preview-content",
+    "name": "preview-content",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/preview-content"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Documenting the design decisions made during alpha for Packing Recovery Notes",
+    "full_name": "uk-gov-mirror/defra-design.prn-design-history",
+    "mirror_name": "defra-design.prn-design-history",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.prn-design-history",
+    "name": "prn-design-history",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/prn-design-history"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Pollutant Release and Transfer Register Prototype",
+    "full_name": "uk-gov-mirror/defra-design.prtr-prototype",
+    "mirror_name": "defra-design.prtr-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.prtr-prototype",
+    "name": "prtr-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/prtr-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "An accessible theme for Qualtrics",
+    "full_name": "uk-gov-mirror/defra-design.qualtrics-theme",
+    "mirror_name": "defra-design.qualtrics-theme",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.qualtrics-theme",
+    "name": "qualtrics-theme",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/qualtrics-theme"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.rcr-prototype",
+    "mirror_name": "defra-design.rcr-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.rcr-prototype",
+    "name": "rcr-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/rcr-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.reex-applications-prototype",
+    "mirror_name": "defra-design.reex-applications-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.reex-applications-prototype",
+    "name": "reex-applications-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/reex-applications-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.reex-regulator-prototype",
+    "mirror_name": "defra-design.reex-regulator-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.reex-regulator-prototype",
+    "name": "reex-regulator-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/reex-regulator-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype for the report a dead wild bird service",
+    "full_name": "uk-gov-mirror/defra-design.report-dead-wild-birds-prototype",
+    "mirror_name": "defra-design.report-dead-wild-birds-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.report-dead-wild-birds-prototype",
+    "name": "report-dead-wild-birds-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/report-dead-wild-birds-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.rpa-mapping-improvements",
+    "mirror_name": "defra-design.rpa-mapping-improvements",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.rpa-mapping-improvements",
+    "name": "rpa-mapping-improvements",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/rpa-mapping-improvements"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.rpd-prototype",
+    "mirror_name": "defra-design.rpd-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.rpd-prototype",
+    "name": "rpd-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/rpd-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Resource for sharing production ready content and front end assets",
+    "full_name": "uk-gov-mirror/defra-design.service-refresh-assets",
+    "mirror_name": "defra-design.service-refresh-assets",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.service-refresh-assets",
+    "name": "service-refresh-assets",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/service-refresh-assets"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.sfi-22",
+    "mirror_name": "defra-design.sfi-22",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.sfi-22",
+    "name": "sfi-22",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/sfi-22"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A place for Defra design team to store and share useful code snippets for use in prototypes etc ",
+    "full_name": "uk-gov-mirror/defra-design.snippets",
+    "mirror_name": "defra-design.snippets",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.snippets",
+    "name": "snippets",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/snippets"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.sustainable-development-prototype",
+    "mirror_name": "defra-design.sustainable-development-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.sustainable-development-prototype",
+    "name": "sustainable-development-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/sustainable-development-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.trade-paper-prototype",
+    "mirror_name": "defra-design.trade-paper-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.trade-paper-prototype",
+    "name": "trade-paper-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/trade-paper-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ucd-roadmap",
+    "mirror_name": "defra-design.ucd-roadmap",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ucd-roadmap",
+    "name": "ucd-roadmap",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ucd-roadmap"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "User flows for the Flood Map for Planning service",
+    "full_name": "uk-gov-mirror/defra-design.user-flows",
+    "mirror_name": "defra-design.user-flows",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.user-flows",
+    "name": "user-flows",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/user-flows"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.vet-gateway-guidance",
+    "mirror_name": "defra-design.vet-gateway-guidance",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.vet-gateway-guidance",
+    "name": "vet-gateway-guidance",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/vet-gateway-guidance"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "a prototype to support the creation of a service to help find water availability information",
+    "full_name": "uk-gov-mirror/defra-design.water-availability-prototype",
+    "mirror_name": "defra-design.water-availability-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.water-availability-prototype",
+    "name": "water-availability-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/water-availability-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "Prototype for the Water Resources Licensing Service",
+    "full_name": "uk-gov-mirror/defra-design.wrls-prototype",
+    "mirror_name": "defra-design.wrls-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.wrls-prototype",
+    "name": "wrls-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/wrls-prototype"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": "A prototype intended for clickable testing to explore having history + version with a new side-nav but using the old/existing layouts for the content of licence pages",
+    "full_name": "uk-gov-mirror/defra-design.wrls-versions",
+    "mirror_name": "defra-design.wrls-versions",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.wrls-versions",
+    "name": "wrls-versions",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/wrls-versions"
   },
   {
     "deleted_on": "2026-11-19",
@@ -36742,6 +37612,16 @@
     "name": "sqlMiner",
     "org": "nottmhospitals",
     "original_url": "https://github.com/nottmhospitals/sqlMiner"
+  },
+  {
+    "deleted_on": "2026-11-30",
+    "description": null,
+    "full_name": "uk-gov-mirror/nw-gmsa.Testing",
+    "mirror_name": "nw-gmsa.Testing",
+    "mirror_url": "https://github.com/uk-gov-mirror/nw-gmsa.Testing",
+    "name": "Testing",
+    "org": "nw-gmsa",
+    "original_url": "https://github.com/nw-gmsa/Testing"
   },
   {
     "deleted_on": "2026-08-21",
