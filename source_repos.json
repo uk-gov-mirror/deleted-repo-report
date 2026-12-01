@@ -153,6 +153,16 @@
     "original_url": "https://github.com/Birmingham-and-Solihull-ICS/ai_agent_basic"
   },
   {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/CPS-Innovation..github",
+    "mirror_name": "CPS-Innovation..github",
+    "mirror_url": "https://github.com/uk-gov-mirror/CPS-Innovation..github",
+    "name": ".github",
+    "org": "CPS-Innovation",
+    "original_url": "https://github.com/CPS-Innovation/.github"
+  },
+  {
     "deleted_on": "2026-10-16",
     "description": "Prototypes for AI tests",
     "full_name": "uk-gov-mirror/CPS-Innovation.AI-prototype",
@@ -353,6 +363,16 @@
     "name": "Template-Repo-Infrastructure-Terraform",
     "org": "CPS-Innovation",
     "original_url": "https://github.com/CPS-Innovation/Template-Repo-Infrastructure-Terraform"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/CPS-Innovation.advocate-panel-application",
+    "mirror_name": "CPS-Innovation.advocate-panel-application",
+    "mirror_url": "https://github.com/uk-gov-mirror/CPS-Innovation.advocate-panel-application",
+    "name": "advocate-panel-application",
+    "org": "CPS-Innovation",
+    "original_url": "https://github.com/CPS-Innovation/advocate-panel-application"
   },
   {
     "deleted_on": "2026-11-27",
@@ -1348,6 +1368,16 @@
     "name": "prototypes.replaced.2026-09-03",
     "org": "GSS-Cogs",
     "original_url": "https://github.com/GSS-Cogs/prototypes.replaced.2026-09-03"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/HO-CTO.gitlab-middleman",
+    "mirror_name": "HO-CTO.gitlab-middleman",
+    "mirror_url": "https://github.com/uk-gov-mirror/HO-CTO.gitlab-middleman",
+    "name": "gitlab-middleman",
+    "org": "HO-CTO",
+    "original_url": "https://github.com/HO-CTO/gitlab-middleman"
   },
   {
     "deleted_on": "2026-10-09",
@@ -5397,6 +5427,16 @@
     "original_url": "https://github.com/ONSdigital/dp-api-audit-spike"
   },
   {
+    "deleted_on": "2026-12-01",
+    "description": "A collection of api clients written in go and used for the ONS website",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-api-clients-go",
+    "mirror_name": "ONSdigital.dp-api-clients-go",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-api-clients-go",
+    "name": "dp-api-clients-go",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-api-clients-go"
+  },
+  {
     "deleted_on": "2026-11-25",
     "description": "Routes API requests to set services, with additional header tags",
     "full_name": "uk-gov-mirror/ONSdigital.dp-api-router",
@@ -6471,6 +6511,16 @@
     "name": "dp-frontend-articles-controller",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dp-frontend-articles-controller"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "Helps you cache data for dp-renderer in your frontends.  ",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-frontend-cache-helper",
+    "mirror_name": "ONSdigital.dp-frontend-cache-helper",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-frontend-cache-helper",
+    "name": "dp-frontend-cache-helper",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-frontend-cache-helper"
   },
   {
     "deleted_on": "2026-10-23",
@@ -18585,6 +18635,46 @@
     "original_url": "https://github.com/defra-design/ff-ss"
   },
   {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ffc-advice",
+    "mirror_name": "defra-design.ffc-advice",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ffc-advice",
+    "name": "ffc-advice",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ffc-advice"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ffc-ahwr-prototype",
+    "mirror_name": "defra-design.ffc-ahwr-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ffc-ahwr-prototype",
+    "name": "ffc-ahwr-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ffc-ahwr-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.ffc-regulation-and-enforcement-prototype",
+    "mirror_name": "defra-design.ffc-regulation-and-enforcement-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ffc-regulation-and-enforcement-prototype",
+    "name": "ffc-regulation-and-enforcement-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ffc-regulation-and-enforcement-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "Design history to show all the decisions made on the FIND project",
+    "full_name": "uk-gov-mirror/defra-design.find-design-history",
+    "mirror_name": "defra-design.find-design-history",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.find-design-history",
+    "name": "find-design-history",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/find-design-history"
+  },
+  {
     "deleted_on": "2026-11-30",
     "description": null,
     "full_name": "uk-gov-mirror/defra-design.find-prototype",
@@ -18593,6 +18683,16 @@
     "name": "find-prototype",
     "org": "defra-design",
     "original_url": "https://github.com/defra-design/find-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fish-prototype",
+    "mirror_name": "defra-design.fish-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fish-prototype",
+    "name": "fish-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fish-prototype"
   },
   {
     "deleted_on": "2026-11-30",
@@ -18605,6 +18705,26 @@
     "original_url": "https://github.com/defra-design/flood-map-for-planning-2"
   },
   {
+    "deleted_on": "2026-12-01",
+    "description": "Design history for flood map for planning",
+    "full_name": "uk-gov-mirror/defra-design.flood-map-for-planning-design-history",
+    "mirror_name": "defra-design.flood-map-for-planning-design-history",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.flood-map-for-planning-design-history",
+    "name": "flood-map-for-planning-design-history",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/flood-map-for-planning-design-history"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.flood-risk-map",
+    "mirror_name": "defra-design.flood-risk-map",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.flood-risk-map",
+    "name": "flood-risk-map",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/flood-risk-map"
+  },
+  {
     "deleted_on": "2026-11-30",
     "description": "Prototype for Defra Forms",
     "full_name": "uk-gov-mirror/defra-design.forms-prototype",
@@ -18613,6 +18733,16 @@
     "name": "forms-prototype",
     "org": "defra-design",
     "original_url": "https://github.com/defra-design/forms-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.fps-prototype",
+    "mirror_name": "defra-design.fps-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.fps-prototype",
+    "name": "fps-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/fps-prototype"
   },
   {
     "deleted_on": "2026-11-30",
@@ -18625,6 +18755,36 @@
     "original_url": "https://github.com/defra-design/get-air-pollution-data-prototype"
   },
   {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.get-flood-warnings1",
+    "mirror_name": "defra-design.get-flood-warnings1",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.get-flood-warnings1",
+    "name": "get-flood-warnings1",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/get-flood-warnings1"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "A simple site to calculate how many users of a service have disabilities. Based on the GOV.UK Prototype Kit.",
+    "full_name": "uk-gov-mirror/defra-design.how-many-in-uk",
+    "mirror_name": "defra-design.how-many-in-uk",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.how-many-in-uk",
+    "name": "how-many-in-uk",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/how-many-in-uk"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": " Prototype for the identity management solution, creating a single registration process for Defra digital services",
+    "full_name": "uk-gov-mirror/defra-design.idm-prototype",
+    "mirror_name": "defra-design.idm-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.idm-prototype",
+    "name": "idm-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/idm-prototype"
+  },
+  {
     "deleted_on": "2026-11-30",
     "description": null,
     "full_name": "uk-gov-mirror/defra-design.ipaffs-prototype",
@@ -18633,6 +18793,56 @@
     "name": "ipaffs-prototype",
     "org": "defra-design",
     "original_url": "https://github.com/defra-design/ipaffs-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "Prototypes for the Ivory service team",
+    "full_name": "uk-gov-mirror/defra-design.ivory-prototype",
+    "mirror_name": "defra-design.ivory-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.ivory-prototype",
+    "name": "ivory-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/ivory-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "A prototype for local authority payments",
+    "full_name": "uk-gov-mirror/defra-design.lap-idd",
+    "mirror_name": "defra-design.lap-idd",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.lap-idd",
+    "name": "lap-idd",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/lap-idd"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.laps-prototype",
+    "mirror_name": "defra-design.laps-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.laps-prototype",
+    "name": "laps-prototype",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/laps-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.laps-prototype-v2",
+    "mirror_name": "defra-design.laps-prototype-v2",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.laps-prototype-v2",
+    "name": "laps-prototype-v2",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/laps-prototype-v2"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "LARs",
+    "full_name": "uk-gov-mirror/defra-design.lars",
+    "mirror_name": "defra-design.lars",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.lars",
+    "name": "lars",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/lars"
   },
   {
     "deleted_on": "2026-11-30",
@@ -18675,6 +18885,16 @@
     "original_url": "https://github.com/defra-design/manage-your-packaging-waste-responsibilities-prototype"
   },
   {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.map-shape",
+    "mirror_name": "defra-design.map-shape",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.map-shape",
+    "name": "map-shape",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/map-shape"
+  },
+  {
     "deleted_on": "2026-11-30",
     "description": null,
     "full_name": "uk-gov-mirror/defra-design.marine-licensing-prototype",
@@ -18683,6 +18903,16 @@
     "name": "marine-licensing-prototype",
     "org": "defra-design",
     "original_url": "https://github.com/defra-design/marine-licensing-prototype"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/defra-design.movinganimalstogb",
+    "mirror_name": "defra-design.movinganimalstogb",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra-design.movinganimalstogb",
+    "name": "movinganimalstogb",
+    "org": "defra-design",
+    "original_url": "https://github.com/defra-design/movinganimalstogb"
   },
   {
     "deleted_on": "2026-11-30",
@@ -19138,6 +19368,16 @@
     "name": "animal-disease-testing",
     "org": "defra",
     "original_url": "https://github.com/defra/animal-disease-testing"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "Git repository for service apha-incubator-prototype",
+    "full_name": "uk-gov-mirror/defra.apha-incubator-prototype",
+    "mirror_name": "defra.apha-incubator-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra.apha-incubator-prototype",
+    "name": "apha-incubator-prototype",
+    "org": "defra",
+    "original_url": "https://github.com/defra/apha-incubator-prototype"
   },
   {
     "deleted_on": "2026-11-24",
@@ -27852,6 +28092,16 @@
     "original_url": "https://github.com/ministryofjustice/hillsborough"
   },
   {
+    "deleted_on": "2026-12-01",
+    "description": "Mock for HMCTS Common Platform API",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmcts-common-platform-mock-api",
+    "mirror_name": "ministryofjustice.hmcts-common-platform-mock-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmcts-common-platform-mock-api",
+    "name": "hmcts-common-platform-mock-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmcts-common-platform-mock-api"
+  },
+  {
     "deleted_on": "2026-11-05",
     "description": "A library to use Common Platform Reference data within the LAA systems.",
     "full_name": "uk-gov-mirror/ministryofjustice.hmcts_common_platform",
@@ -27870,6 +28120,16 @@
     "name": "hmpps-accommodation-data-domain-api",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-accommodation-data-domain-api"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-afer-prototype",
+    "mirror_name": "ministryofjustice.hmpps-afer-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-afer-prototype",
+    "name": "hmpps-afer-prototype",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-afer-prototype"
   },
   {
     "deleted_on": "2026-08-22",
@@ -29781,6 +30041,16 @@
     "name": "hmpps-spring-boot-2.6-bug",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-spring-boot-2.6-bug"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "A library of commonly-used Python scripts and libraries for the SRE team (bootstrapped 2025-11-14)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-sre-python-lib",
+    "mirror_name": "ministryofjustice.hmpps-sre-python-lib",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-sre-python-lib",
+    "name": "hmpps-sre-python-lib",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-sre-python-lib"
   },
   {
     "deleted_on": "2026-09-21",
@@ -33220,6 +33490,186 @@
     "name": "ds-opening-times-api",
     "org": "nationalarchives",
     "original_url": "https://github.com/nationalarchives/ds-opening-times-api"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-cdn",
+    "mirror_name": "nationalarchives.ds-tf-cdn",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-cdn",
+    "name": "ds-tf-cdn",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-cdn"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-discovery",
+    "mirror_name": "nationalarchives.ds-tf-discovery",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-discovery",
+    "name": "ds-tf-discovery",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-discovery"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-lambda",
+    "mirror_name": "nationalarchives.ds-tf-lambda",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda",
+    "name": "ds-tf-lambda",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-lambda"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-lambda-out-of-hours-shutdown",
+    "mirror_name": "nationalarchives.ds-tf-lambda-out-of-hours-shutdown",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda-out-of-hours-shutdown",
+    "name": "ds-tf-lambda-out-of-hours-shutdown",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-lambda-out-of-hours-shutdown"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-lambda-rds-out-of-hours-shutdown",
+    "mirror_name": "nationalarchives.ds-tf-lambda-rds-out-of-hours-shutdown",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda-rds-out-of-hours-shutdown",
+    "name": "ds-tf-lambda-rds-out-of-hours-shutdown",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-lambda-rds-out-of-hours-shutdown"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-local-route53",
+    "mirror_name": "nationalarchives.ds-tf-local-route53",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-local-route53",
+    "name": "ds-tf-local-route53",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-local-route53"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-nacl",
+    "mirror_name": "nationalarchives.ds-tf-nacl",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-nacl",
+    "name": "ds-tf-nacl",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-nacl"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-pg",
+    "mirror_name": "nationalarchives.ds-tf-pg",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-pg",
+    "name": "ds-tf-pg",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-pg"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "terraform module covering most used rds setups",
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-rds",
+    "mirror_name": "nationalarchives.ds-tf-rds",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-rds",
+    "name": "ds-tf-rds",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-rds"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-route53-zone",
+    "mirror_name": "nationalarchives.ds-tf-route53-zone",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-route53-zone",
+    "name": "ds-tf-route53-zone",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-route53-zone"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-s3-access",
+    "mirror_name": "nationalarchives.ds-tf-s3-access",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-s3-access",
+    "name": "ds-tf-s3-access",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-s3-access"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "Terraform module for versioned bucket",
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-s3-versioned-bucket",
+    "mirror_name": "nationalarchives.ds-tf-s3-versioned-bucket",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-s3-versioned-bucket",
+    "name": "ds-tf-s3-versioned-bucket",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-s3-versioned-bucket"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-sg",
+    "mirror_name": "nationalarchives.ds-tf-sg",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-sg",
+    "name": "ds-tf-sg",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-sg"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "SNS Topic Creation",
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-sns-topic",
+    "mirror_name": "nationalarchives.ds-tf-sns-topic",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-sns-topic",
+    "name": "ds-tf-sns-topic",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-sns-topic"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-tgw",
+    "mirror_name": "nationalarchives.ds-tf-tgw",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-tgw",
+    "name": "ds-tf-tgw",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-tgw"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-vpc",
+    "mirror_name": "nationalarchives.ds-tf-vpc",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-vpc",
+    "name": "ds-tf-vpc",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-vpc"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-wordpress-primer",
+    "mirror_name": "nationalarchives.ds-tf-wordpress-primer",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wordpress-primer",
+    "name": "ds-tf-wordpress-primer",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-wordpress-primer"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": null,
+    "full_name": "uk-gov-mirror/nationalarchives.ds-tf-wp-blog",
+    "mirror_name": "nationalarchives.ds-tf-wp-blog",
+    "mirror_url": "https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wp-blog",
+    "name": "ds-tf-wp-blog",
+    "org": "nationalarchives",
+    "original_url": "https://github.com/nationalarchives/ds-tf-wp-blog"
   },
   {
     "approximate_date_source": "last-git-activity",
@@ -37662,6 +38112,16 @@
     "name": "oak-platform-interview-task",
     "org": "oaknational",
     "original_url": "https://github.com/oaknational/oak-platform-interview-task"
+  },
+  {
+    "deleted_on": "2026-12-01",
+    "description": "Rubric static site generator",
+    "full_name": "uk-gov-mirror/scottishgovernment.site-builder",
+    "mirror_name": "scottishgovernment.site-builder",
+    "mirror_url": "https://github.com/uk-gov-mirror/scottishgovernment.site-builder",
+    "name": "site-builder",
+    "org": "scottishgovernment",
+    "original_url": "https://github.com/scottishgovernment/site-builder"
   },
   {
     "deleted_on": "2026-11-20",

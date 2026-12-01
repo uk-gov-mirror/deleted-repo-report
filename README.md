@@ -1,47 +1,47 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3721**
-Organisations affected: **98**
+Total deleted repositories: **3767**
+Organisations affected: **100**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
 
 ```mermaid
 xychart-beta
     title "Repositories deleted per month"
-    x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
+    x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 46]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
 
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
-| [ONSdigital](https://github.com/ONSdigital) | [**1071**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 87.9% |
-| [ministryofjustice](https://github.com/ministryofjustice) | [**525**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 25.9% |
+| [ONSdigital](https://github.com/ONSdigital) | [**1073**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 88.1% |
+| [ministryofjustice](https://github.com/ministryofjustice) | [**528**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 26.1% |
 | [nhsdigital](https://github.com/nhsdigital) | [**274**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.1% |
 | [hmrc](https://github.com/hmrc) | [**225**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
-| [defra](https://github.com/defra) | [**207**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.7% |
+| [defra](https://github.com/defra) | [**208**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.8% |
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
 | [UKHomeOffice](https://github.com/UKHomeOffice) | [**117**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
-| [defra-design](https://github.com/defra-design) | [**86**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 74.1% |
+| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 90.4% |
 | [moj-analytical-services](https://github.com/moj-analytical-services) | [**65**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22moj-analytical-services.%22) | 78.3% |
-| [DFE-Digital](https://github.com/DFE-Digital) | [**56**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.0% |
+| [DFE-Digital](https://github.com/DFE-Digital) | [**56**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 5.9% |
+| [CPS-Innovation](https://github.com/CPS-Innovation) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CPS-Innovation.%22) | 100.0% |
 | [ukwa](https://github.com/ukwa) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukwa.%22) | 46.1% |
 | [companieshouse](https://github.com/companieshouse) | [**46**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22companieshouse.%22) | 6.5% |
 | [nhsconnect](https://github.com/nhsconnect) | [**46**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsconnect.%22) | 26.9% |
-| [CPS-Innovation](https://github.com/CPS-Innovation) | [**45**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CPS-Innovation.%22) | 95.7% |
 | [dwp](https://github.com/dwp) | [**45**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dwp.%22) | 6.3% |
 | [ONS-Innovation](https://github.com/ONS-Innovation) | [**44**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONS-Innovation.%22) | 38.3% |
 | [UKGovernmentBEIS](https://github.com/UKGovernmentBEIS) | [**43**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKGovernmentBEIS.%22) | 27.0% |
 | [Planning-Inspectorate](https://github.com/Planning-Inspectorate) | [**40**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Planning-Inspectorate.%22) | 43.0% |
+| [nationalarchives](https://github.com/nationalarchives) | [**39**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nationalarchives.%22) | 6.0% |
 | [dvla](https://github.com/dvla) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dvla.%22) | 42.3% |
 | [hmcts](https://github.com/hmcts) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmcts.%22) | 1.5% |
 | [nhsd-a2si](https://github.com/nhsd-a2si) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsd-a2si.%22) | 93.8% |
 | [datasciencecampus](https://github.com/datasciencecampus) | [**28**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22datasciencecampus.%22) | 47.5% |
 | [ukforeignoffice](https://github.com/ukforeignoffice) | [**23**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukforeignoffice.%22) | 63.9% |
-| [nationalarchives](https://github.com/nationalarchives) | [**21**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nationalarchives.%22) | 3.2% |
 | [insolvencyservice](https://github.com/insolvencyservice) | [**17**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22insolvencyservice.%22) | 54.8% |
 | [nhsengland](https://github.com/nhsengland) | [**16**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsengland.%22) | 6.6% |
 | [dvsa](https://github.com/dvsa) | [**15**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dvsa.%22) | 5.1% |
@@ -52,7 +52,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [UK-Export-Finance](https://github.com/UK-Export-Finance) | [**9**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UK-Export-Finance.%22) | 64.3% |
 | [NHSX](https://github.com/NHSX) | [**7**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHSX.%22) | 6.4% |
 | [ONS-OpenData](https://github.com/ONS-OpenData) | [**7**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONS-OpenData.%22) | 14.6% |
-| [ScotGovAnalysis](https://github.com/ScotGovAnalysis) | [**7**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ScotGovAnalysis.%22) | 5.4% |
+| [ScotGovAnalysis](https://github.com/ScotGovAnalysis) | [**7**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ScotGovAnalysis.%22) | 5.3% |
 | [digital-land](https://github.com/digital-land) | [**7**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22digital-land.%22) | 2.4% |
 | [jncc](https://github.com/jncc) | [**7**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22jncc.%22) | 8.0% |
 | [ukncsc](https://github.com/ukncsc) | [**7**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukncsc.%22) | 25.9% |
@@ -86,6 +86,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [Crown-Commercial-Service](https://github.com/Crown-Commercial-Service) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Crown-Commercial-Service.%22) | 0.5% |
 | [Defra-Data-Science-Centre-of-Excellence](https://github.com/Defra-Data-Science-Centre-of-Excellence) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Defra-Data-Science-Centre-of-Excellence.%22) | 2.3% |
 | [Defra-pEPR-Modelling-Team](https://github.com/Defra-pEPR-Modelling-Team) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Defra-pEPR-Modelling-Team.%22) | 100.0% |
+| [HO-CTO](https://github.com/HO-CTO) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22HO-CTO.%22) | 16.7% |
 | [HistoricEngland](https://github.com/HistoricEngland) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22HistoricEngland.%22) | 4.2% |
 | [LocalGovDigital](https://github.com/LocalGovDigital) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22LocalGovDigital.%22) | 7.1% |
 | [NHS-Blood-and-Transplant](https://github.com/NHS-Blood-and-Transplant) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHS-Blood-and-Transplant.%22) | 100.0% |
@@ -110,16 +111,19 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [govuk-pay](https://github.com/govuk-pay) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22govuk-pay.%22) | 1.1% |
 | [nhs-oa-community](https://github.com/nhs-oa-community) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhs-oa-community.%22) | 3.6% |
 | [nottmhospitals](https://github.com/nottmhospitals) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nottmhospitals.%22) | 11.1% |
-| [oaknational](https://github.com/oaknational) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22oaknational.%22) | 2.8% |
+| [oaknational](https://github.com/oaknational) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22oaknational.%22) | 2.7% |
+| [scottishgovernment](https://github.com/scottishgovernment) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22scottishgovernment.%22) | 3.0% |
 | [technologyenhancedlearning](https://github.com/technologyenhancedlearning) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22technologyenhancedlearning.%22) | 1.7% |
 | [ukhsa-flusurvey](https://github.com/ukhsa-flusurvey) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukhsa-flusurvey.%22) | 50.0% |
 | [ukparliament](https://github.com/ukparliament) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 0.6% |
 | [wgdsu](https://github.com/wgdsu) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22wgdsu.%22) | 12.5% |
 
-## [ONSdigital](https://github.com/ONSdigital) (1071)
+## [ONSdigital](https://github.com/ONSdigital) (1073)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`dp-api-clients-go`](https://github.com/uk-gov-mirror/ONSdigital.dp-api-clients-go) | A collection of api clients written in go and used for the ONS website | 2026-12-01 |
+| [`dp-frontend-cache-helper`](https://github.com/uk-gov-mirror/ONSdigital.dp-frontend-cache-helper) | Helps you cache data for dp-renderer in your frontends.   | 2026-12-01 |
 | [`dis-dataset-catalogue-tests`](https://github.com/uk-gov-mirror/ONSdigital.dis-dataset-catalogue-tests) | Smoke tests for the dataset catalogue | 2026-11-30 |
 | [`dp-image-api-client-java`](https://github.com/uk-gov-mirror/ONSdigital.dp-image-api-client-java) | A Java client library for the dp-image-api | 2026-11-27 |
 | [`dp-jwt-verifier-java`](https://github.com/uk-gov-mirror/ONSdigital.dp-jwt-verifier-java) | A Java JSON Web Token (JWT) verification library | 2026-11-27 |
@@ -1192,10 +1196,13 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`blaise-pubsub-functions`](https://github.com/uk-gov-mirror/ONSdigital.blaise-pubsub-functions) |  | 2020-08-28* |
 | [`takeon-ServerlessUI-multiplescreens`](https://github.com/uk-gov-mirror/ONSdigital.takeon-ServerlessUI-multiplescreens) |  |  |
 
-## [ministryofjustice](https://github.com/ministryofjustice) (525)
+## [ministryofjustice](https://github.com/ministryofjustice) (528)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`hmcts-common-platform-mock-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmcts-common-platform-mock-api) | Mock for HMCTS Common Platform API | 2026-12-01 |
+| [`hmpps-afer-prototype`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-afer-prototype) |  | 2026-12-01 |
+| [`hmpps-sre-python-lib`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-sre-python-lib) | A library of commonly-used Python scripts and libraries for the SRE team (bootstrapped 2025-11-14) | 2026-12-01 |
 | [`laa-court-data-adaptor`](https://github.com/uk-gov-mirror/ministryofjustice.laa-court-data-adaptor) | Acts as a single datasource for LAA systems to consume HMCTS Common Platform data. | 2026-11-28 |
 | [`cloud-platform-repository-checker`](https://github.com/uk-gov-mirror/ministryofjustice.cloud-platform-repository-checker) | Checks all Cloud Platform repositories for compliance | 2026-11-27 |
 | [`cloud-platform-terraform-codepipeline-spike`](https://github.com/uk-gov-mirror/ministryofjustice.cloud-platform-terraform-codepipeline-spike) |  | 2026-11-27 |
@@ -2231,10 +2238,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`s3-stub`](https://github.com/uk-gov-mirror/hmrc.s3-stub) |  |  |
 | [`ssttp-performance-test`](https://github.com/uk-gov-mirror/hmrc.ssttp-performance-test) |  |  |
 
-## [defra](https://github.com/defra) (207)
+## [defra](https://github.com/defra) (208)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`apha-incubator-prototype`](https://github.com/uk-gov-mirror/defra.apha-incubator-prototype) | Git repository for service apha-incubator-prototype | 2026-12-01 |
 | [`lap-blueprint`](https://github.com/uk-gov-mirror/defra.lap-blueprint) | LAP AI Enablement documentation site | 2026-11-28 |
 | [`aphw-ddi-acceptance`](https://github.com/uk-gov-mirror/defra.aphw-ddi-acceptance) |  | 2026-11-27 |
 | [`aphw-ddi-api`](https://github.com/uk-gov-mirror/defra.aphw-ddi-api) |  | 2026-11-27 |
@@ -2884,10 +2892,28 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`egar-parent`](https://github.com/uk-gov-mirror/UKHomeOffice.egar-parent) | Parent pom.xml file for project dependencies |  |
 | [`kube-pttg-euro-tlr-enquiry-form`](https://github.com/uk-gov-mirror/UKHomeOffice.kube-pttg-euro-tlr-enquiry-form) | Kube project for pttg-euro-tlr-enquiry-form |  |
 
-## [defra-design](https://github.com/defra-design) (86)
+## [defra-design](https://github.com/defra-design) (104)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`ffc-advice`](https://github.com/uk-gov-mirror/defra-design.ffc-advice) |  | 2026-12-01 |
+| [`ffc-ahwr-prototype`](https://github.com/uk-gov-mirror/defra-design.ffc-ahwr-prototype) |  | 2026-12-01 |
+| [`ffc-regulation-and-enforcement-prototype`](https://github.com/uk-gov-mirror/defra-design.ffc-regulation-and-enforcement-prototype) |  | 2026-12-01 |
+| [`find-design-history`](https://github.com/uk-gov-mirror/defra-design.find-design-history) | Design history to show all the decisions made on the FIND project | 2026-12-01 |
+| [`fish-prototype`](https://github.com/uk-gov-mirror/defra-design.fish-prototype) |  | 2026-12-01 |
+| [`flood-map-for-planning-design-history`](https://github.com/uk-gov-mirror/defra-design.flood-map-for-planning-design-history) | Design history for flood map for planning | 2026-12-01 |
+| [`flood-risk-map`](https://github.com/uk-gov-mirror/defra-design.flood-risk-map) |  | 2026-12-01 |
+| [`fps-prototype`](https://github.com/uk-gov-mirror/defra-design.fps-prototype) |  | 2026-12-01 |
+| [`get-flood-warnings1`](https://github.com/uk-gov-mirror/defra-design.get-flood-warnings1) |  | 2026-12-01 |
+| [`how-many-in-uk`](https://github.com/uk-gov-mirror/defra-design.how-many-in-uk) | A simple site to calculate how many users of a service have disabilities. Based on the GOV.UK Prototype Kit. | 2026-12-01 |
+| [`idm-prototype`](https://github.com/uk-gov-mirror/defra-design.idm-prototype) |  Prototype for the identity management solution, creating a single registration process for Defra digital services | 2026-12-01 |
+| [`ivory-prototype`](https://github.com/uk-gov-mirror/defra-design.ivory-prototype) | Prototypes for the Ivory service team | 2026-12-01 |
+| [`lap-idd`](https://github.com/uk-gov-mirror/defra-design.lap-idd) | A prototype for local authority payments | 2026-12-01 |
+| [`laps-prototype`](https://github.com/uk-gov-mirror/defra-design.laps-prototype) |  | 2026-12-01 |
+| [`laps-prototype-v2`](https://github.com/uk-gov-mirror/defra-design.laps-prototype-v2) |  | 2026-12-01 |
+| [`lars`](https://github.com/uk-gov-mirror/defra-design.lars) | LARs | 2026-12-01 |
+| [`map-shape`](https://github.com/uk-gov-mirror/defra-design.map-shape) |  | 2026-12-01 |
+| [`movinganimalstogb`](https://github.com/uk-gov-mirror/defra-design.movinganimalstogb) |  | 2026-12-01 |
 | [`Defra-Form-Tool-Proto`](https://github.com/uk-gov-mirror/defra-design.Defra-Form-Tool-Proto) |  | 2026-11-30 |
 | [`Defra-outcomes`](https://github.com/uk-gov-mirror/defra-design.Defra-outcomes) | Accessible version of Defra outcomes framework | 2026-11-30 |
 | [`GB-notification-service`](https://github.com/uk-gov-mirror/defra-design.GB-notification-service) |  | 2026-11-30 |
@@ -3106,6 +3132,58 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`login.dfe.uptime-test`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.uptime-test) |  | 2020-09-10* |
 | [`school-jobs-offline`](https://github.com/uk-gov-mirror/DFE-Digital.school-jobs-offline) | Static error page for Teaching Jobs served by https://github.com/DFE-Digital/teacher-vacancy-service | 2020-09-08* |
 
+## [CPS-Innovation](https://github.com/CPS-Innovation) (47)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`.github`](https://github.com/uk-gov-mirror/CPS-Innovation..github) |  | 2026-12-01 |
+| [`advocate-panel-application`](https://github.com/uk-gov-mirror/CPS-Innovation.advocate-panel-application) |  | 2026-12-01 |
+| [`CPS-TF-Module-Common-Tags`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-TF-Module-Common-Tags) |  | 2026-11-27 |
+| [`CPS-VCA-TSM-Infra`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-VCA-TSM-Infra) | This repository contains the code for deploying platform components required for deploying the Tracker Spreadsheet Migration solution pertaining to the Victims Case Application. | 2026-11-27 |
+| [`ai-dispro-app`](https://github.com/uk-gov-mirror/CPS-Innovation.ai-dispro-app) | AI powered CPS case document analysis | 2026-11-27 |
+| [`ai-dispro-infra`](https://github.com/uk-gov-mirror/CPS-Innovation.ai-dispro-infra) | This repository will contain Terraform IaC for AI Dispro Azure Landing Zone Infrastructure. | 2026-11-27 |
+| [`djb-transfer-tool`](https://github.com/uk-gov-mirror/CPS-Innovation.djb-transfer-tool) |  | 2026-11-27 |
+| [`eas-shared-nuget`](https://github.com/uk-gov-mirror/CPS-Innovation.eas-shared-nuget) |  | 2026-11-27 |
+| [`global-components`](https://github.com/uk-gov-mirror/CPS-Innovation.global-components) |  | 2026-11-26 |
+| [`CPS-E2E-Test-Automation`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-E2E-Test-Automation) |  | 2026-11-24 |
+| [`casework-app`](https://github.com/uk-gov-mirror/CPS-Innovation.casework-app) | Merging Housekeeping and Casework app | 2026-11-24 |
+| [`djb-infrastructure-terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.djb-infrastructure-terraform) | djb-infrastructure-terraform | 2026-11-24 |
+| [`cps-api-collection`](https://github.com/uk-gov-mirror/CPS-Innovation.cps-api-collection) | CPS API collection for API testing | 2026-11-23 |
+| [`CPS-Centralised-Reusable-Workflows`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-Centralised-Reusable-Workflows) |  | 2026-11-21 |
+| [`Case-Management`](https://github.com/uk-gov-mirror/CPS-Innovation.Case-Management) | To deliver a Case Management solution that streamlines how cases are registered, created, and updated, enabling efficient tracking, improved data accuracy, and greater visibility across the case lifecycle. | 2026-11-21 |
+| [`Central-QA-CaseCreation`](https://github.com/uk-gov-mirror/CPS-Innovation.Central-QA-CaseCreation) | Central QA team - Collection to create cases for DCF and TWIF using Bruno | 2026-11-21 |
+| [`Cloud-Infrastructure-Scripts`](https://github.com/uk-gov-mirror/CPS-Innovation.Cloud-Infrastructure-Scripts) |  | 2026-11-21 |
+| [`DNS-Self-Service`](https://github.com/uk-gov-mirror/CPS-Innovation.DNS-Self-Service) | Repository to allow developers to create their own DNS zones and records under int.cps.gov.uk | 2026-11-21 |
+| [`Large-and-Complex-Cases`](https://github.com/uk-gov-mirror/CPS-Innovation.Large-and-Complex-Cases) |  | 2026-11-21 |
+| [`Rumpole-QA-Automation`](https://github.com/uk-gov-mirror/CPS-Innovation.Rumpole-QA-Automation) | Rumpole QA Automation framework holds the end to end test for the rumpole service. Included are API and UI tests written in Javascript with Cypress. This is a node project. | 2026-11-21 |
+| [`lcc-reporting-service`](https://github.com/uk-gov-mirror/CPS-Innovation.lcc-reporting-service) | The LCC Reporting Service will deliver data on the Large and Complex Cases (LCC) application, supporting BI reporting on tool success rates and offering insights into benefits realisation. | 2026-11-21 |
+| [`pipeline-vpnclient-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.pipeline-vpnclient-poc) | Demo of azure vnet and VPN client that can be used by humans and also DevOps pipelines | 2026-11-21 |
+| [`polaris-reverseproxy-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.polaris-reverseproxy-poc) | Reverse proxy proof of concept config for polaris | 2026-11-21 |
+| [`victim-contact-application--alpha`](https://github.com/uk-gov-mirror/CPS-Innovation.victim-contact-application--alpha) |  | 2026-11-21 |
+| [`CPS-MPCorrespondence-Prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-MPCorrespondence-Prototype) | Prototype for the MP correspondence app for the management of correspondence sent to the CPS by MPs, Lords and devolved parliamentarians | 2026-11-20 |
+| [`hk-cwa-web-component-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.hk-cwa-web-component-poc) | Proof of concept component library converting React components into Web Components | 2026-11-20 |
+| [`nginx-rate-limiting`](https://github.com/uk-gov-mirror/CPS-Innovation.nginx-rate-limiting) | Docker image to play around with nginx-rate-limit. | 2026-11-20 |
+| [`wc-os-spike-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.wc-os-spike-poc) | Proof of concept spike: Converting an existing React component into a web component and using it in Outsystems | 2026-11-20 |
+| [`Case-Management-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Case-Management-Infrastructure-Terraform) | Terraform IaC for the Case Management solution | 2026-11-19 |
+| [`Case-Management-Manage-Materials-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Case-Management-Manage-Materials-Infrastructure-Terraform) | Terraform IaC for the Manage Materials solution | 2026-11-19 |
+| [`Large-and-Complex-Cases-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Large-and-Complex-Cases-Infrastructure-Terraform) | Large and Complex Cases Infrastructure Terraform | 2026-11-19 |
+| [`NetApp-POC`](https://github.com/uk-gov-mirror/CPS-Innovation.NetApp-POC) |  | 2026-11-19 |
+| [`github-101-practice-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.github-101-practice-prototype) | Practice GOV.UK Prototype Kit prototype for the GitHub 101 for designers workshop | 2026-11-19 |
+| [`Template-Repo-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Template-Repo-Infrastructure-Terraform) | Template Repo for provisioning and managing infrastructure in Azure using Terraform | 2026-11-18 |
+| [`EndToEnd`](https://github.com/uk-gov-mirror/CPS-Innovation.EndToEnd) |  | 2026-10-17 |
+| [`housekeeping-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.housekeeping-prototype) |  | 2026-10-17 |
+| [`AI-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.AI-prototype) | Prototypes for AI tests | 2026-10-16 |
+| [`case-locking-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.case-locking-prototype) | prototype of the case locking tools | 2026-10-16 |
+| [`court-scheduling-and-rotas-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.court-scheduling-and-rotas-prototype) | court scheduling and rotas | 2026-10-16 |
+| [`cps-design-resources`](https://github.com/uk-gov-mirror/CPS-Innovation.cps-design-resources) |  | 2026-10-16 |
+| [`global-navigation-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.global-navigation-prototype) | For prototype versions of the global navigation | 2026-10-16 |
+| [`new-design-history`](https://github.com/uk-gov-mirror/CPS-Innovation.new-design-history) | A place to document and share our design decisions | 2026-10-16 |
+| [`prepare-for-hearing-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.prepare-for-hearing-prototype) |  | 2026-10-16 |
+| [`hk-cwa-web-component-poc-example-app`](https://github.com/uk-gov-mirror/CPS-Innovation.hk-cwa-web-component-poc-example-app) |  | 2025-07-29* |
+| [`large-and-complex-cases-pipeline-templates`](https://github.com/uk-gov-mirror/CPS-Innovation.large-and-complex-cases-pipeline-templates) |  | 2025-04-25* |
+| [`Rumpole`](https://github.com/uk-gov-mirror/CPS-Innovation.Rumpole) |  | 2023-01-27* |
+| [`RumpolePipeline`](https://github.com/uk-gov-mirror/CPS-Innovation.RumpolePipeline) |  | 2023-01-27* |
+
 ## [ukwa](https://github.com/ukwa) (47)
 
 | Repository | Description | Deleted On |
@@ -3259,56 +3337,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`Uk-Core-Test`](https://github.com/uk-gov-mirror/nhsconnect.Uk-Core-Test) | a test repo | 2021-04-20* |
 | [`prm-gp2gp-dashboard-infra`](https://github.com/uk-gov-mirror/nhsconnect.prm-gp2gp-dashboard-infra) |  | 2021-02-18* |
 | [`prm-gp2gp-support-infra`](https://github.com/uk-gov-mirror/nhsconnect.prm-gp2gp-support-infra) |  | 2020-12-11* |
-
-## [CPS-Innovation](https://github.com/CPS-Innovation) (45)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`CPS-TF-Module-Common-Tags`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-TF-Module-Common-Tags) |  | 2026-11-27 |
-| [`CPS-VCA-TSM-Infra`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-VCA-TSM-Infra) | This repository contains the code for deploying platform components required for deploying the Tracker Spreadsheet Migration solution pertaining to the Victims Case Application. | 2026-11-27 |
-| [`ai-dispro-app`](https://github.com/uk-gov-mirror/CPS-Innovation.ai-dispro-app) | AI powered CPS case document analysis | 2026-11-27 |
-| [`ai-dispro-infra`](https://github.com/uk-gov-mirror/CPS-Innovation.ai-dispro-infra) | This repository will contain Terraform IaC for AI Dispro Azure Landing Zone Infrastructure. | 2026-11-27 |
-| [`djb-transfer-tool`](https://github.com/uk-gov-mirror/CPS-Innovation.djb-transfer-tool) |  | 2026-11-27 |
-| [`eas-shared-nuget`](https://github.com/uk-gov-mirror/CPS-Innovation.eas-shared-nuget) |  | 2026-11-27 |
-| [`global-components`](https://github.com/uk-gov-mirror/CPS-Innovation.global-components) |  | 2026-11-26 |
-| [`CPS-E2E-Test-Automation`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-E2E-Test-Automation) |  | 2026-11-24 |
-| [`casework-app`](https://github.com/uk-gov-mirror/CPS-Innovation.casework-app) | Merging Housekeeping and Casework app | 2026-11-24 |
-| [`djb-infrastructure-terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.djb-infrastructure-terraform) | djb-infrastructure-terraform | 2026-11-24 |
-| [`cps-api-collection`](https://github.com/uk-gov-mirror/CPS-Innovation.cps-api-collection) | CPS API collection for API testing | 2026-11-23 |
-| [`CPS-Centralised-Reusable-Workflows`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-Centralised-Reusable-Workflows) |  | 2026-11-21 |
-| [`Case-Management`](https://github.com/uk-gov-mirror/CPS-Innovation.Case-Management) | To deliver a Case Management solution that streamlines how cases are registered, created, and updated, enabling efficient tracking, improved data accuracy, and greater visibility across the case lifecycle. | 2026-11-21 |
-| [`Central-QA-CaseCreation`](https://github.com/uk-gov-mirror/CPS-Innovation.Central-QA-CaseCreation) | Central QA team - Collection to create cases for DCF and TWIF using Bruno | 2026-11-21 |
-| [`Cloud-Infrastructure-Scripts`](https://github.com/uk-gov-mirror/CPS-Innovation.Cloud-Infrastructure-Scripts) |  | 2026-11-21 |
-| [`DNS-Self-Service`](https://github.com/uk-gov-mirror/CPS-Innovation.DNS-Self-Service) | Repository to allow developers to create their own DNS zones and records under int.cps.gov.uk | 2026-11-21 |
-| [`Large-and-Complex-Cases`](https://github.com/uk-gov-mirror/CPS-Innovation.Large-and-Complex-Cases) |  | 2026-11-21 |
-| [`Rumpole-QA-Automation`](https://github.com/uk-gov-mirror/CPS-Innovation.Rumpole-QA-Automation) | Rumpole QA Automation framework holds the end to end test for the rumpole service. Included are API and UI tests written in Javascript with Cypress. This is a node project. | 2026-11-21 |
-| [`lcc-reporting-service`](https://github.com/uk-gov-mirror/CPS-Innovation.lcc-reporting-service) | The LCC Reporting Service will deliver data on the Large and Complex Cases (LCC) application, supporting BI reporting on tool success rates and offering insights into benefits realisation. | 2026-11-21 |
-| [`pipeline-vpnclient-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.pipeline-vpnclient-poc) | Demo of azure vnet and VPN client that can be used by humans and also DevOps pipelines | 2026-11-21 |
-| [`polaris-reverseproxy-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.polaris-reverseproxy-poc) | Reverse proxy proof of concept config for polaris | 2026-11-21 |
-| [`victim-contact-application--alpha`](https://github.com/uk-gov-mirror/CPS-Innovation.victim-contact-application--alpha) |  | 2026-11-21 |
-| [`CPS-MPCorrespondence-Prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.CPS-MPCorrespondence-Prototype) | Prototype for the MP correspondence app for the management of correspondence sent to the CPS by MPs, Lords and devolved parliamentarians | 2026-11-20 |
-| [`hk-cwa-web-component-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.hk-cwa-web-component-poc) | Proof of concept component library converting React components into Web Components | 2026-11-20 |
-| [`nginx-rate-limiting`](https://github.com/uk-gov-mirror/CPS-Innovation.nginx-rate-limiting) | Docker image to play around with nginx-rate-limit. | 2026-11-20 |
-| [`wc-os-spike-poc`](https://github.com/uk-gov-mirror/CPS-Innovation.wc-os-spike-poc) | Proof of concept spike: Converting an existing React component into a web component and using it in Outsystems | 2026-11-20 |
-| [`Case-Management-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Case-Management-Infrastructure-Terraform) | Terraform IaC for the Case Management solution | 2026-11-19 |
-| [`Case-Management-Manage-Materials-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Case-Management-Manage-Materials-Infrastructure-Terraform) | Terraform IaC for the Manage Materials solution | 2026-11-19 |
-| [`Large-and-Complex-Cases-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Large-and-Complex-Cases-Infrastructure-Terraform) | Large and Complex Cases Infrastructure Terraform | 2026-11-19 |
-| [`NetApp-POC`](https://github.com/uk-gov-mirror/CPS-Innovation.NetApp-POC) |  | 2026-11-19 |
-| [`github-101-practice-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.github-101-practice-prototype) | Practice GOV.UK Prototype Kit prototype for the GitHub 101 for designers workshop | 2026-11-19 |
-| [`Template-Repo-Infrastructure-Terraform`](https://github.com/uk-gov-mirror/CPS-Innovation.Template-Repo-Infrastructure-Terraform) | Template Repo for provisioning and managing infrastructure in Azure using Terraform | 2026-11-18 |
-| [`EndToEnd`](https://github.com/uk-gov-mirror/CPS-Innovation.EndToEnd) |  | 2026-10-17 |
-| [`housekeeping-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.housekeeping-prototype) |  | 2026-10-17 |
-| [`AI-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.AI-prototype) | Prototypes for AI tests | 2026-10-16 |
-| [`case-locking-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.case-locking-prototype) | prototype of the case locking tools | 2026-10-16 |
-| [`court-scheduling-and-rotas-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.court-scheduling-and-rotas-prototype) | court scheduling and rotas | 2026-10-16 |
-| [`cps-design-resources`](https://github.com/uk-gov-mirror/CPS-Innovation.cps-design-resources) |  | 2026-10-16 |
-| [`global-navigation-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.global-navigation-prototype) | For prototype versions of the global navigation | 2026-10-16 |
-| [`new-design-history`](https://github.com/uk-gov-mirror/CPS-Innovation.new-design-history) | A place to document and share our design decisions | 2026-10-16 |
-| [`prepare-for-hearing-prototype`](https://github.com/uk-gov-mirror/CPS-Innovation.prepare-for-hearing-prototype) |  | 2026-10-16 |
-| [`hk-cwa-web-component-poc-example-app`](https://github.com/uk-gov-mirror/CPS-Innovation.hk-cwa-web-component-poc-example-app) |  | 2025-07-29* |
-| [`large-and-complex-cases-pipeline-templates`](https://github.com/uk-gov-mirror/CPS-Innovation.large-and-complex-cases-pipeline-templates) |  | 2025-04-25* |
-| [`Rumpole`](https://github.com/uk-gov-mirror/CPS-Innovation.Rumpole) |  | 2023-01-27* |
-| [`RumpolePipeline`](https://github.com/uk-gov-mirror/CPS-Innovation.RumpolePipeline) |  | 2023-01-27* |
 
 ## [dwp](https://github.com/dwp) (45)
 
@@ -3502,6 +3530,50 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`local-plans-reps-analysis-poc`](https://github.com/uk-gov-mirror/Planning-Inspectorate.local-plans-reps-analysis-poc) | PoC for Local Plans representations analysis | 2026-08-27 |
 | [`mapathon-2025`](https://github.com/uk-gov-mirror/Planning-Inspectorate.mapathon-2025) |  | 2026-08-27 |
 
+## [nationalarchives](https://github.com/nationalarchives) (39)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`ds-tf-cdn`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-cdn) |  | 2026-12-01 |
+| [`ds-tf-discovery`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-discovery) |  | 2026-12-01 |
+| [`ds-tf-lambda`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda) |  | 2026-12-01 |
+| [`ds-tf-lambda-out-of-hours-shutdown`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda-out-of-hours-shutdown) |  | 2026-12-01 |
+| [`ds-tf-lambda-rds-out-of-hours-shutdown`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda-rds-out-of-hours-shutdown) |  | 2026-12-01 |
+| [`ds-tf-local-route53`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-local-route53) |  | 2026-12-01 |
+| [`ds-tf-nacl`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-nacl) |  | 2026-12-01 |
+| [`ds-tf-pg`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-pg) |  | 2026-12-01 |
+| [`ds-tf-rds`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-rds) | terraform module covering most used rds setups | 2026-12-01 |
+| [`ds-tf-route53-zone`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-route53-zone) |  | 2026-12-01 |
+| [`ds-tf-s3-access`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-s3-access) |  | 2026-12-01 |
+| [`ds-tf-s3-versioned-bucket`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-s3-versioned-bucket) | Terraform module for versioned bucket | 2026-12-01 |
+| [`ds-tf-sg`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-sg) |  | 2026-12-01 |
+| [`ds-tf-sns-topic`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-sns-topic) | SNS Topic Creation | 2026-12-01 |
+| [`ds-tf-tgw`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-tgw) |  | 2026-12-01 |
+| [`ds-tf-vpc`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-vpc) |  | 2026-12-01 |
+| [`ds-tf-wordpress-primer`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wordpress-primer) |  | 2026-12-01 |
+| [`ds-tf-wp-blog`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wp-blog) |  | 2026-12-01 |
+| [`ds-infrastructure-web`](https://github.com/uk-gov-mirror/nationalarchives.ds-infrastructure-web) |  | 2026-10-27 |
+| [`ctd-pa-transformations-for-discovery`](https://github.com/uk-gov-mirror/nationalarchives.ctd-pa-transformations-for-discovery) | For AWS Lambda functions to convert XML from Axiell Collections to JSON for Discovery | 2025-11-06* |
+| [`dr2-github-actions`](https://github.com/uk-gov-mirror/nationalarchives.dr2-github-actions) |  | 2025-11-03* |
+| [`sbt-assembly-log4j2`](https://github.com/uk-gov-mirror/nationalarchives.sbt-assembly-log4j2) |  | 2025-08-21* |
+| [`ds-discovery-taxonomy-classifier`](https://github.com/uk-gov-mirror/nationalarchives.ds-discovery-taxonomy-classifier) | Discovery taxonomy classifier client application | 2025-04-15* |
+| [`ds-opening-times-api`](https://github.com/uk-gov-mirror/nationalarchives.ds-opening-times-api) |  | 2024-10-28* |
+| [`link-checker`](https://github.com/uk-gov-mirror/nationalarchives.link-checker) |  | 2024-09-18* |
+| [`disaster-recovery-frontend`](https://github.com/uk-gov-mirror/nationalarchives.disaster-recovery-frontend) |  | 2024-06-06* |
+| [`da-ayr-beta-search`](https://github.com/uk-gov-mirror/nationalarchives.da-ayr-beta-search) | Lambda to return response of open search result to front end application | 2023-10-11* |
+| [`da-terraform-github-repositories`](https://github.com/uk-gov-mirror/nationalarchives.da-terraform-github-repositories) |  | 2023-06-29* |
+| [`find-case-law-judiciary-docs`](https://github.com/uk-gov-mirror/nationalarchives.find-case-law-judiciary-docs) |  | 2023-04-20* |
+| [`tdr-e2e-tests`](https://github.com/uk-gov-mirror/nationalarchives.tdr-e2e-tests) | End to end test for the TDR application | 2022-12-25* |
+| [`aws-upload-minimal-repo`](https://github.com/uk-gov-mirror/nationalarchives.aws-upload-minimal-repo) |  | 2021-12-06* |
+| [`transformation-alpha`](https://github.com/uk-gov-mirror/nationalarchives.transformation-alpha) | A repository for code output from the Alpha phase of the Digital Archiving Transformation Engine project | 2021-08-05* |
+| [`ds-tf-wp-website`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wp-website) |  | 2021-04-20* |
+| [`nationalarchives.github.io`](https://github.com/uk-gov-mirror/nationalarchives.nationalarchives.github.io) |  | 2021-01-21* |
+| [`html-starter-template`](https://github.com/uk-gov-mirror/nationalarchives.html-starter-template) | Provides starting point for Alpha prototypes and HTML mock-ups created in support of user testing | 2020-12-28* |
+| [`dig`](https://github.com/uk-gov-mirror/nationalarchives.dig) | HTML prototype for the Digital Interface for Government  | 2020-12-02* |
+| [`tna-dev-html-minutes-cleaner`](https://github.com/uk-gov-mirror/nationalarchives.tna-dev-html-minutes-cleaner) | Performs some HTML processing with Regular Expressions | 2020-11-01* |
+| [`workshop-php-test-driven-development`](https://github.com/uk-gov-mirror/nationalarchives.workshop-php-test-driven-development) | Sandbox for Designer/Developers to practice TDD | 2020-09-30* |
+| [`CodeDeployGitHubDemo`](https://github.com/uk-gov-mirror/nationalarchives.CodeDeployGitHubDemo) |  |  |
+
 ## [dvla](https://github.com/dvla) (30)
 
 | Repository | Description | Deleted On |
@@ -3667,32 +3739,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`etd-document-upload`](https://github.com/uk-gov-mirror/ukforeignoffice.etd-document-upload) |  | 2020-02-20* |
 | [`ETD-prototype-upload`](https://github.com/uk-gov-mirror/ukforeignoffice.ETD-prototype-upload) |  |  |
 | [`legalisation-prototype`](https://github.com/uk-gov-mirror/ukforeignoffice.legalisation-prototype) | Legalisation prototype |  |
-
-## [nationalarchives](https://github.com/nationalarchives) (21)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`ds-infrastructure-web`](https://github.com/uk-gov-mirror/nationalarchives.ds-infrastructure-web) |  | 2026-10-27 |
-| [`ctd-pa-transformations-for-discovery`](https://github.com/uk-gov-mirror/nationalarchives.ctd-pa-transformations-for-discovery) | For AWS Lambda functions to convert XML from Axiell Collections to JSON for Discovery | 2025-11-06* |
-| [`dr2-github-actions`](https://github.com/uk-gov-mirror/nationalarchives.dr2-github-actions) |  | 2025-11-03* |
-| [`sbt-assembly-log4j2`](https://github.com/uk-gov-mirror/nationalarchives.sbt-assembly-log4j2) |  | 2025-08-21* |
-| [`ds-discovery-taxonomy-classifier`](https://github.com/uk-gov-mirror/nationalarchives.ds-discovery-taxonomy-classifier) | Discovery taxonomy classifier client application | 2025-04-15* |
-| [`ds-opening-times-api`](https://github.com/uk-gov-mirror/nationalarchives.ds-opening-times-api) |  | 2024-10-28* |
-| [`link-checker`](https://github.com/uk-gov-mirror/nationalarchives.link-checker) |  | 2024-09-18* |
-| [`disaster-recovery-frontend`](https://github.com/uk-gov-mirror/nationalarchives.disaster-recovery-frontend) |  | 2024-06-06* |
-| [`da-ayr-beta-search`](https://github.com/uk-gov-mirror/nationalarchives.da-ayr-beta-search) | Lambda to return response of open search result to front end application | 2023-10-11* |
-| [`da-terraform-github-repositories`](https://github.com/uk-gov-mirror/nationalarchives.da-terraform-github-repositories) |  | 2023-06-29* |
-| [`find-case-law-judiciary-docs`](https://github.com/uk-gov-mirror/nationalarchives.find-case-law-judiciary-docs) |  | 2023-04-20* |
-| [`tdr-e2e-tests`](https://github.com/uk-gov-mirror/nationalarchives.tdr-e2e-tests) | End to end test for the TDR application | 2022-12-25* |
-| [`aws-upload-minimal-repo`](https://github.com/uk-gov-mirror/nationalarchives.aws-upload-minimal-repo) |  | 2021-12-06* |
-| [`transformation-alpha`](https://github.com/uk-gov-mirror/nationalarchives.transformation-alpha) | A repository for code output from the Alpha phase of the Digital Archiving Transformation Engine project | 2021-08-05* |
-| [`ds-tf-wp-website`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wp-website) |  | 2021-04-20* |
-| [`nationalarchives.github.io`](https://github.com/uk-gov-mirror/nationalarchives.nationalarchives.github.io) |  | 2021-01-21* |
-| [`html-starter-template`](https://github.com/uk-gov-mirror/nationalarchives.html-starter-template) | Provides starting point for Alpha prototypes and HTML mock-ups created in support of user testing | 2020-12-28* |
-| [`dig`](https://github.com/uk-gov-mirror/nationalarchives.dig) | HTML prototype for the Digital Interface for Government  | 2020-12-02* |
-| [`tna-dev-html-minutes-cleaner`](https://github.com/uk-gov-mirror/nationalarchives.tna-dev-html-minutes-cleaner) | Performs some HTML processing with Regular Expressions | 2020-11-01* |
-| [`workshop-php-test-driven-development`](https://github.com/uk-gov-mirror/nationalarchives.workshop-php-test-driven-development) | Sandbox for Designer/Developers to practice TDD | 2020-09-30* |
-| [`CodeDeployGitHubDemo`](https://github.com/uk-gov-mirror/nationalarchives.CodeDeployGitHubDemo) |  |  |
 
 ## [insolvencyservice](https://github.com/insolvencyservice) (17)
 
@@ -4153,6 +4199,12 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | --- | --- | --- |
 | [`module_b_team_pages`](https://github.com/uk-gov-mirror/Defra-pEPR-Modelling-Team.module_b_team_pages) | This repo produces the module B team pages. | 2026-11-19 |
 
+## [HO-CTO](https://github.com/HO-CTO) (1)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`gitlab-middleman`](https://github.com/uk-gov-mirror/HO-CTO.gitlab-middleman) |  | 2026-12-01 |
+
 ## [HistoricEngland](https://github.com/HistoricEngland) (1)
 
 | Repository | Description | Deleted On |
@@ -4302,6 +4354,12 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | Repository | Description | Deleted On |
 | --- | --- | --- |
 | [`oak-platform-interview-task`](https://github.com/uk-gov-mirror/oaknational.oak-platform-interview-task) | A technical challenge for SRE interviews, exploring coding approach and API interactions.  | 2026-11-09 |
+
+## [scottishgovernment](https://github.com/scottishgovernment) (1)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`site-builder`](https://github.com/uk-gov-mirror/scottishgovernment.site-builder) | Rubric static site generator | 2026-12-01 |
 
 ## [technologyenhancedlearning](https://github.com/technologyenhancedlearning) (1)
 

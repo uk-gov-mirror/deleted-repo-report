@@ -6,6 +6,52 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [CPS-Innovation](https://github.com/CPS-Innovation) | [`.github`](https://github.com/uk-gov-mirror/CPS-Innovation..github) |  | 2026-12-01 |
+| [CPS-Innovation](https://github.com/CPS-Innovation) | [`advocate-panel-application`](https://github.com/uk-gov-mirror/CPS-Innovation.advocate-panel-application) |  | 2026-12-01 |
+| [HO-CTO](https://github.com/HO-CTO) | [`gitlab-middleman`](https://github.com/uk-gov-mirror/HO-CTO.gitlab-middleman) |  | 2026-12-01 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dp-api-clients-go`](https://github.com/uk-gov-mirror/ONSdigital.dp-api-clients-go) | A collection of api clients written in go and used for the ONS website | 2026-12-01 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dp-frontend-cache-helper`](https://github.com/uk-gov-mirror/ONSdigital.dp-frontend-cache-helper) | Helps you cache data for dp-renderer in your frontends.   | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`ffc-advice`](https://github.com/uk-gov-mirror/defra-design.ffc-advice) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`ffc-ahwr-prototype`](https://github.com/uk-gov-mirror/defra-design.ffc-ahwr-prototype) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`ffc-regulation-and-enforcement-prototype`](https://github.com/uk-gov-mirror/defra-design.ffc-regulation-and-enforcement-prototype) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`find-design-history`](https://github.com/uk-gov-mirror/defra-design.find-design-history) | Design history to show all the decisions made on the FIND project | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`fish-prototype`](https://github.com/uk-gov-mirror/defra-design.fish-prototype) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`flood-map-for-planning-design-history`](https://github.com/uk-gov-mirror/defra-design.flood-map-for-planning-design-history) | Design history for flood map for planning | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`flood-risk-map`](https://github.com/uk-gov-mirror/defra-design.flood-risk-map) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`fps-prototype`](https://github.com/uk-gov-mirror/defra-design.fps-prototype) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`get-flood-warnings1`](https://github.com/uk-gov-mirror/defra-design.get-flood-warnings1) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`how-many-in-uk`](https://github.com/uk-gov-mirror/defra-design.how-many-in-uk) | A simple site to calculate how many users of a service have disabilities. Based on the GOV.UK Prototype Kit. | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`idm-prototype`](https://github.com/uk-gov-mirror/defra-design.idm-prototype) |  Prototype for the identity management solution, creating a single registration process for Defra digital services | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`ivory-prototype`](https://github.com/uk-gov-mirror/defra-design.ivory-prototype) | Prototypes for the Ivory service team | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`lap-idd`](https://github.com/uk-gov-mirror/defra-design.lap-idd) | A prototype for local authority payments | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`laps-prototype`](https://github.com/uk-gov-mirror/defra-design.laps-prototype) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`laps-prototype-v2`](https://github.com/uk-gov-mirror/defra-design.laps-prototype-v2) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`lars`](https://github.com/uk-gov-mirror/defra-design.lars) | LARs | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`map-shape`](https://github.com/uk-gov-mirror/defra-design.map-shape) |  | 2026-12-01 |
+| [defra-design](https://github.com/defra-design) | [`movinganimalstogb`](https://github.com/uk-gov-mirror/defra-design.movinganimalstogb) |  | 2026-12-01 |
+| [defra](https://github.com/defra) | [`apha-incubator-prototype`](https://github.com/uk-gov-mirror/defra.apha-incubator-prototype) | Git repository for service apha-incubator-prototype | 2026-12-01 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`hmcts-common-platform-mock-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmcts-common-platform-mock-api) | Mock for HMCTS Common Platform API | 2026-12-01 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`hmpps-afer-prototype`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-afer-prototype) |  | 2026-12-01 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`hmpps-sre-python-lib`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-sre-python-lib) | A library of commonly-used Python scripts and libraries for the SRE team (bootstrapped 2025-11-14) | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-cdn`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-cdn) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-discovery`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-discovery) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-lambda`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-lambda-out-of-hours-shutdown`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda-out-of-hours-shutdown) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-lambda-rds-out-of-hours-shutdown`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-lambda-rds-out-of-hours-shutdown) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-local-route53`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-local-route53) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-nacl`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-nacl) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-pg`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-pg) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-rds`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-rds) | terraform module covering most used rds setups | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-route53-zone`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-route53-zone) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-s3-access`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-s3-access) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-s3-versioned-bucket`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-s3-versioned-bucket) | Terraform module for versioned bucket | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-sg`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-sg) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-sns-topic`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-sns-topic) | SNS Topic Creation | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-tgw`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-tgw) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-vpc`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-vpc) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-wordpress-primer`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wordpress-primer) |  | 2026-12-01 |
+| [nationalarchives](https://github.com/nationalarchives) | [`ds-tf-wp-blog`](https://github.com/uk-gov-mirror/nationalarchives.ds-tf-wp-blog) |  | 2026-12-01 |
+| [scottishgovernment](https://github.com/scottishgovernment) | [`site-builder`](https://github.com/uk-gov-mirror/scottishgovernment.site-builder) | Rubric static site generator | 2026-12-01 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dis-dataset-catalogue-tests`](https://github.com/uk-gov-mirror/ONSdigital.dis-dataset-catalogue-tests) | Smoke tests for the dataset catalogue | 2026-11-30 |
 | [defra-design](https://github.com/defra-design) | [`Defra-Form-Tool-Proto`](https://github.com/uk-gov-mirror/defra-design.Defra-Form-Tool-Proto) |  | 2026-11-30 |
 | [defra-design](https://github.com/defra-design) | [`Defra-outcomes`](https://github.com/uk-gov-mirror/defra-design.Defra-outcomes) | Accessible version of Defra outcomes framework | 2026-11-30 |
@@ -960,49 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`es-devops-script-test-df`](https://github.com/uk-gov-mirror/ONSdigital.es-devops-script-test-df) | A test of the new devops scripts readme. | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`es-docker-base-image`](https://github.com/uk-gov-mirror/ONSdigital.es-docker-base-image) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`es-glue-tests`](https://github.com/uk-gov-mirror/ONSdigital.es-glue-tests) | AWS Glue Testing | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-java-caps`](https://github.com/uk-gov-mirror/ONSdigital.es-java-caps) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-lambda-perf-stats`](https://github.com/uk-gov-mirror/ONSdigital.es-lambda-perf-stats) | Scripts to generate stats for Lambda Invocations | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-poc`](https://github.com/uk-gov-mirror/ONSdigital.es-poc) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-scala-poc-test`](https://github.com/uk-gov-mirror/ONSdigital.es-scala-poc-test) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`flaskr`](https://github.com/uk-gov-mirror/ONSdigital.flaskr) | Simple flask app to prototype login form | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`flow_logging_poc`](https://github.com/uk-gov-mirror/ONSdigital.flow_logging_poc) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`flumpet`](https://github.com/uk-gov-mirror/ONSdigital.flumpet) | Visualisation and testing for survey data exchange components. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-acceptance-test-legacy`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-acceptance-test-legacy) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-acceptance-test-ssd`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-acceptance-test-ssd) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-acceptance-tests`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-acceptance-tests) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-docker`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-docker) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-gateway-common`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-gateway-common) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-job-service-v2`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-job-service-v2) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-job-util-service`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-job-util-service) | Service to create , update , and delete the jobs in TM | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-legacy-gateway`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-legacy-gateway) | This microservice is a gateway between the legacy system and the fieldwork management tool. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-resource-service`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-resource-service) | Service to create, update and delete jobs from the database. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-rm-adapter`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-rm-adapter) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-service-mocks`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-service-mocks) | Application that acts as mock for services used in FWMT project. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`fwmt-smoketest-gateway`](https://github.com/uk-gov-mirror/ONSdigital.fwmt-smoketest-gateway) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`gcp-iam-reporter`](https://github.com/uk-gov-mirror/ONSdigital.gcp-iam-reporter) | GCP IAM permissions reporter script. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`gcp-image-vulnerability-alerter`](https://github.com/uk-gov-mirror/ONSdigital.gcp-image-vulnerability-alerter) | Posts Slack alerts when Docker images with high or critical vulnerabilities are uploaded. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`gcp-kubernetes-report`](https://github.com/uk-gov-mirror/ONSdigital.gcp-kubernetes-report) | A Bash script that generates a CSV report containing details of all GKE clusters. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`gcptools_PUBLIC`](https://github.com/uk-gov-mirror/ONSdigital.gcptools_PUBLIC) | Public version of the gcptools package | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`gdp_su_heatmap`](https://github.com/uk-gov-mirror/ONSdigital.gdp_su_heatmap) | create input files for the SU_heatmap and SU_cf (comparison charts) spreadsheets | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`git-diff-check-service`](https://github.com/uk-gov-mirror/ONSdigital.git-diff-check-service) | Webservice to watch git pushes for potentially sensitive data | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`github-2fa-reporter`](https://github.com/uk-gov-mirror/ONSdigital.github-2fa-reporter) | Go application that consumes the GitHub GraphQL API and posts a Slack message containing details of GitHub users with 2FA disabled. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`github-auditor`](https://github.com/uk-gov-mirror/ONSdigital.github-auditor) | Go application that consumes the GitHub audit log API and posts Slack alerts for events of interest | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`github-licensing-bot`](https://github.com/uk-gov-mirror/ONSdigital.github-licensing-bot) | Go application that consumes the GitHub GraphQL API and posts a Slack message containing GitHub licensing information. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`github-log-ingester`](https://github.com/uk-gov-mirror/ONSdigital.github-log-ingester) | Sinatra app for logging a GitHub audit log export so it can be ingested by monitoring and management software. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`github-vulnerability-service`](https://github.com/uk-gov-mirror/ONSdigital.github-vulnerability-service) | Github api client for reporting on open vulnerabilities for an Org/Team's repositories | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`go-party`](https://github.com/uk-gov-mirror/ONSdigital.go-party) | Stub implementation of the Party service. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`go-splunk`](https://github.com/uk-gov-mirror/ONSdigital.go-splunk) | Convert google data to JSON logs | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`good-practice-presentation`](https://github.com/uk-gov-mirror/ONSdigital.good-practice-presentation) | Slides presenting on Good Practice and Reproducible Analytical Environments (RAP) for use in the DAP environment | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`gradle-pipeline`](https://github.com/uk-gov-mirror/ONSdigital.gradle-pipeline) | Repository is a test area for developing a releasing strategy using Gradle, similar to that of using Sbt | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`gradle-version-plugin`](https://github.com/uk-gov-mirror/ONSdigital.gradle-version-plugin) | A Gradle plugin with version based tasks | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`hackathon-nov23-team-3`](https://github.com/uk-gov-mirror/ONSdigital.hackathon-nov23-team-3) | Team 3 Hackathon for Copilot | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`hello-terraform`](https://github.com/uk-gov-mirror/ONSdigital.hello-terraform) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`homebrew-retired`](https://github.com/uk-gov-mirror/ONSdigital.homebrew-retired) | A homebrew tap to maintain formulae retired by homebrew | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`icd11-ons-english-dictionary`](https://github.com/uk-gov-mirror/ONSdigital.icd11-ons-english-dictionary) | Sharing the ICD-11 English dictionary developed by ONS | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`ips_common`](https://github.com/uk-gov-mirror/ONSdigital.ips_common) | Common functions for the IPS project | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`ips_dave_azure`](https://github.com/uk-gov-mirror/ONSdigital.ips_dave_azure) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`ips_elinor_pipeline`](https://github.com/uk-gov-mirror/ONSdigital.ips_elinor_pipeline) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`java-component`](https://github.com/uk-gov-mirror/ONSdigital.java-component) | Docker container for building a Java project that runs an application server on 8080 | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`java-node-phantom-component`](https://github.com/uk-gov-mirror/ONSdigital.java-node-phantom-component) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`java-node-phantom-ghostscript-component`](https://github.com/uk-gov-mirror/ONSdigital.java-node-phantom-ghostscript-component) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`java-phantom-component`](https://github.com/uk-gov-mirror/ONSdigital.java-phantom-component) |  | 2026-10-27 |
