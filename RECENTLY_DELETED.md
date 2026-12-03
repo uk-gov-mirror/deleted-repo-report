@@ -6,6 +6,13 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [ONSdigital](https://github.com/ONSdigital) | [`dis-design-system-go`](https://github.com/uk-gov-mirror/ONSdigital.dis-design-system-go) | A rendering library for Dissemination frontend go microservices. dis-design-system-go contains template, localisations, model structs, css and javascript that are core to all dissemination frontend services. | 2026-12-03 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dis-python-logger`](https://github.com/uk-gov-mirror/ONSdigital.dis-python-logger) | A logging library to be used for python projects in Dissemination | 2026-12-03 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dis-vulncheck`](https://github.com/uk-gov-mirror/ONSdigital.dis-vulncheck) | A wrapper for govulncheck to allow exclusions | 2026-12-03 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dp-authorisation-java`](https://github.com/uk-gov-mirror/ONSdigital.dp-authorisation-java) |  | 2026-12-03 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dp-dataset-exporter-xlsx`](https://github.com/uk-gov-mirror/ONSdigital.dp-dataset-exporter-xlsx) | A services that converts an exported dataset to the XLSX format  | 2026-12-03 |
+| [UKHO](https://github.com/UKHO) | [`tfmodule-alz-front-door-compliant`](https://github.com/uk-gov-mirror/UKHO.tfmodule-alz-front-door-compliant) | Azure Front Door compliant Terraform modules with platform/delivery team separation | 2026-12-03 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`hmpps-github-actions-runner`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-github-actions-runner) | Github runner for HMPPS projects | 2026-12-03 |
 | [CPS-Innovation](https://github.com/CPS-Innovation) | [`.github`](https://github.com/uk-gov-mirror/CPS-Innovation..github) |  | 2026-12-01 |
 | [CPS-Innovation](https://github.com/CPS-Innovation) | [`advocate-panel-application`](https://github.com/uk-gov-mirror/CPS-Innovation.advocate-panel-application) |  | 2026-12-01 |
 | [HO-CTO](https://github.com/HO-CTO) | [`gitlab-middleman`](https://github.com/uk-gov-mirror/HO-CTO.gitlab-middleman) |  | 2026-12-01 |
@@ -999,10 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-survey-launcher-deploy`](https://github.com/uk-gov-mirror/ONSdigital.eq-survey-launcher-deploy) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-survey-matrix`](https://github.com/uk-gov-mirror/ONSdigital.eq-survey-matrix) | Using jsonnet to create survey representations | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-survey-register`](https://github.com/uk-gov-mirror/ONSdigital.eq-survey-register) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-survey-runner-deploy`](https://github.com/uk-gov-mirror/ONSdigital.eq-survey-runner-deploy) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-terraform-elasticsearch`](https://github.com/uk-gov-mirror/ONSdigital.eq-terraform-elasticsearch) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-algo-poc`](https://github.com/uk-gov-mirror/ONSdigital.es-algo-poc) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-concourse-secrets-management`](https://github.com/uk-gov-mirror/ONSdigital.es-concourse-secrets-management) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-devops-script-test-df`](https://github.com/uk-gov-mirror/ONSdigital.es-devops-script-test-df) | A test of the new devops scripts readme. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-docker-base-image`](https://github.com/uk-gov-mirror/ONSdigital.es-docker-base-image) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`es-glue-tests`](https://github.com/uk-gov-mirror/ONSdigital.es-glue-tests) | AWS Glue Testing | 2026-10-27 |

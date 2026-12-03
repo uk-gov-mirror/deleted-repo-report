@@ -5217,6 +5217,16 @@
     "original_url": "https://github.com/ONSdigital/dis-dataset-catalogue-tests"
   },
   {
+    "deleted_on": "2026-12-03",
+    "description": "A rendering library for Dissemination frontend go microservices. dis-design-system-go contains template, localisations, model structs, css and javascript that are core to all dissemination frontend services.",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-design-system-go",
+    "mirror_name": "ONSdigital.dis-design-system-go",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-design-system-go",
+    "name": "dis-design-system-go",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-design-system-go"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": null,
     "full_name": "uk-gov-mirror/ONSdigital.dis-django-behave-spike",
@@ -5265,6 +5275,16 @@
     "name": "dis-migration-service",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dis-migration-service"
+  },
+  {
+    "deleted_on": "2026-12-03",
+    "description": "A logging library to be used for python projects in Dissemination",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-python-logger",
+    "mirror_name": "ONSdigital.dis-python-logger",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-python-logger",
+    "name": "dis-python-logger",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-python-logger"
   },
   {
     "deleted_on": "2026-11-17",
@@ -5365,6 +5385,16 @@
     "name": "dis-test-cli",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dis-test-cli"
+  },
+  {
+    "deleted_on": "2026-12-03",
+    "description": "A wrapper for govulncheck to allow exclusions",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-vulncheck",
+    "mirror_name": "ONSdigital.dis-vulncheck",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-vulncheck",
+    "name": "dis-vulncheck",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-vulncheck"
   },
   {
     "deleted_on": "2026-10-27",
@@ -5525,6 +5555,16 @@
     "name": "dp-authorisation",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dp-authorisation"
+  },
+  {
+    "deleted_on": "2026-12-03",
+    "description": null,
+    "full_name": "uk-gov-mirror/ONSdigital.dp-authorisation-java",
+    "mirror_name": "ONSdigital.dp-authorisation-java",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-authorisation-java",
+    "name": "dp-authorisation-java",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-authorisation-java"
   },
   {
     "approximate_date_source": "archive.org-gh-repo",
@@ -5938,6 +5978,16 @@
     "name": "dp-dataset-exporter",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dp-dataset-exporter"
+  },
+  {
+    "deleted_on": "2026-12-03",
+    "description": "A services that converts an exported dataset to the XLSX format ",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-dataset-exporter-xlsx",
+    "mirror_name": "ONSdigital.dp-dataset-exporter-xlsx",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-dataset-exporter-xlsx",
+    "name": "dp-dataset-exporter-xlsx",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-dataset-exporter-xlsx"
   },
   {
     "deleted_on": "2026-10-27",
@@ -15846,6 +15896,16 @@
     "name": "idam-azure-dashboard-fido-adoption-reporting",
     "org": "UKHO",
     "original_url": "https://github.com/UKHO/idam-azure-dashboard-fido-adoption-reporting"
+  },
+  {
+    "deleted_on": "2026-12-03",
+    "description": "Azure Front Door compliant Terraform modules with platform/delivery team separation",
+    "full_name": "uk-gov-mirror/UKHO.tfmodule-alz-front-door-compliant",
+    "mirror_name": "UKHO.tfmodule-alz-front-door-compliant",
+    "mirror_url": "https://github.com/uk-gov-mirror/UKHO.tfmodule-alz-front-door-compliant",
+    "name": "tfmodule-alz-front-door-compliant",
+    "org": "UKHO",
+    "original_url": "https://github.com/UKHO/tfmodule-alz-front-door-compliant"
   },
   {
     "deleted_on": "2026-08-11",
@@ -29018,6 +29078,16 @@
     "name": "hmpps-estate-map",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-estate-map"
+  },
+  {
+    "deleted_on": "2026-12-03",
+    "description": "Github runner for HMPPS projects",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-github-actions-runner",
+    "mirror_name": "ministryofjustice.hmpps-github-actions-runner",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-github-actions-runner",
+    "name": "hmpps-github-actions-runner",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-github-actions-runner"
   },
   {
     "deleted_on": "2026-08-11",
