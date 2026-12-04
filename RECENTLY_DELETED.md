@@ -6,6 +6,15 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-fcs`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs) | funding-service-fcs | 2026-12-04 |
+| [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-fcs-crm-data-export`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-crm-data-export) | FCS CRM Data Export  | 2026-12-04 |
+| [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-fcs-devops`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-devops) |  | 2026-12-04 |
+| [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-fcs-tools`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-tools) | FCS Tool Repo | 2026-12-04 |
+| [DHCW-Digital-Health-and-Care-Wales](https://github.com/DHCW-Digital-Health-and-Care-Wales) | [`dhcw-vaccine-roadmap`](https://github.com/uk-gov-mirror/DHCW-Digital-Health-and-Care-Wales.dhcw-vaccine-roadmap) | Public roadmap for Wales' digitally enabled Vaccination Service.  | 2026-12-04 |
+| [companieshouse](https://github.com/companieshouse) | [`weblate-terraform`](https://github.com/uk-gov-mirror/companieshouse.weblate-terraform) | CH repo for Weblate | 2026-12-04 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`create-and-vary-a-licence-api`](https://github.com/uk-gov-mirror/ministryofjustice.create-and-vary-a-licence-api) | Create and vary a licence API | 2026-12-04 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`staff-identity-idam-observability`](https://github.com/uk-gov-mirror/ministryofjustice.staff-identity-idam-observability) | Holds the configuration and documentation for running automated logging and visualisation of Entra ID services. | 2026-12-04 |
+| [nhsdigital](https://github.com/nhsdigital) | [`prototype-nhs-ssr`](https://github.com/uk-gov-mirror/nhsdigital.prototype-nhs-ssr) |  | 2026-12-04 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dis-design-system-go`](https://github.com/uk-gov-mirror/ONSdigital.dis-design-system-go) | A rendering library for Dissemination frontend go microservices. dis-design-system-go contains template, localisations, model structs, css and javascript that are core to all dissemination frontend services. | 2026-12-03 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dis-python-logger`](https://github.com/uk-gov-mirror/ONSdigital.dis-python-logger) | A logging library to be used for python projects in Dissemination | 2026-12-03 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dis-vulncheck`](https://github.com/uk-gov-mirror/ONSdigital.dis-vulncheck) | A wrapper for govulncheck to allow exclusions | 2026-12-03 |
@@ -997,12 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-runner-docker-tinyproxy`](https://github.com/uk-gov-mirror/ONSdigital.eq-runner-docker-tinyproxy) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-sass`](https://github.com/uk-gov-mirror/ONSdigital.eq-sass) | EQ Sass framework | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-schema`](https://github.com/uk-gov-mirror/ONSdigital.eq-schema) | The schema parser and questionnaire model | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-smoke-test`](https://github.com/uk-gov-mirror/ONSdigital.eq-smoke-test) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-smoke-tests`](https://github.com/uk-gov-mirror/ONSdigital.eq-smoke-tests) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-spikes`](https://github.com/uk-gov-mirror/ONSdigital.eq-spikes) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-style-guide`](https://github.com/uk-gov-mirror/ONSdigital.eq-style-guide) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-submitter`](https://github.com/uk-gov-mirror/ONSdigital.eq-submitter) | EQ Submitter, pulls data off of a queue and submits it to downstream data collection systems. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-suggest-api`](https://github.com/uk-gov-mirror/ONSdigital.eq-suggest-api) | Provides a simple ReST service that enables a range of data sets to be queried with arbitrary terms - intended for consumption by eq-survey-runner | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-survey-launcher-deploy`](https://github.com/uk-gov-mirror/ONSdigital.eq-survey-launcher-deploy) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-survey-matrix`](https://github.com/uk-gov-mirror/ONSdigital.eq-survey-matrix) | Using jsonnet to create survey representations | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-survey-register`](https://github.com/uk-gov-mirror/ONSdigital.eq-survey-register) |  | 2026-10-27 |

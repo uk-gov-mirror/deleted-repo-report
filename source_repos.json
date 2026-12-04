@@ -873,6 +873,46 @@
     "original_url": "https://github.com/DFE-Digital/funding-service-df-submissions-func"
   },
   {
+    "deleted_on": "2026-12-04",
+    "description": "funding-service-fcs",
+    "full_name": "uk-gov-mirror/DFE-Digital.funding-service-fcs",
+    "mirror_name": "DFE-Digital.funding-service-fcs",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs",
+    "name": "funding-service-fcs",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/funding-service-fcs"
+  },
+  {
+    "deleted_on": "2026-12-04",
+    "description": "FCS CRM Data Export ",
+    "full_name": "uk-gov-mirror/DFE-Digital.funding-service-fcs-crm-data-export",
+    "mirror_name": "DFE-Digital.funding-service-fcs-crm-data-export",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-crm-data-export",
+    "name": "funding-service-fcs-crm-data-export",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/funding-service-fcs-crm-data-export"
+  },
+  {
+    "deleted_on": "2026-12-04",
+    "description": null,
+    "full_name": "uk-gov-mirror/DFE-Digital.funding-service-fcs-devops",
+    "mirror_name": "DFE-Digital.funding-service-fcs-devops",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-devops",
+    "name": "funding-service-fcs-devops",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/funding-service-fcs-devops"
+  },
+  {
+    "deleted_on": "2026-12-04",
+    "description": "FCS Tool Repo",
+    "full_name": "uk-gov-mirror/DFE-Digital.funding-service-fcs-tools",
+    "mirror_name": "DFE-Digital.funding-service-fcs-tools",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-tools",
+    "name": "funding-service-fcs-tools",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/funding-service-fcs-tools"
+  },
+  {
     "deleted_on": "2026-11-14",
     "description": "The Funding Calculation Service (FCS) supports the management, calculation, allocation, and administration of funding and contracts across the Funding & Contracts platform.",
     "full_name": "uk-gov-mirror/DFE-Digital.funding-service-fcs.replaced.2026-11-13",
@@ -1253,6 +1293,16 @@
     "name": "tra-backstage-poc",
     "org": "DFE-Digital",
     "original_url": "https://github.com/DFE-Digital/tra-backstage-poc"
+  },
+  {
+    "deleted_on": "2026-12-04",
+    "description": "Public roadmap for Wales' digitally enabled Vaccination Service. ",
+    "full_name": "uk-gov-mirror/DHCW-Digital-Health-and-Care-Wales.dhcw-vaccine-roadmap",
+    "mirror_name": "DHCW-Digital-Health-and-Care-Wales.dhcw-vaccine-roadmap",
+    "mirror_url": "https://github.com/uk-gov-mirror/DHCW-Digital-Health-and-Care-Wales.dhcw-vaccine-roadmap",
+    "name": "dhcw-vaccine-roadmap",
+    "org": "DHCW-Digital-Health-and-Care-Wales",
+    "original_url": "https://github.com/DHCW-Digital-Health-and-Care-Wales/dhcw-vaccine-roadmap"
   },
   {
     "deleted_on": "2026-09-30",
@@ -17892,6 +17942,16 @@
     "original_url": "https://github.com/companieshouse/webincs-reskin-prototype"
   },
   {
+    "deleted_on": "2026-12-04",
+    "description": "CH repo for Weblate",
+    "full_name": "uk-gov-mirror/companieshouse.weblate-terraform",
+    "mirror_name": "companieshouse.weblate-terraform",
+    "mirror_url": "https://github.com/uk-gov-mirror/companieshouse.weblate-terraform",
+    "name": "weblate-terraform",
+    "org": "companieshouse",
+    "original_url": "https://github.com/companieshouse/weblate-terraform"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2026-03-09",
     "description": "temp repo to test weblate",
@@ -27859,6 +27919,16 @@
     "original_url": "https://github.com/ministryofjustice/court-list-splitter"
   },
   {
+    "deleted_on": "2026-12-04",
+    "description": "Create and vary a licence API",
+    "full_name": "uk-gov-mirror/ministryofjustice.create-and-vary-a-licence-api",
+    "mirror_name": "ministryofjustice.create-and-vary-a-licence-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.create-and-vary-a-licence-api",
+    "name": "create-and-vary-a-licence-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/create-and-vary-a-licence-api"
+  },
+  {
     "deleted_on": "2026-11-03",
     "description": "Create and vary a licence wiremock that mimics delius",
     "full_name": "uk-gov-mirror/ministryofjustice.create-and-vary-a-licence-wiremock",
@@ -32112,6 +32182,16 @@
     "name": "staff-identity-idam-entra-infra",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/staff-identity-idam-entra-infra"
+  },
+  {
+    "deleted_on": "2026-12-04",
+    "description": "Holds the configuration and documentation for running automated logging and visualisation of Entra ID services.",
+    "full_name": "uk-gov-mirror/ministryofjustice.staff-identity-idam-observability",
+    "mirror_name": "ministryofjustice.staff-identity-idam-observability",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.staff-identity-idam-observability",
+    "name": "staff-identity-idam-observability",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/staff-identity-idam-observability"
   },
   {
     "deleted_on": "2026-10-02",
@@ -37365,6 +37445,16 @@
     "name": "prototype-nhs-caas",
     "org": "nhsdigital",
     "original_url": "https://github.com/nhsdigital/prototype-nhs-caas"
+  },
+  {
+    "deleted_on": "2026-12-04",
+    "description": null,
+    "full_name": "uk-gov-mirror/nhsdigital.prototype-nhs-ssr",
+    "mirror_name": "nhsdigital.prototype-nhs-ssr",
+    "mirror_url": "https://github.com/uk-gov-mirror/nhsdigital.prototype-nhs-ssr",
+    "name": "prototype-nhs-ssr",
+    "org": "nhsdigital",
+    "original_url": "https://github.com/nhsdigital/prototype-nhs-ssr"
   },
   {
     "deleted_on": "2026-09-18",

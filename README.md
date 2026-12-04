@@ -1,7 +1,7 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3774**
-Organisations affected: **100**
+Total deleted repositories: **3783**
+Organisations affected: **101**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
 
@@ -10,7 +10,7 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 53]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 62]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
@@ -18,19 +18,19 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
 | [ONSdigital](https://github.com/ONSdigital) | [**1078**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 88.5% |
-| [ministryofjustice](https://github.com/ministryofjustice) | [**529**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 26.1% |
-| [nhsdigital](https://github.com/nhsdigital) | [**274**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.1% |
+| [ministryofjustice](https://github.com/ministryofjustice) | [**531**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 26.2% |
+| [nhsdigital](https://github.com/nhsdigital) | [**275**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.4% |
 | [hmrc](https://github.com/hmrc) | [**225**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
 | [defra](https://github.com/defra) | [**208**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.7% |
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
 | [UKHomeOffice](https://github.com/UKHomeOffice) | [**117**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
-| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 80.6% |
+| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 75.9% |
 | [moj-analytical-services](https://github.com/moj-analytical-services) | [**65**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22moj-analytical-services.%22) | 78.3% |
-| [DFE-Digital](https://github.com/DFE-Digital) | [**56**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 5.9% |
+| [DFE-Digital](https://github.com/DFE-Digital) | [**60**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.4% |
 | [CPS-Innovation](https://github.com/CPS-Innovation) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CPS-Innovation.%22) | 100.0% |
+| [companieshouse](https://github.com/companieshouse) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22companieshouse.%22) | 6.6% |
 | [ukwa](https://github.com/ukwa) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukwa.%22) | 46.1% |
-| [companieshouse](https://github.com/companieshouse) | [**46**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22companieshouse.%22) | 6.5% |
 | [nhsconnect](https://github.com/nhsconnect) | [**46**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsconnect.%22) | 26.9% |
 | [dwp](https://github.com/dwp) | [**45**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dwp.%22) | 6.3% |
 | [ONS-Innovation](https://github.com/ONS-Innovation) | [**44**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONS-Innovation.%22) | 38.3% |
@@ -81,10 +81,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [dstl](https://github.com/dstl) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dstl.%22) | 5.9% |
 | [ukhsa-collaboration](https://github.com/ukhsa-collaboration) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukhsa-collaboration.%22) | 1.2% |
 | [uktrade-recruitment](https://github.com/uktrade-recruitment) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22uktrade-recruitment.%22) | 50.0% |
-| [uktrade](https://github.com/uktrade) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22uktrade.%22) | 4.5% |
+| [uktrade](https://github.com/uktrade) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22uktrade.%22) | 4.7% |
 | [CefasRepRes](https://github.com/CefasRepRes) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CefasRepRes.%22) | 1.2% |
 | [Civil-Service-Human-Resources](https://github.com/Civil-Service-Human-Resources) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Civil-Service-Human-Resources.%22) | 2.1% |
 | [Crown-Commercial-Service](https://github.com/Crown-Commercial-Service) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Crown-Commercial-Service.%22) | 0.5% |
+| [DHCW-Digital-Health-and-Care-Wales](https://github.com/DHCW-Digital-Health-and-Care-Wales) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DHCW-Digital-Health-and-Care-Wales.%22) | 3.4% |
 | [Defra-Data-Science-Centre-of-Excellence](https://github.com/Defra-Data-Science-Centre-of-Excellence) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Defra-Data-Science-Centre-of-Excellence.%22) | 2.3% |
 | [Defra-pEPR-Modelling-Team](https://github.com/Defra-pEPR-Modelling-Team) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Defra-pEPR-Modelling-Team.%22) | 100.0% |
 | [HO-CTO](https://github.com/HO-CTO) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22HO-CTO.%22) | 16.7% |
@@ -1201,10 +1202,12 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`blaise-pubsub-functions`](https://github.com/uk-gov-mirror/ONSdigital.blaise-pubsub-functions) |  | 2020-08-28* |
 | [`takeon-ServerlessUI-multiplescreens`](https://github.com/uk-gov-mirror/ONSdigital.takeon-ServerlessUI-multiplescreens) |  |  |
 
-## [ministryofjustice](https://github.com/ministryofjustice) (529)
+## [ministryofjustice](https://github.com/ministryofjustice) (531)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`create-and-vary-a-licence-api`](https://github.com/uk-gov-mirror/ministryofjustice.create-and-vary-a-licence-api) | Create and vary a licence API | 2026-12-04 |
+| [`staff-identity-idam-observability`](https://github.com/uk-gov-mirror/ministryofjustice.staff-identity-idam-observability) | Holds the configuration and documentation for running automated logging and visualisation of Entra ID services. | 2026-12-04 |
 | [`hmpps-github-actions-runner`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-github-actions-runner) | Github runner for HMPPS projects | 2026-12-03 |
 | [`hmcts-common-platform-mock-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmcts-common-platform-mock-api) | Mock for HMCTS Common Platform API | 2026-12-01 |
 | [`hmpps-afer-prototype`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-afer-prototype) |  | 2026-12-01 |
@@ -1735,10 +1738,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`hmpps-delius-spg-testing-secure-httpclient`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-delius-spg-testing-secure-httpclient) | Client Library to facilitate message signing and mutual TLS connectivty | 2020-05-15* |
 | [`civil-enforcement-prototype`](https://github.com/uk-gov-mirror/ministryofjustice.civil-enforcement-prototype) | Citizen facing application prototype for Civil Enforcement |  |
 
-## [nhsdigital](https://github.com/nhsdigital) (274)
+## [nhsdigital](https://github.com/nhsdigital) (275)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`prototype-nhs-ssr`](https://github.com/uk-gov-mirror/nhsdigital.prototype-nhs-ssr) |  | 2026-12-04 |
 | [`mya-prototype`](https://github.com/uk-gov-mirror/nhsdigital.mya-prototype) |  | 2026-11-25 |
 | [`mya-provocotype`](https://github.com/uk-gov-mirror/nhsdigital.mya-provocotype) |  | 2026-11-25 |
 | [`nhs-notify-digital-letters-onboarding.replaced.2026-10-23`](https://github.com/uk-gov-mirror/nhsdigital.nhs-notify-digital-letters-onboarding.replaced.2026-10-23) |  | 2026-10-24 |
@@ -3077,10 +3081,14 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`occupeye_shiny_app`](https://github.com/uk-gov-mirror/moj-analytical-services.occupeye_shiny_app) |  | 2020-10-19* |
 | [`sr_prioritisation_chart`](https://github.com/uk-gov-mirror/moj-analytical-services.sr_prioritisation_chart) |  | 2020-09-12* |
 
-## [DFE-Digital](https://github.com/DFE-Digital) (56)
+## [DFE-Digital](https://github.com/DFE-Digital) (60)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`funding-service-fcs`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs) | funding-service-fcs | 2026-12-04 |
+| [`funding-service-fcs-crm-data-export`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-crm-data-export) | FCS CRM Data Export  | 2026-12-04 |
+| [`funding-service-fcs-devops`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-devops) |  | 2026-12-04 |
+| [`funding-service-fcs-tools`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-tools) | FCS Tool Repo | 2026-12-04 |
 | [`test-prototype.replaced.2026-09-03`](https://github.com/uk-gov-mirror/DFE-Digital.test-prototype.replaced.2026-09-03) | A prototype for testing Cloud Platform's OIDC implementation | 2026-11-27 |
 | [`funding-service-fcs.replaced.2026-11-13`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs.replaced.2026-11-13) | The Funding Calculation Service (FCS) supports the management, calculation, allocation, and administration of funding and contracts across the Funding & Contracts platform. | 2026-11-14 |
 | [`funding-service-cfs-backend`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-cfs-backend) | Backend services for the Calculate Funding platform, responsible for funding calculations, orchestration, and related APIs. | 2026-10-28 |
@@ -3190,6 +3198,58 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`Rumpole`](https://github.com/uk-gov-mirror/CPS-Innovation.Rumpole) |  | 2023-01-27* |
 | [`RumpolePipeline`](https://github.com/uk-gov-mirror/CPS-Innovation.RumpolePipeline) |  | 2023-01-27* |
 
+## [companieshouse](https://github.com/companieshouse) (47)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`weblate-terraform`](https://github.com/uk-gov-mirror/companieshouse.weblate-terraform) | CH repo for Weblate | 2026-12-04 |
+| [`fission-postman-tests`](https://github.com/uk-gov-mirror/companieshouse.fission-postman-tests) | Team Fission's version-controlled Postman API collections, environments and automated API tests. | 2026-11-25 |
+| [`insolvency-poc`](https://github.com/uk-gov-mirror/companieshouse.insolvency-poc) |  | 2026-10-10 |
+| [`infrastructure-packer-runner`](https://github.com/uk-gov-mirror/companieshouse.infrastructure-packer-runner) | Provides a Docker image to run packer builds | 2026-09-25 |
+| [`bulk-outputs-aws.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.bulk-outputs-aws.replaced.2026-09-03) |  | 2026-09-03 |
+| [`ch-design-system.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.ch-design-system.replaced.2026-09-03) | The Companies House design system and docs | 2026-09-03 |
+| [`node-web-starter.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.node-web-starter.replaced.2026-09-03) | A starter project for web applications built with Node | 2026-09-03 |
+| [`registers-data-api.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.registers-data-api.replaced.2026-09-03) | REST API handling the company register data set. | 2026-09-03 |
+| [`innovation-accounts-statistics-tool`](https://github.com/uk-gov-mirror/companieshouse.innovation-accounts-statistics-tool) | A statistics tool for the company-accounts project | 2026-08-14 |
+| [`account-validator-web`](https://github.com/uk-gov-mirror/companieshouse.account-validator-web) | A web frontend for the account-validation service, allowing users to test XBRL validation on their accounts. | 2026-05-27* |
+| [`acsp-manage-users-web`](https://github.com/uk-gov-mirror/companieshouse.acsp-manage-users-web) |  | 2026-05-27* |
+| [`your-companies-web`](https://github.com/uk-gov-mirror/companieshouse.your-companies-web) | its a webapp to define your companies journey | 2026-05-27* |
+| [`certificates.orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.certificates.orders.api.ch.gov.uk) | CH API handling CRUD operations on certificate items for the CH Ordering Service | 2026-04-28* |
+| [`certified-copies.orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.certified-copies.orders.api.ch.gov.uk) | CHS API using Java Springboot to enable certified copies to be ordered. | 2026-04-28* |
+| [`missing-image-delivery.orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.missing-image-delivery.orders.api.ch.gov.uk) | CHS API using Java Springboot to enable scan upon demand requests to be ordered. | 2026-04-28* |
+| [`orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.orders.api.ch.gov.uk) | API handling CRUD operations on CH Ordering Service | 2026-04-28* |
+| [`ansible-role-informix-db`](https://github.com/uk-gov-mirror/companieshouse.ansible-role-informix-db) | An Ansible Galaxy role for configuring IBM Informix databases, including initialising dbspaces and chunks | 2026-04-06* |
+| [`company-profile-api`](https://github.com/uk-gov-mirror/companieshouse.company-profile-api) | Company Profile API | 2026-04-06* |
+| [`weblate-test1`](https://github.com/uk-gov-mirror/companieshouse.weblate-test1) | temp repo to test weblate | 2026-03-09* |
+| [`company-links-consumer`](https://github.com/uk-gov-mirror/companieshouse.company-links-consumer) | company-links-consumer | 2025-11-11* |
+| [`efs-submission-web`](https://github.com/uk-gov-mirror/companieshouse.efs-submission-web) | The Emergency Filing Service web application allows users to file forms by uploading electronic documents. | 2025-11-11* |
+| [`psc-extensions-api`](https://github.com/uk-gov-mirror/companieshouse.psc-extensions-api) | psc-extensions-api is a Spring Boot REST API which forms part of the Identification Verification (IDV) service and is responsible for handling and processing PSC Extention requests. | 2025-11-10* |
+| [`onboarding-portal-cms`](https://github.com/uk-gov-mirror/companieshouse.onboarding-portal-cms) |  | 2025-10-24* |
+| [`ewf-terraform`](https://github.com/uk-gov-mirror/companieshouse.ewf-terraform) |  | 2025-10-16* |
+| [`unix-dev-terraform`](https://github.com/uk-gov-mirror/companieshouse.unix-dev-terraform) | Terraform AWS dev environment  | 2025-10-14* |
+| [`acsp-manage-users-api`](https://github.com/uk-gov-mirror/companieshouse.acsp-manage-users-api) | API to manage users and  roles for an ACSP | 2025-09-18* |
+| [`digital-certified-copy-processor`](https://github.com/uk-gov-mirror/companieshouse.digital-certified-copy-processor) | Consuming messages from the item-ordered-certified-copy Kafka topic | 2025-08-21* |
+| [`charges-delta-consumer`](https://github.com/uk-gov-mirror/companieshouse.charges-delta-consumer) | charges-delta-consumer is responsible for transforming charges data from the charges-delta kafka as part of chips and chs data sync | 2025-08-01* |
+| [`ddat-scoring-app`](https://github.com/uk-gov-mirror/companieshouse.ddat-scoring-app) | Simple Express App for producing | 2025-03-12* |
+| [`ch-account-ui`](https://github.com/uk-gov-mirror/companieshouse.ch-account-ui) |  | 2021-04-20* |
+| [`psc-discrepancies.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.psc-discrepancies.api.ch.gov.uk) | The Companies House API for handling PSC discrepancies | 2021-04-19* |
+| [`psc-discrepancies.web.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.psc-discrepancies.web.ch.gov.uk) | Web application to gather PSC discrepancies from obliged entities. | 2021-04-16* |
+| [`ocr-api-consumer`](https://github.com/uk-gov-mirror/companieshouse.ocr-api-consumer) | Service to consume requests for extraction of text from images and manage the requests to the OCR API | 2021-03-31* |
+| [`swagger-fixer`](https://github.com/uk-gov-mirror/companieshouse.swagger-fixer) | Fixer for invalid swagger 1.2 and swagger 2.0 specs | 2021-01-02* |
+| [`cypress-webfiling`](https://github.com/uk-gov-mirror/companieshouse.cypress-webfiling) | Webfiling - accessibility | 2020-12-27* |
+| [`taf-upload-poc`](https://github.com/uk-gov-mirror/companieshouse.taf-upload-poc) |  | 2020-12-23* |
+| [`ansible-role-aws-command-line-interface`](https://github.com/uk-gov-mirror/companieshouse.ansible-role-aws-command-line-interface) | An Ansible Galaxy role for installing the AWS Command Line Interface tool | 2020-12-21* |
+| [`mongo-to-s3-export`](https://github.com/uk-gov-mirror/companieshouse.mongo-to-s3-export) | Lambda to export mongodb to S3. | 2020-12-08* |
+| [`chs-prototype`](https://github.com/uk-gov-mirror/companieshouse.chs-prototype) | UX prototype for CHS | 2020-12-06* |
+| [`poc-js-logger`](https://github.com/uk-gov-mirror/companieshouse.poc-js-logger) | PoC for logging in JavaScript for Node.JS applications | 2020-12-05* |
+| [`HtmlToPdfConverterTestTool`](https://github.com/uk-gov-mirror/companieshouse.HtmlToPdfConverterTestTool) | A tool that allows testing of the conversion so that we can test in isolation and avoid using paper prints. | 2020-11-21* |
+| [`terraform-library-elasticsearch`](https://github.com/uk-gov-mirror/companieshouse.terraform-library-elasticsearch) | Terraform library providing Elastic Search Clusters | 2020-11-08* |
+| [`service-topology-web`](https://github.com/uk-gov-mirror/companieshouse.service-topology-web) |  | 2020-10-03* |
+| [`ci-perl-build-legacy`](https://github.com/uk-gov-mirror/companieshouse.ci-perl-build-legacy) |  | 2020-08-12* |
+| [`chl-database-terraform`](https://github.com/uk-gov-mirror/companieshouse.chl-database-terraform) |  | 2020-07-29* |
+| [`taf-bris`](https://github.com/uk-gov-mirror/companieshouse.taf-bris) | Automated tests for the BRIS project | 2020-02-10* |
+| [`webincs-reskin-prototype`](https://github.com/uk-gov-mirror/companieshouse.webincs-reskin-prototype) |  |  |
+
 ## [ukwa](https://github.com/ukwa) (47)
 
 | Repository | Description | Deleted On |
@@ -3241,57 +3301,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`archives-unleashed-olympics`](https://github.com/uk-gov-mirror/ukwa.archives-unleashed-olympics) |  | 2020-09-14* |
 | [`docker-hypercored`](https://github.com/uk-gov-mirror/ukwa.docker-hypercored) | A containerised Dat server for experimental dataset hosting. | 2020-09-08* |
 | [`file-archive-recordreader`](https://github.com/uk-gov-mirror/ukwa.file-archive-recordreader) | File Archive RecordReader |  |
-
-## [companieshouse](https://github.com/companieshouse) (46)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`fission-postman-tests`](https://github.com/uk-gov-mirror/companieshouse.fission-postman-tests) | Team Fission's version-controlled Postman API collections, environments and automated API tests. | 2026-11-25 |
-| [`insolvency-poc`](https://github.com/uk-gov-mirror/companieshouse.insolvency-poc) |  | 2026-10-10 |
-| [`infrastructure-packer-runner`](https://github.com/uk-gov-mirror/companieshouse.infrastructure-packer-runner) | Provides a Docker image to run packer builds | 2026-09-25 |
-| [`bulk-outputs-aws.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.bulk-outputs-aws.replaced.2026-09-03) |  | 2026-09-03 |
-| [`ch-design-system.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.ch-design-system.replaced.2026-09-03) | The Companies House design system and docs | 2026-09-03 |
-| [`node-web-starter.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.node-web-starter.replaced.2026-09-03) | A starter project for web applications built with Node | 2026-09-03 |
-| [`registers-data-api.replaced.2026-09-03`](https://github.com/uk-gov-mirror/companieshouse.registers-data-api.replaced.2026-09-03) | REST API handling the company register data set. | 2026-09-03 |
-| [`innovation-accounts-statistics-tool`](https://github.com/uk-gov-mirror/companieshouse.innovation-accounts-statistics-tool) | A statistics tool for the company-accounts project | 2026-08-14 |
-| [`account-validator-web`](https://github.com/uk-gov-mirror/companieshouse.account-validator-web) | A web frontend for the account-validation service, allowing users to test XBRL validation on their accounts. | 2026-05-27* |
-| [`acsp-manage-users-web`](https://github.com/uk-gov-mirror/companieshouse.acsp-manage-users-web) |  | 2026-05-27* |
-| [`your-companies-web`](https://github.com/uk-gov-mirror/companieshouse.your-companies-web) | its a webapp to define your companies journey | 2026-05-27* |
-| [`certificates.orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.certificates.orders.api.ch.gov.uk) | CH API handling CRUD operations on certificate items for the CH Ordering Service | 2026-04-28* |
-| [`certified-copies.orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.certified-copies.orders.api.ch.gov.uk) | CHS API using Java Springboot to enable certified copies to be ordered. | 2026-04-28* |
-| [`missing-image-delivery.orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.missing-image-delivery.orders.api.ch.gov.uk) | CHS API using Java Springboot to enable scan upon demand requests to be ordered. | 2026-04-28* |
-| [`orders.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.orders.api.ch.gov.uk) | API handling CRUD operations on CH Ordering Service | 2026-04-28* |
-| [`ansible-role-informix-db`](https://github.com/uk-gov-mirror/companieshouse.ansible-role-informix-db) | An Ansible Galaxy role for configuring IBM Informix databases, including initialising dbspaces and chunks | 2026-04-06* |
-| [`company-profile-api`](https://github.com/uk-gov-mirror/companieshouse.company-profile-api) | Company Profile API | 2026-04-06* |
-| [`weblate-test1`](https://github.com/uk-gov-mirror/companieshouse.weblate-test1) | temp repo to test weblate | 2026-03-09* |
-| [`company-links-consumer`](https://github.com/uk-gov-mirror/companieshouse.company-links-consumer) | company-links-consumer | 2025-11-11* |
-| [`efs-submission-web`](https://github.com/uk-gov-mirror/companieshouse.efs-submission-web) | The Emergency Filing Service web application allows users to file forms by uploading electronic documents. | 2025-11-11* |
-| [`psc-extensions-api`](https://github.com/uk-gov-mirror/companieshouse.psc-extensions-api) | psc-extensions-api is a Spring Boot REST API which forms part of the Identification Verification (IDV) service and is responsible for handling and processing PSC Extention requests. | 2025-11-10* |
-| [`onboarding-portal-cms`](https://github.com/uk-gov-mirror/companieshouse.onboarding-portal-cms) |  | 2025-10-24* |
-| [`ewf-terraform`](https://github.com/uk-gov-mirror/companieshouse.ewf-terraform) |  | 2025-10-16* |
-| [`unix-dev-terraform`](https://github.com/uk-gov-mirror/companieshouse.unix-dev-terraform) | Terraform AWS dev environment  | 2025-10-14* |
-| [`acsp-manage-users-api`](https://github.com/uk-gov-mirror/companieshouse.acsp-manage-users-api) | API to manage users and  roles for an ACSP | 2025-09-18* |
-| [`digital-certified-copy-processor`](https://github.com/uk-gov-mirror/companieshouse.digital-certified-copy-processor) | Consuming messages from the item-ordered-certified-copy Kafka topic | 2025-08-21* |
-| [`charges-delta-consumer`](https://github.com/uk-gov-mirror/companieshouse.charges-delta-consumer) | charges-delta-consumer is responsible for transforming charges data from the charges-delta kafka as part of chips and chs data sync | 2025-08-01* |
-| [`ddat-scoring-app`](https://github.com/uk-gov-mirror/companieshouse.ddat-scoring-app) | Simple Express App for producing | 2025-03-12* |
-| [`ch-account-ui`](https://github.com/uk-gov-mirror/companieshouse.ch-account-ui) |  | 2021-04-20* |
-| [`psc-discrepancies.api.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.psc-discrepancies.api.ch.gov.uk) | The Companies House API for handling PSC discrepancies | 2021-04-19* |
-| [`psc-discrepancies.web.ch.gov.uk`](https://github.com/uk-gov-mirror/companieshouse.psc-discrepancies.web.ch.gov.uk) | Web application to gather PSC discrepancies from obliged entities. | 2021-04-16* |
-| [`ocr-api-consumer`](https://github.com/uk-gov-mirror/companieshouse.ocr-api-consumer) | Service to consume requests for extraction of text from images and manage the requests to the OCR API | 2021-03-31* |
-| [`swagger-fixer`](https://github.com/uk-gov-mirror/companieshouse.swagger-fixer) | Fixer for invalid swagger 1.2 and swagger 2.0 specs | 2021-01-02* |
-| [`cypress-webfiling`](https://github.com/uk-gov-mirror/companieshouse.cypress-webfiling) | Webfiling - accessibility | 2020-12-27* |
-| [`taf-upload-poc`](https://github.com/uk-gov-mirror/companieshouse.taf-upload-poc) |  | 2020-12-23* |
-| [`ansible-role-aws-command-line-interface`](https://github.com/uk-gov-mirror/companieshouse.ansible-role-aws-command-line-interface) | An Ansible Galaxy role for installing the AWS Command Line Interface tool | 2020-12-21* |
-| [`mongo-to-s3-export`](https://github.com/uk-gov-mirror/companieshouse.mongo-to-s3-export) | Lambda to export mongodb to S3. | 2020-12-08* |
-| [`chs-prototype`](https://github.com/uk-gov-mirror/companieshouse.chs-prototype) | UX prototype for CHS | 2020-12-06* |
-| [`poc-js-logger`](https://github.com/uk-gov-mirror/companieshouse.poc-js-logger) | PoC for logging in JavaScript for Node.JS applications | 2020-12-05* |
-| [`HtmlToPdfConverterTestTool`](https://github.com/uk-gov-mirror/companieshouse.HtmlToPdfConverterTestTool) | A tool that allows testing of the conversion so that we can test in isolation and avoid using paper prints. | 2020-11-21* |
-| [`terraform-library-elasticsearch`](https://github.com/uk-gov-mirror/companieshouse.terraform-library-elasticsearch) | Terraform library providing Elastic Search Clusters | 2020-11-08* |
-| [`service-topology-web`](https://github.com/uk-gov-mirror/companieshouse.service-topology-web) |  | 2020-10-03* |
-| [`ci-perl-build-legacy`](https://github.com/uk-gov-mirror/companieshouse.ci-perl-build-legacy) |  | 2020-08-12* |
-| [`chl-database-terraform`](https://github.com/uk-gov-mirror/companieshouse.chl-database-terraform) |  | 2020-07-29* |
-| [`taf-bris`](https://github.com/uk-gov-mirror/companieshouse.taf-bris) | Automated tests for the BRIS project | 2020-02-10* |
-| [`webincs-reskin-prototype`](https://github.com/uk-gov-mirror/companieshouse.webincs-reskin-prototype) |  |  |
 
 ## [nhsconnect](https://github.com/nhsconnect) (46)
 
@@ -4199,6 +4208,12 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | Repository | Description | Deleted On |
 | --- | --- | --- |
 | [`gca-cvt-backend`](https://github.com/uk-gov-mirror/Crown-Commercial-Service.gca-cvt-backend) | Commercial Value Tool backend | 2026-09-10 |
+
+## [DHCW-Digital-Health-and-Care-Wales](https://github.com/DHCW-Digital-Health-and-Care-Wales) (1)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`dhcw-vaccine-roadmap`](https://github.com/uk-gov-mirror/DHCW-Digital-Health-and-Care-Wales.dhcw-vaccine-roadmap) | Public roadmap for Wales' digitally enabled Vaccination Service.  | 2026-12-04 |
 
 ## [Defra-Data-Science-Centre-of-Excellence](https://github.com/Defra-Data-Science-Centre-of-Excellence) (1)
 
