@@ -678,6 +678,16 @@
     "original_url": "https://github.com/DFE-Digital/claim-interface-restructure"
   },
   {
+    "deleted_on": "2026-12-05",
+    "description": "Central Operation performance and compliance reporting product",
+    "full_name": "uk-gov-mirror/DFE-Digital.compass",
+    "mirror_name": "DFE-Digital.compass",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.compass",
+    "name": "compass",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/compass"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-09-19",
     "description": "This is intended for training content designers to use Git, ignore it!",
@@ -1293,6 +1303,16 @@
     "name": "tra-backstage-poc",
     "org": "DFE-Digital",
     "original_url": "https://github.com/DFE-Digital/tra-backstage-poc"
+  },
+  {
+    "deleted_on": "2026-12-05",
+    "description": null,
+    "full_name": "uk-gov-mirror/DHCW-Digital-Health-and-Care-Wales.WAP",
+    "mirror_name": "DHCW-Digital-Health-and-Care-Wales.WAP",
+    "mirror_url": "https://github.com/uk-gov-mirror/DHCW-Digital-Health-and-Care-Wales.WAP",
+    "name": "WAP",
+    "org": "DHCW-Digital-Health-and-Care-Wales",
+    "original_url": "https://github.com/DHCW-Digital-Health-and-Care-Wales/WAP"
   },
   {
     "deleted_on": "2026-12-04",
@@ -5287,6 +5307,16 @@
     "original_url": "https://github.com/ONSdigital/dis-django-behave-spike"
   },
   {
+    "deleted_on": "2026-12-05",
+    "description": "An application to serve dataset overview pages on the ONS website",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-frontend-dataset-controller",
+    "mirror_name": "ONSdigital.dis-frontend-dataset-controller",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-frontend-dataset-controller",
+    "name": "dis-frontend-dataset-controller",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-frontend-dataset-controller"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": "a lambda function for automatic email notification when files are added to encrypted bucket",
     "full_name": "uk-gov-mirror/ONSdigital.dis-lambda-lockbox-email-notification",
@@ -5325,6 +5355,16 @@
     "name": "dis-migration-service",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dis-migration-service"
+  },
+  {
+    "deleted_on": "2026-12-05",
+    "description": "A healthcheck library to be used for python apps in Dissemination.",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-python-healthcheck",
+    "mirror_name": "ONSdigital.dis-python-healthcheck",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-python-healthcheck",
+    "name": "dis-python-healthcheck",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-python-healthcheck"
   },
   {
     "deleted_on": "2026-12-03",
@@ -22535,6 +22575,16 @@
     "name": "pay-migration-test-1",
     "org": "govuk-pay",
     "original_url": "https://github.com/govuk-pay/pay-migration-test-1"
+  },
+  {
+    "deleted_on": "2026-12-05",
+    "description": "innocuous text here",
+    "full_name": "uk-gov-mirror/hmcts.actions-poc",
+    "mirror_name": "hmcts.actions-poc",
+    "mirror_url": "https://github.com/uk-gov-mirror/hmcts.actions-poc",
+    "name": "actions-poc",
+    "org": "hmcts",
+    "original_url": "https://github.com/hmcts/actions-poc"
   },
   {
     "deleted_on": "2026-10-28",

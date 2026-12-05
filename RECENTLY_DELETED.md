@@ -6,6 +6,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [DFE-Digital](https://github.com/DFE-Digital) | [`compass`](https://github.com/uk-gov-mirror/DFE-Digital.compass) | Central Operation performance and compliance reporting product | 2026-12-05 |
+| [DHCW-Digital-Health-and-Care-Wales](https://github.com/DHCW-Digital-Health-and-Care-Wales) | [`WAP`](https://github.com/uk-gov-mirror/DHCW-Digital-Health-and-Care-Wales.WAP) |  | 2026-12-05 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dis-frontend-dataset-controller`](https://github.com/uk-gov-mirror/ONSdigital.dis-frontend-dataset-controller) | An application to serve dataset overview pages on the ONS website | 2026-12-05 |
+| [ONSdigital](https://github.com/ONSdigital) | [`dis-python-healthcheck`](https://github.com/uk-gov-mirror/ONSdigital.dis-python-healthcheck) | A healthcheck library to be used for python apps in Dissemination. | 2026-12-05 |
+| [hmcts](https://github.com/hmcts) | [`actions-poc`](https://github.com/uk-gov-mirror/hmcts.actions-poc) | innocuous text here | 2026-12-05 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-fcs`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs) | funding-service-fcs | 2026-12-04 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-fcs-crm-data-export`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-crm-data-export) | FCS CRM Data Export  | 2026-12-04 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-fcs-devops`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-devops) |  | 2026-12-04 |
@@ -1001,8 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-prototype-offline`](https://github.com/uk-gov-mirror/ONSdigital.eq-prototype-offline) | Offline React/service worker prototype | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-publisher`](https://github.com/uk-gov-mirror/ONSdigital.eq-publisher) | Publisher has moved to | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-questionnaire-registry`](https://github.com/uk-gov-mirror/ONSdigital.eq-questionnaire-registry) | An application to hold eq questionnaire JSON schemas. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-respondent-homepage`](https://github.com/uk-gov-mirror/ONSdigital.eq-respondent-homepage) | Static prototype of the respondent homepage | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-runner-dev-tool-feedback-aggregator`](https://github.com/uk-gov-mirror/ONSdigital.eq-runner-dev-tool-feedback-aggregator) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-runner-docker-tinyproxy`](https://github.com/uk-gov-mirror/ONSdigital.eq-runner-docker-tinyproxy) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-sass`](https://github.com/uk-gov-mirror/ONSdigital.eq-sass) | EQ Sass framework | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`eq-schema`](https://github.com/uk-gov-mirror/ONSdigital.eq-schema) | The schema parser and questionnaire model | 2026-10-27 |
