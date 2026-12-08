@@ -27529,6 +27529,16 @@
     "original_url": "https://github.com/ministryofjustice/CCCD-prototype-kit-ext"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Claim for Crown Court Defence, formerly Advocate Defence Payments (ADP), aka Crime Billing Online (CBO)",
+    "full_name": "uk-gov-mirror/ministryofjustice.Claim-for-Crown-Court-Defence",
+    "mirror_name": "ministryofjustice.Claim-for-Crown-Court-Defence",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.Claim-for-Crown-Court-Defence",
+    "name": "Claim-for-Crown-Court-Defence",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/Claim-for-Crown-Court-Defence"
+  },
+  {
     "deleted_on": "2026-11-19",
     "description": null,
     "full_name": "uk-gov-mirror/ministryofjustice.DELETE-Claim-expenses-ordinary-witness-2",
@@ -28140,6 +28150,16 @@
     "original_url": "https://github.com/ministryofjustice/dps-monitor"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "DPS Smoke Tests",
+    "full_name": "uk-gov-mirror/ministryofjustice.dps-smoketest",
+    "mirror_name": "ministryofjustice.dps-smoketest",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.dps-smoketest",
+    "name": "dps-smoketest",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/dps-smoketest"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2024-01-09",
     "description": "For management of Azure tags within DSO FixNGo estate",
@@ -28734,6 +28754,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-component-dependencies"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Frontend UI to create and maintain contacts within DPS, including potential visitors and details of family and next of kin.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-contacts-ui",
+    "mirror_name": "ministryofjustice.hmpps-contacts-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-contacts-ui",
+    "name": "hmpps-contacts-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-contacts-ui"
+  },
+  {
     "deleted_on": "2026-09-02",
     "description": "Service to perform migration of existing court-case-service data to a new hmpps-court-case-service database schema. (bootstrapped 2025-09-16)",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-court-case-data-migration-service",
@@ -29110,6 +29140,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-digital-prison-reporting-glue-poc"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Logs all domain events to app insights",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-domain-event-logger",
+    "mirror_name": "ministryofjustice.hmpps-domain-event-logger",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-domain-event-logger",
+    "name": "hmpps-domain-event-logger",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-domain-event-logger"
+  },
+  {
     "deleted_on": "2026-08-11",
     "description": "HMPPS Digital Prisons Reporting Fake DPS Service",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-dpr-fake-dps-service",
@@ -29118,6 +29158,16 @@
     "name": "hmpps-dpr-fake-dps-service",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-dpr-fake-dps-service"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Monitoring service to check domain events against Nomis triggers (bootstrapped 2025-04-04)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-dps-reconciliation",
+    "mirror_name": "ministryofjustice.hmpps-dps-reconciliation",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-dps-reconciliation",
+    "name": "hmpps-dps-reconciliation",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-dps-reconciliation"
   },
   {
     "deleted_on": "2026-11-11",
@@ -29158,6 +29208,16 @@
     "name": "hmpps-education-employment-ui",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-education-employment-ui"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Evaluate compliance of electronic monitoring conditions (bootstrapped 2026-09-22)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-electronic-monitoring-compliance-api",
+    "mirror_name": "ministryofjustice.hmpps-electronic-monitoring-compliance-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-electronic-monitoring-compliance-api",
+    "name": "hmpps-electronic-monitoring-compliance-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-electronic-monitoring-compliance-api"
   },
   {
     "deleted_on": "2026-12-07",
@@ -29358,6 +29418,26 @@
     "name": "hmpps-health-ping",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-health-ping"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Historical Prisoner API",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-historical-prisoner-api",
+    "mirror_name": "ministryofjustice.hmpps-historical-prisoner-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-historical-prisoner-api",
+    "name": "hmpps-historical-prisoner-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-historical-prisoner-api"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Historical Prisoner UI",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-historical-prisoner-ui",
+    "mirror_name": "ministryofjustice.hmpps-historical-prisoner-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-historical-prisoner-ui",
+    "name": "hmpps-historical-prisoner-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-historical-prisoner-ui"
   },
   {
     "deleted_on": "2026-08-21",
@@ -29661,6 +29741,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-manage-supervisions"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "A backend application for managing users",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-manage-users-api",
+    "mirror_name": "ministryofjustice.hmpps-manage-users-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-manage-users-api",
+    "name": "hmpps-manage-users-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-manage-users-api"
+  },
+  {
     "deleted_on": "2026-09-17",
     "description": "HMPPS UI service for MDT. Provides the web interface for users to access and manage MDT. (bootstrapped 2026-08-07) (bootstrapped 2026-08-07)",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-mandatory-drug-testing-ui",
@@ -29831,6 +29921,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-nomis-finance-api"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Dashboard for administering NOMIS migrations and synchronisation",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-nomis-sync-dashboard",
+    "mirror_name": "ministryofjustice.hmpps-nomis-sync-dashboard",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-nomis-sync-dashboard",
+    "name": "hmpps-nomis-sync-dashboard",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-nomis-sync-dashboard"
+  },
+  {
     "deleted_on": "2026-12-07",
     "description": "A service to handle alerts and notifications for visits to prisons",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-notifications-alerts-vsip",
@@ -29869,6 +29969,16 @@
     "name": "hmpps-official-visits-prototype",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-official-visits-prototype"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Official Visits UI to facilitate users to book visits for prisoners with official visitors such as solicitors, police, psychologists and social workers (bootstrapped 2025-09-15)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-official-visits-ui",
+    "mirror_name": "ministryofjustice.hmpps-official-visits-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-official-visits-ui",
+    "name": "hmpps-official-visits-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-official-visits-ui"
   },
   {
     "deleted_on": "2026-08-22",
@@ -29971,6 +30081,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-prison-person-api"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Prison users details (bootstrapped 2026-05-12)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-prison-users-api",
+    "mirror_name": "ministryofjustice.hmpps-prison-users-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prison-users-api",
+    "name": "hmpps-prison-users-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-prison-users-api"
+  },
+  {
     "deleted_on": "2026-12-07",
     "description": "A microservice that will allow an authenticated public user to register to book a prison visit.",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-prison-visit-booker-registry",
@@ -30021,6 +30141,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-education"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Publishes Events about prisoner changes",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-prisoner-events",
+    "mirror_name": "ministryofjustice.hmpps-prisoner-events",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-events",
+    "name": "hmpps-prisoner-events",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-events"
+  },
+  {
     "deleted_on": "2026-11-11",
     "description": "Prisoner facing POC for prisoners to be able to take a more active role in their education and training programmes. (bootstrapped 2026-06-01)",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-prisoner-facing-lwp-poc-ui",
@@ -30039,6 +30169,26 @@
     "name": "hmpps-prisoner-finance-poc-api",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-finance-poc-api"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "A backend application for downloading NOMIS prisoner details (formerly offloc)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-prisoner-location-api",
+    "mirror_name": "ministryofjustice.hmpps-prisoner-location-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-location-api",
+    "name": "hmpps-prisoner-location-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-location-api"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "A frontend application for downloading NOMIS prisoner details (formerly offloc)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-prisoner-location-ui",
+    "mirror_name": "ministryofjustice.hmpps-prisoner-location-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-location-ui",
+    "name": "hmpps-prisoner-location-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-location-ui"
   },
   {
     "deleted_on": "2026-10-29",
@@ -30099,6 +30249,16 @@
     "name": "hmpps-prisoner-profile-casenotes-search-prototype",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-profile-casenotes-search-prototype"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Handles prisoner-related NOMIS update domain events",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-prisoner-to-nomis-update",
+    "mirror_name": "ministryofjustice.hmpps-prisoner-to-nomis-update",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-to-nomis-update",
+    "name": "hmpps-prisoner-to-nomis-update",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-to-nomis-update"
   },
   {
     "approximate_date_source": "last-git-activity",
@@ -30331,6 +30491,16 @@
     "name": "hmpps-sandhyag-test",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-sandhyag-test"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Send Legal Mail staff facing application to scan legally privileged mail to prisons.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-send-legal-mail-staff-ui",
+    "mirror_name": "ministryofjustice.hmpps-send-legal-mail-staff-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-send-legal-mail-staff-ui",
+    "name": "hmpps-send-legal-mail-staff-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-send-legal-mail-staff-ui"
   },
   {
     "deleted_on": "2026-08-22",
@@ -30603,6 +30773,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-visit-someone-in-prison-prototype"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Allows internal staff to administer prison visit bookings system.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-visits-internal-admin-ui",
+    "mirror_name": "ministryofjustice.hmpps-visits-internal-admin-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-visits-internal-admin-ui",
+    "name": "hmpps-visits-internal-admin-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-visits-internal-admin-ui"
+  },
+  {
     "deleted_on": "2026-08-11",
     "description": "A service to handle prison configurations for visits to prisons",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-visits-prison-config-service",
@@ -30685,6 +30865,16 @@
     "original_url": "https://github.com/ministryofjustice/imbmembers"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "A simple application for generating snapshots of the MoJ Intranet.",
+    "full_name": "uk-gov-mirror/ministryofjustice.intranet-archive",
+    "mirror_name": "ministryofjustice.intranet-archive",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.intranet-archive",
+    "name": "intranet-archive",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/intranet-archive"
+  },
+  {
     "deleted_on": "2026-10-17",
     "description": "my first attempt at creating a kotlin app (bootstrapped 2025-06-17) (bootstrapped 2026-01-26)",
     "full_name": "uk-gov-mirror/ministryofjustice.james-kotlin-test",
@@ -30734,6 +30924,16 @@
     "name": "justice-on-the-web",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/justice-on-the-web"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Archive processor for justice.gov.uk",
+    "full_name": "uk-gov-mirror/ministryofjustice.justice-website-archive",
+    "mirror_name": "ministryofjustice.justice-website-archive",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.justice-website-archive",
+    "name": "justice-website-archive",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/justice-website-archive"
   },
   {
     "deleted_on": "2026-10-22",
@@ -31082,6 +31282,16 @@
     "original_url": "https://github.com/ministryofjustice/laa-developer-portal"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "Ruby client for calling the ministryofjustice/laa-fee-calculator",
+    "full_name": "uk-gov-mirror/ministryofjustice.laa-fee-calculator-client",
+    "mirror_name": "ministryofjustice.laa-fee-calculator-client",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.laa-fee-calculator-client",
+    "name": "laa-fee-calculator-client",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/laa-fee-calculator-client"
+  },
+  {
     "deleted_on": "2026-11-20",
     "description": "Fees calculator application for Claims submitted by proivders",
     "full_name": "uk-gov-mirror/ministryofjustice.laa-fee-scheme-api",
@@ -31366,6 +31576,16 @@
     "original_url": "https://github.com/ministryofjustice/nomis-reports"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "A backend application for managing users and roles in NOMIS",
+    "full_name": "uk-gov-mirror/ministryofjustice.nomis-user-roles-api",
+    "mirror_name": "ministryofjustice.nomis-user-roles-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.nomis-user-roles-api",
+    "name": "nomis-user-roles-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/nomis-user-roles-api"
+  },
+  {
     "deleted_on": "2026-11-19",
     "description": null,
     "full_name": "uk-gov-mirror/ministryofjustice.noms-test-automation",
@@ -31405,6 +31625,16 @@
     "name": "offender-assessments-api-infra",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/offender-assessments-api-infra"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Dev tool to surface recent offender events",
+    "full_name": "uk-gov-mirror/ministryofjustice.offender-events-ui",
+    "mirror_name": "ministryofjustice.offender-events-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.offender-events-ui",
+    "name": "offender-events-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/offender-events-ui"
   },
   {
     "deleted_on": "2026-08-11",
@@ -32170,6 +32400,26 @@
     "original_url": "https://github.com/ministryofjustice/prepare-probation-courtcases"
   },
   {
+    "deleted_on": "2026-12-08",
+    "description": "API for Nomis DB used by DPS applications and other apis and services",
+    "full_name": "uk-gov-mirror/ministryofjustice.prison-api",
+    "mirror_name": "ministryofjustice.prison-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.prison-api",
+    "name": "prison-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/prison-api"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "Publishes Events about offender change to Pub / Sub Topics",
+    "full_name": "uk-gov-mirror/ministryofjustice.prison-offender-events",
+    "mirror_name": "ministryofjustice.prison-offender-events",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.prison-offender-events",
+    "name": "prison-offender-events",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/prison-offender-events"
+  },
+  {
     "deleted_on": "2026-08-11",
     "description": "Prison services feedback and support application",
     "full_name": "uk-gov-mirror/ministryofjustice.prison-services-feedback-and-support",
@@ -32342,6 +32592,16 @@
     "name": "securityanalytics-sharedinfrastructure",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/securityanalytics-sharedinfrastructure"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": "A service for sending legally privileged mail to prisons",
+    "full_name": "uk-gov-mirror/ministryofjustice.send-legal-mail-to-prisons",
+    "mirror_name": "ministryofjustice.send-legal-mail-to-prisons",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.send-legal-mail-to-prisons",
+    "name": "send-legal-mail-to-prisons",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/send-legal-mail-to-prisons"
   },
   {
     "deleted_on": "2026-12-07",
@@ -32626,6 +32886,16 @@
     "name": "terraform-tribunals-dms",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/terraform-tribunals-dms"
+  },
+  {
+    "deleted_on": "2026-12-08",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.token-verification-api",
+    "mirror_name": "ministryofjustice.token-verification-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.token-verification-api",
+    "name": "token-verification-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/token-verification-api"
   },
   {
     "deleted_on": "2026-08-11",

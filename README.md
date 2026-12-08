@@ -1,6 +1,6 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3815**
+Total deleted repositories: **3842**
 Organisations affected: **101**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
@@ -10,7 +10,7 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 94]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 121]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
@@ -18,14 +18,14 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
 | [ONSdigital](https://github.com/ONSdigital) | [**1081**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 88.8% |
-| [ministryofjustice](https://github.com/ministryofjustice) | [**557**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 27.6% |
+| [ministryofjustice](https://github.com/ministryofjustice) | [**584**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 29.1% |
 | [nhsdigital](https://github.com/nhsdigital) | [**275**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.4% |
 | [hmrc](https://github.com/hmrc) | [**225**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
-| [defra](https://github.com/defra) | [**208**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.7% |
+| [defra](https://github.com/defra) | [**208**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.6% |
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
 | [UKHomeOffice](https://github.com/UKHomeOffice) | [**117**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
-| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 75.4% |
+| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 72.7% |
 | [moj-analytical-services](https://github.com/moj-analytical-services) | [**65**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22moj-analytical-services.%22) | 78.3% |
 | [DFE-Digital](https://github.com/DFE-Digital) | [**61**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.5% |
 | [CPS-Innovation](https://github.com/CPS-Innovation) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CPS-Innovation.%22) | 100.0% |
@@ -1205,10 +1205,37 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`blaise-pubsub-functions`](https://github.com/uk-gov-mirror/ONSdigital.blaise-pubsub-functions) |  | 2020-08-28* |
 | [`takeon-ServerlessUI-multiplescreens`](https://github.com/uk-gov-mirror/ONSdigital.takeon-ServerlessUI-multiplescreens) |  |  |
 
-## [ministryofjustice](https://github.com/ministryofjustice) (557)
+## [ministryofjustice](https://github.com/ministryofjustice) (584)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`Claim-for-Crown-Court-Defence`](https://github.com/uk-gov-mirror/ministryofjustice.Claim-for-Crown-Court-Defence) | Claim for Crown Court Defence, formerly Advocate Defence Payments (ADP), aka Crime Billing Online (CBO) | 2026-12-08 |
+| [`dps-smoketest`](https://github.com/uk-gov-mirror/ministryofjustice.dps-smoketest) | DPS Smoke Tests | 2026-12-08 |
+| [`hmpps-contacts-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-contacts-ui) | Frontend UI to create and maintain contacts within DPS, including potential visitors and details of family and next of kin. | 2026-12-08 |
+| [`hmpps-domain-event-logger`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-domain-event-logger) | Logs all domain events to app insights | 2026-12-08 |
+| [`hmpps-dps-reconciliation`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-dps-reconciliation) | Monitoring service to check domain events against Nomis triggers (bootstrapped 2025-04-04) | 2026-12-08 |
+| [`hmpps-electronic-monitoring-compliance-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-electronic-monitoring-compliance-api) | Evaluate compliance of electronic monitoring conditions (bootstrapped 2026-09-22) | 2026-12-08 |
+| [`hmpps-historical-prisoner-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-historical-prisoner-api) | Historical Prisoner API | 2026-12-08 |
+| [`hmpps-historical-prisoner-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-historical-prisoner-ui) | Historical Prisoner UI | 2026-12-08 |
+| [`hmpps-manage-users-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-manage-users-api) | A backend application for managing users | 2026-12-08 |
+| [`hmpps-nomis-sync-dashboard`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-nomis-sync-dashboard) | Dashboard for administering NOMIS migrations and synchronisation | 2026-12-08 |
+| [`hmpps-official-visits-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-official-visits-ui) | Official Visits UI to facilitate users to book visits for prisoners with official visitors such as solicitors, police, psychologists and social workers (bootstrapped 2025-09-15) | 2026-12-08 |
+| [`hmpps-prison-users-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prison-users-api) | Prison users details (bootstrapped 2026-05-12) | 2026-12-08 |
+| [`hmpps-prisoner-events`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-events) | Publishes Events about prisoner changes | 2026-12-08 |
+| [`hmpps-prisoner-location-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-location-api) | A backend application for downloading NOMIS prisoner details (formerly offloc) | 2026-12-08 |
+| [`hmpps-prisoner-location-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-location-ui) | A frontend application for downloading NOMIS prisoner details (formerly offloc) | 2026-12-08 |
+| [`hmpps-prisoner-to-nomis-update`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-prisoner-to-nomis-update) | Handles prisoner-related NOMIS update domain events | 2026-12-08 |
+| [`hmpps-send-legal-mail-staff-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-send-legal-mail-staff-ui) | Send Legal Mail staff facing application to scan legally privileged mail to prisons. | 2026-12-08 |
+| [`hmpps-visits-internal-admin-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-visits-internal-admin-ui) | Allows internal staff to administer prison visit bookings system. | 2026-12-08 |
+| [`intranet-archive`](https://github.com/uk-gov-mirror/ministryofjustice.intranet-archive) | A simple application for generating snapshots of the MoJ Intranet. | 2026-12-08 |
+| [`justice-website-archive`](https://github.com/uk-gov-mirror/ministryofjustice.justice-website-archive) | Archive processor for justice.gov.uk | 2026-12-08 |
+| [`laa-fee-calculator-client`](https://github.com/uk-gov-mirror/ministryofjustice.laa-fee-calculator-client) | Ruby client for calling the ministryofjustice/laa-fee-calculator | 2026-12-08 |
+| [`nomis-user-roles-api`](https://github.com/uk-gov-mirror/ministryofjustice.nomis-user-roles-api) | A backend application for managing users and roles in NOMIS | 2026-12-08 |
+| [`offender-events-ui`](https://github.com/uk-gov-mirror/ministryofjustice.offender-events-ui) | Dev tool to surface recent offender events | 2026-12-08 |
+| [`prison-api`](https://github.com/uk-gov-mirror/ministryofjustice.prison-api) | API for Nomis DB used by DPS applications and other apis and services | 2026-12-08 |
+| [`prison-offender-events`](https://github.com/uk-gov-mirror/ministryofjustice.prison-offender-events) | Publishes Events about offender change to Pub / Sub Topics | 2026-12-08 |
+| [`send-legal-mail-to-prisons`](https://github.com/uk-gov-mirror/ministryofjustice.send-legal-mail-to-prisons) | A service for sending legally privileged mail to prisons | 2026-12-08 |
+| [`token-verification-api`](https://github.com/uk-gov-mirror/ministryofjustice.token-verification-api) |  | 2026-12-08 |
 | [`crmfour-proto`](https://github.com/uk-gov-mirror/ministryofjustice.crmfour-proto) |  | 2026-12-07 |
 | [`cvl-improvements-prototype`](https://github.com/uk-gov-mirror/ministryofjustice.cvl-improvements-prototype) | Prototype for improvements to the live Create and vary a licence service | 2026-12-07 |
 | [`hmpps-audit-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-audit-api) | HMPPS Audit API | 2026-12-07 |
