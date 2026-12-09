@@ -1,6 +1,6 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3842**
+Total deleted repositories: **3862**
 Organisations affected: **101**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
@@ -10,17 +10,17 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 121]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 141]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
 
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
-| [ONSdigital](https://github.com/ONSdigital) | [**1081**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 88.8% |
-| [ministryofjustice](https://github.com/ministryofjustice) | [**584**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 29.1% |
+| [ONSdigital](https://github.com/ONSdigital) | [**1082**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 88.9% |
+| [ministryofjustice](https://github.com/ministryofjustice) | [**602**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 35.2% |
 | [nhsdigital](https://github.com/nhsdigital) | [**275**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.4% |
-| [hmrc](https://github.com/hmrc) | [**225**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
+| [hmrc](https://github.com/hmrc) | [**226**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
 | [defra](https://github.com/defra) | [**208**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.6% |
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
@@ -119,10 +119,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ukparliament](https://github.com/ukparliament) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 0.6% |
 | [wgdsu](https://github.com/wgdsu) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22wgdsu.%22) | 12.5% |
 
-## [ONSdigital](https://github.com/ONSdigital) (1081)
+## [ONSdigital](https://github.com/ONSdigital) (1082)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`The-Train`](https://github.com/uk-gov-mirror/ONSdigital.The-Train) |  | 2026-12-09 |
 | [`dp-zebedee-collection-key-cli-java`](https://github.com/uk-gov-mirror/ONSdigital.dp-zebedee-collection-key-cli-java) | Java based cli for managing Zebedee collection encryption keys | 2026-12-07 |
 | [`dis-frontend-dataset-controller`](https://github.com/uk-gov-mirror/ONSdigital.dis-frontend-dataset-controller) | An application to serve dataset overview pages on the ONS website | 2026-12-05 |
 | [`dis-python-healthcheck`](https://github.com/uk-gov-mirror/ONSdigital.dis-python-healthcheck) | A healthcheck library to be used for python apps in Dissemination. | 2026-12-05 |
@@ -1205,10 +1206,28 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`blaise-pubsub-functions`](https://github.com/uk-gov-mirror/ONSdigital.blaise-pubsub-functions) |  | 2020-08-28* |
 | [`takeon-ServerlessUI-multiplescreens`](https://github.com/uk-gov-mirror/ONSdigital.takeon-ServerlessUI-multiplescreens) |  |  |
 
-## [ministryofjustice](https://github.com/ministryofjustice) (584)
+## [ministryofjustice](https://github.com/ministryofjustice) (602)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`book-a-prison-visit-staff-ui`](https://github.com/uk-gov-mirror/ministryofjustice.book-a-prison-visit-staff-ui) | Allow prison staff to manage prison visit bookings. | 2026-12-09 |
+| [`engineering-career-path`](https://github.com/uk-gov-mirror/ministryofjustice.engineering-career-path) | We want MoJ D&T to be a place that all engineers can learn and grow, and be supported no matter what level they join us at, or how they want to shape their careers. To support this, we are putting together a career path.. | 2026-12-09 |
+| [`fb-automated-tests`](https://github.com/uk-gov-mirror/ministryofjustice.fb-automated-tests) | Automated tests for a single form hosted on the Form Builder platform | 2026-12-09 |
+| [`hmpps-book-a-prison-visit-staff-e2e-tests`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-staff-e2e-tests) |  | 2026-12-09 |
+| [`hmpps-book-a-prison-visit-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-ui) | Allow public to book prison visit bookings. | 2026-12-09 |
+| [`hmpps-book-a-prison-visit-ui-tests`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-ui-tests) | Automated tests for book a prison visit public site using Playwright | 2026-12-09 |
+| [`hmpps-book-a-video-link-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-video-link-api) | This is a replacement API for the existing Book a video link service which in turn will allow court and probation pilot users book video link hearings in prison for court hearings and probation meetings accordingly. | 2026-12-09 |
+| [`hmpps-book-a-video-link-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-video-link-ui) | This is a replacement UI for the existing Book a video link service which in turn will allow court and probation pilot users book video link hearings in prison for court hearings and probation meetings accordingly. | 2026-12-09 |
+| [`hmpps-community-support-api`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-community-support-api) | Service repository for the Recommissioned CRS Interventions Service (bootstrapped 2025-11-10) | 2026-12-09 |
+| [`hmpps-community-support-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-community-support-ui) | Front end repository for the Recommissioned CRS Interventions Service (bootstrapped 2025-11-03) | 2026-12-09 |
+| [`hmpps-find-and-refer-an-intervention-service`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-find-and-refer-an-intervention-service) | Business/domain interface for providing Find and Refer an Intervention Service | 2026-12-09 |
+| [`hmpps-find-and-refer-an-intervention-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-find-and-refer-an-intervention-ui) | UI for Find and Refer an Intervention Service | 2026-12-09 |
+| [`hmpps-interventions-ops`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-interventions-ops) |  | 2026-12-09 |
+| [`hmpps-interventions-service`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-interventions-service) | Business/domain interface for providing rehabilitation services to service users | 2026-12-09 |
+| [`hmpps-interventions-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-interventions-ui) | Service provider and probation practitioner interface for providing rehabilitation services to service users | 2026-12-09 |
+| [`hmpps-video-conference-schedule-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-video-conference-schedule-ui) | This is a small UI service which allows prison staff to view the schedule of events happening in video conference rooms on a given day. | 2026-12-09 |
+| [`laa-architecture-as-code`](https://github.com/uk-gov-mirror/ministryofjustice.laa-architecture-as-code) | Modelling the software architecture of LAA Digital | 2026-12-09 |
+| [`network-operations`](https://github.com/uk-gov-mirror/ministryofjustice.network-operations) |  | 2026-12-09 |
 | [`Claim-for-Crown-Court-Defence`](https://github.com/uk-gov-mirror/ministryofjustice.Claim-for-Crown-Court-Defence) | Claim for Crown Court Defence, formerly Advocate Defence Payments (ADP), aka Crime Billing Online (CBO) | 2026-12-08 |
 | [`dps-smoketest`](https://github.com/uk-gov-mirror/ministryofjustice.dps-smoketest) | DPS Smoke Tests | 2026-12-08 |
 | [`hmpps-contacts-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-contacts-ui) | Frontend UI to create and maintain contacts within DPS, including potential visitors and details of family and next of kin. | 2026-12-08 |
@@ -2074,10 +2093,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`prescribing-demo`](https://github.com/uk-gov-mirror/nhsdigital.prescribing-demo) | EPS Steel thread application | 2020-09-28* |
 | [`nhs-login-features-prototype`](https://github.com/uk-gov-mirror/nhsdigital.nhs-login-features-prototype) |  | 2020-08-24* |
 
-## [hmrc](https://github.com/hmrc) (225)
+## [hmrc](https://github.com/hmrc) (226)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`play-frontend-pta`](https://github.com/uk-gov-mirror/hmrc.play-frontend-pta) |  | 2026-12-09 |
 | [`mdtp-team-scheduler`](https://github.com/uk-gov-mirror/hmrc.mdtp-team-scheduler) |  | 2026-11-26 |
 | [`desnz-child-benefit-verification-api-tests`](https://github.com/uk-gov-mirror/hmrc.desnz-child-benefit-verification-api-tests) |  | 2026-11-23 |
 | [`example-frontend`](https://github.com/uk-gov-mirror/hmrc.example-frontend) |  | 2026-11-21 |

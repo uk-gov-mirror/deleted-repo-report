@@ -2554,6 +2554,16 @@
     "original_url": "https://github.com/ONSdigital/TestingCA_Radar"
   },
   {
+    "deleted_on": "2026-12-09",
+    "description": null,
+    "full_name": "uk-gov-mirror/ONSdigital.The-Train",
+    "mirror_name": "ONSdigital.The-Train",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.The-Train",
+    "name": "The-Train",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/The-Train"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": "A command line language aimed at taming the beast of ONS content management",
     "full_name": "uk-gov-mirror/ONSdigital.ZebedeeScript",
@@ -24886,6 +24896,16 @@
     "original_url": "https://github.com/hmrc/platsec_athena_lambda"
   },
   {
+    "deleted_on": "2026-12-09",
+    "description": null,
+    "full_name": "uk-gov-mirror/hmrc.play-frontend-pta",
+    "mirror_name": "hmrc.play-frontend-pta",
+    "mirror_url": "https://github.com/uk-gov-mirror/hmrc.play-frontend-pta",
+    "name": "play-frontend-pta",
+    "org": "hmrc",
+    "original_url": "https://github.com/hmrc/play-frontend-pta"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-10-01",
     "description": null,
@@ -27766,6 +27786,16 @@
     "original_url": "https://github.com/ministryofjustice/bichard7-next-user-service"
   },
   {
+    "deleted_on": "2026-12-09",
+    "description": "Allow prison staff to manage prison visit bookings.",
+    "full_name": "uk-gov-mirror/ministryofjustice.book-a-prison-visit-staff-ui",
+    "mirror_name": "ministryofjustice.book-a-prison-visit-staff-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.book-a-prison-visit-staff-ui",
+    "name": "book-a-prison-visit-staff-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/book-a-prison-visit-staff-ui"
+  },
+  {
     "deleted_on": "2026-10-16",
     "description": "Brookhouse Wordpress Theme",
     "full_name": "uk-gov-mirror/ministryofjustice.brookhouse",
@@ -28181,6 +28211,16 @@
     "original_url": "https://github.com/ministryofjustice/dv-frontend-app-dev"
   },
   {
+    "deleted_on": "2026-12-09",
+    "description": "We want MoJ D&T to be a place that all engineers can learn and grow, and be supported no matter what level they join us at, or how they want to shape their careers. To support this, we are putting together a career path..",
+    "full_name": "uk-gov-mirror/ministryofjustice.engineering-career-path",
+    "mirror_name": "ministryofjustice.engineering-career-path",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.engineering-career-path",
+    "name": "engineering-career-path",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/engineering-career-path"
+  },
+  {
     "deleted_on": "2026-11-19",
     "description": "Standard eslint config for Form Builder projects",
     "full_name": "uk-gov-mirror/ministryofjustice.eslint-config-fb",
@@ -28199,6 +28239,16 @@
     "name": "fb-acceptance-tests-textarea",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/fb-acceptance-tests-textarea"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Automated tests for a single form hosted on the Form Builder platform",
+    "full_name": "uk-gov-mirror/ministryofjustice.fb-automated-tests",
+    "mirror_name": "ministryofjustice.fb-automated-tests",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.fb-automated-tests",
+    "name": "fb-automated-tests",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/fb-automated-tests"
   },
   {
     "deleted_on": "2026-11-19",
@@ -28613,6 +28663,56 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-beats-monitoring"
   },
   {
+    "deleted_on": "2026-12-09",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-staff-e2e-tests",
+    "mirror_name": "ministryofjustice.hmpps-book-a-prison-visit-staff-e2e-tests",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-staff-e2e-tests",
+    "name": "hmpps-book-a-prison-visit-staff-e2e-tests",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-book-a-prison-visit-staff-e2e-tests"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Allow public to book prison visit bookings.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-ui",
+    "mirror_name": "ministryofjustice.hmpps-book-a-prison-visit-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-ui",
+    "name": "hmpps-book-a-prison-visit-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-book-a-prison-visit-ui"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Automated tests for book a prison visit public site using Playwright",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-ui-tests",
+    "mirror_name": "ministryofjustice.hmpps-book-a-prison-visit-ui-tests",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-prison-visit-ui-tests",
+    "name": "hmpps-book-a-prison-visit-ui-tests",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-book-a-prison-visit-ui-tests"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "This is a replacement API for the existing Book a video link service which in turn will allow court and probation pilot users book video link hearings in prison for court hearings and probation meetings accordingly.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-book-a-video-link-api",
+    "mirror_name": "ministryofjustice.hmpps-book-a-video-link-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-video-link-api",
+    "name": "hmpps-book-a-video-link-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-book-a-video-link-api"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "This is a replacement UI for the existing Book a video link service which in turn will allow court and probation pilot users book video link hearings in prison for court hearings and probation meetings accordingly.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-book-a-video-link-ui",
+    "mirror_name": "ministryofjustice.hmpps-book-a-video-link-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-book-a-video-link-ui",
+    "name": "hmpps-book-a-video-link-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-book-a-video-link-ui"
+  },
+  {
     "deleted_on": "2026-08-22",
     "description": "Documentation for the Book a secure move Platform - a platform to enable the safe, decent transport of people around the criminal justice system",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-book-secure-move",
@@ -28732,6 +28832,26 @@
     "name": "hmpps-community-accommodation-tier-2-e2e",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-community-accommodation-tier-2-e2e"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Service repository for the Recommissioned CRS Interventions Service (bootstrapped 2025-11-10)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-community-support-api",
+    "mirror_name": "ministryofjustice.hmpps-community-support-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-community-support-api",
+    "name": "hmpps-community-support-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-community-support-api"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Front end repository for the Recommissioned CRS Interventions Service (bootstrapped 2025-11-03)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-community-support-ui",
+    "mirror_name": "ministryofjustice.hmpps-community-support-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-community-support-ui",
+    "name": "hmpps-community-support-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-community-support-ui"
   },
   {
     "deleted_on": "2026-12-07",
@@ -29350,6 +29470,26 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-estate-map"
   },
   {
+    "deleted_on": "2026-12-09",
+    "description": "Business/domain interface for providing Find and Refer an Intervention Service",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-find-and-refer-an-intervention-service",
+    "mirror_name": "ministryofjustice.hmpps-find-and-refer-an-intervention-service",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-find-and-refer-an-intervention-service",
+    "name": "hmpps-find-and-refer-an-intervention-service",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-find-and-refer-an-intervention-service"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "UI for Find and Refer an Intervention Service",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-find-and-refer-an-intervention-ui",
+    "mirror_name": "ministryofjustice.hmpps-find-and-refer-an-intervention-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-find-and-refer-an-intervention-ui",
+    "name": "hmpps-find-and-refer-an-intervention-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-find-and-refer-an-intervention-ui"
+  },
+  {
     "deleted_on": "2026-12-03",
     "description": "Github runner for HMPPS projects",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-github-actions-runner",
@@ -29518,6 +29658,36 @@
     "name": "hmpps-interventions-onboarding-prototype",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-interventions-onboarding-prototype"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-interventions-ops",
+    "mirror_name": "ministryofjustice.hmpps-interventions-ops",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-interventions-ops",
+    "name": "hmpps-interventions-ops",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-interventions-ops"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Business/domain interface for providing rehabilitation services to service users",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-interventions-service",
+    "mirror_name": "ministryofjustice.hmpps-interventions-service",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-interventions-service",
+    "name": "hmpps-interventions-service",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-interventions-service"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Service provider and probation practitioner interface for providing rehabilitation services to service users",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-interventions-ui",
+    "mirror_name": "ministryofjustice.hmpps-interventions-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-interventions-ui",
+    "name": "hmpps-interventions-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-interventions-ui"
   },
   {
     "deleted_on": "2026-08-22",
@@ -30753,6 +30923,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-veracode-discovery"
   },
   {
+    "deleted_on": "2026-12-09",
+    "description": "This is a small UI service which allows prison staff to view the schedule of events happening in video conference rooms on a given day.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-video-conference-schedule-ui",
+    "mirror_name": "ministryofjustice.hmpps-video-conference-schedule-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-video-conference-schedule-ui",
+    "name": "hmpps-video-conference-schedule-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-video-conference-schedule-ui"
+  },
+  {
     "deleted_on": "2026-12-07",
     "description": "A service to calculate visit allocations",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-visit-allocation-api",
@@ -30994,6 +31174,16 @@
     "name": "laa-apply-bot",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/laa-apply-bot"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": "Modelling the software architecture of LAA Digital",
+    "full_name": "uk-gov-mirror/ministryofjustice.laa-architecture-as-code",
+    "mirror_name": "ministryofjustice.laa-architecture-as-code",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.laa-architecture-as-code",
+    "name": "laa-architecture-as-code",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/laa-architecture-as-code"
   },
   {
     "approximate_date_source": "last-git-activity",
@@ -31564,6 +31754,16 @@
     "name": "mpc-prototype",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/mpc-prototype"
+  },
+  {
+    "deleted_on": "2026-12-09",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.network-operations",
+    "mirror_name": "ministryofjustice.network-operations",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.network-operations",
+    "name": "network-operations",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/network-operations"
   },
   {
     "deleted_on": "2026-08-22",
