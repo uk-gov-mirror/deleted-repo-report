@@ -667,6 +667,16 @@
     "original_url": "https://github.com/DFE-Digital/ConsoleAppBQTest"
   },
   {
+    "deleted_on": "2026-12-10",
+    "description": "The new manual for architecture in DfE",
+    "full_name": "uk-gov-mirror/DFE-Digital.architecture-manual",
+    "mirror_name": "DFE-Digital.architecture-manual",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.architecture-manual",
+    "name": "architecture-manual",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/architecture-manual"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-10-25",
     "description": null,
@@ -1284,6 +1294,16 @@
     "original_url": "https://github.com/DFE-Digital/search-and-compare-language-prototype"
   },
   {
+    "deleted_on": "2026-12-10",
+    "description": null,
+    "full_name": "uk-gov-mirror/DFE-Digital.terraform-linting-actions",
+    "mirror_name": "DFE-Digital.terraform-linting-actions",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.terraform-linting-actions",
+    "name": "terraform-linting-actions",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/terraform-linting-actions"
+  },
+  {
     "deleted_on": "2026-11-27",
     "description": "A prototype for testing Cloud Platform's OIDC implementation",
     "full_name": "uk-gov-mirror/DFE-Digital.test-prototype.replaced.2026-09-03",
@@ -1491,6 +1511,16 @@
     "name": "membership",
     "org": "LocalGovDigital",
     "original_url": "https://github.com/LocalGovDigital/membership"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": null,
+    "full_name": "uk-gov-mirror/MHRA.ENG-AI-HACKATHON-2026",
+    "mirror_name": "MHRA.ENG-AI-HACKATHON-2026",
+    "mirror_url": "https://github.com/uk-gov-mirror/MHRA.ENG-AI-HACKATHON-2026",
+    "name": "ENG-AI-HACKATHON-2026",
+    "org": "MHRA",
+    "original_url": "https://github.com/MHRA/ENG-AI-HACKATHON-2026"
   },
   {
     "approximate_date_source": "archive.org-gh-repo",
@@ -2913,6 +2943,16 @@
     "name": "aws_ips_db_terraform",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/aws_ips_db_terraform"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "Legacy part of the ONS website",
+    "full_name": "uk-gov-mirror/ONSdigital.babbage",
+    "mirror_name": "ONSdigital.babbage",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.babbage",
+    "name": "babbage",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/babbage"
   },
   {
     "deleted_on": "2026-10-27",
@@ -5237,6 +5277,16 @@
     "original_url": "https://github.com/ONSdigital/design-system-react"
   },
   {
+    "deleted_on": "2026-12-10",
+    "description": "A collection of API clients written in Python for use across the ONS.",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-api-clients-python",
+    "mirror_name": "ONSdigital.dis-api-clients-python",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-api-clients-python",
+    "name": "dis-api-clients-python",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-api-clients-python"
+  },
+  {
     "deleted_on": "2026-11-25",
     "description": "A new auth service stub to ensure we can test all actions associated with login/authentication",
     "full_name": "uk-gov-mirror/ONSdigital.dis-authentication-stub",
@@ -5325,6 +5375,26 @@
     "name": "dis-frontend-dataset-controller",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dis-frontend-dataset-controller"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "upload imf files",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-imf-uploader",
+    "mirror_name": "ONSdigital.dis-imf-uploader",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-imf-uploader",
+    "name": "dis-imf-uploader",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-imf-uploader"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "An experimental linter for use when working with Go templates that construct JSON snippets.",
+    "full_name": "uk-gov-mirror/ONSdigital.dis-json-template-linter",
+    "mirror_name": "ONSdigital.dis-json-template-linter",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dis-json-template-linter",
+    "name": "dis-json-template-linter",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dis-json-template-linter"
   },
   {
     "deleted_on": "2026-10-27",
@@ -5970,6 +6040,16 @@
     "original_url": "https://github.com/ONSdigital/dp-conceptual-search"
   },
   {
+    "deleted_on": "2026-12-10",
+    "description": "Docker containers for Concourse CI",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-concourse-tools",
+    "mirror_name": "ONSdigital.dp-concourse-tools",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-concourse-tools",
+    "name": "dp-concourse-tools",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-concourse-tools"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": "An API for ONS website content",
     "full_name": "uk-gov-mirror/ONSdigital.dp-content-api",
@@ -6058,6 +6138,16 @@
     "name": "dp-data-pipelines",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dp-data-pipelines"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "Contains several various tools to update data",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-data-tools",
+    "mirror_name": "ONSdigital.dp-data-tools",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-data-tools",
+    "name": "dp-data-tools",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-data-tools"
   },
   {
     "deleted_on": "2026-11-26",
@@ -6369,6 +6459,16 @@
     "name": "dp-developer-dashboard-lambdas",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dp-developer-dashboard-lambdas"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "Generates the static HTML for https://developer.ons.gov.uk/",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-developer-site",
+    "mirror_name": "ONSdigital.dp-developer-site",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-developer-site",
+    "name": "dp-developer-site",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-developer-site"
   },
   {
     "deleted_on": "2026-10-27",
@@ -6881,6 +6981,16 @@
     "name": "dp-graph",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dp-graph"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "Examples of services generated by the dp-cli tool",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-hello-world",
+    "mirror_name": "ONSdigital.dp-hello-world",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-hello-world",
+    "name": "dp-hello-world",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-hello-world"
   },
   {
     "deleted_on": "2026-11-10",
@@ -7728,6 +7838,16 @@
     "name": "dp-upload-service-client-java",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/dp-upload-service-client-java"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "A vault library for Go.",
+    "full_name": "uk-gov-mirror/ONSdigital.dp-vault",
+    "mirror_name": "ONSdigital.dp-vault",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.dp-vault",
+    "name": "dp-vault",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/dp-vault"
   },
   {
     "deleted_on": "2026-10-27",
@@ -27589,6 +27709,16 @@
     "original_url": "https://github.com/ministryofjustice/MinkExtension"
   },
   {
+    "deleted_on": "2026-12-10",
+    "description": "A community prototype of Accredited Programmes.",
+    "full_name": "uk-gov-mirror/ministryofjustice.accredited-programmes-community-prototype",
+    "mirror_name": "ministryofjustice.accredited-programmes-community-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.accredited-programmes-community-prototype",
+    "name": "accredited-programmes-community-prototype",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/accredited-programmes-community-prototype"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-09-12",
     "description": "Advocate Defence Payments Interactive Prototype",
@@ -30119,6 +30249,16 @@
     "name": "hmpps-nvd-cache",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-nvd-cache"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "HMPPS Offender Categorisation API",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-offender-categorisation-api",
+    "mirror_name": "ministryofjustice.hmpps-offender-categorisation-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-offender-categorisation-api",
+    "name": "hmpps-offender-categorisation-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-offender-categorisation-api"
   },
   {
     "deleted_on": "2026-12-07",
@@ -32711,6 +32851,16 @@
     "name": "provision-ubuntu2004-on-wsl2",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/provision-ubuntu2004-on-wsl2"
+  },
+  {
+    "deleted_on": "2026-12-10",
+    "description": "Instrumentation use on prison visits booking gov.uk website",
+    "full_name": "uk-gov-mirror/ministryofjustice.pvb-instrumentation",
+    "mirror_name": "ministryofjustice.pvb-instrumentation",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.pvb-instrumentation",
+    "name": "pvb-instrumentation",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/pvb-instrumentation"
   },
   {
     "deleted_on": "2026-08-22",
