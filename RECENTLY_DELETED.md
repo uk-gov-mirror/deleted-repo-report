@@ -6,6 +6,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [dhsc-govuk](https://github.com/dhsc-govuk) | [`FingertipsNext`](https://github.com/uk-gov-mirror/dhsc-govuk.FingertipsNext) |  | 2026-12-11 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`cica-review-case-documents`](https://github.com/uk-gov-mirror/ministryofjustice.cica-review-case-documents) | Placeholder for review case documents project | 2026-12-11 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`cica-review-case-documents-airflow`](https://github.com/uk-gov-mirror/ministryofjustice.cica-review-case-documents-airflow) | CICA Document search ingestion pipeline  | 2026-12-11 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`hmpps-people-on-probation-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-people-on-probation-ui) | People on probation platform (bootstrapped 2026-03-16) | 2026-12-11 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`modernisation-platform-slackbot`](https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-slackbot) | Repository for the Modernisation Platform Team's Ask Channel Slackbot • This repository is defined and managed in Terraform | 2026-12-11 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`architecture-manual`](https://github.com/uk-gov-mirror/DFE-Digital.architecture-manual) | The new manual for architecture in DfE | 2026-12-10 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`terraform-linting-actions`](https://github.com/uk-gov-mirror/DFE-Digital.terraform-linting-actions) |  | 2026-12-10 |
 | [MHRA](https://github.com/MHRA) | [`ENG-AI-HACKATHON-2026`](https://github.com/uk-gov-mirror/MHRA.ENG-AI-HACKATHON-2026) |  | 2026-12-10 |
@@ -1001,8 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-frontend-models`](https://github.com/uk-gov-mirror/ONSdigital.dp-frontend-models) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-frontend-prototyper`](https://github.com/uk-gov-mirror/ONSdigital.dp-frontend-prototyper) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-frontend-tests`](https://github.com/uk-gov-mirror/ONSdigital.dp-frontend-tests) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-frontend-upload-prototype`](https://github.com/uk-gov-mirror/ONSdigital.dp-frontend-upload-prototype) | A prototype for resumable uploading | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-ftb-client-go`](https://github.com/uk-gov-mirror/ONSdigital.dp-ftb-client-go) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-gdp-bulletin-prototype`](https://github.com/uk-gov-mirror/ONSdigital.dp-gdp-bulletin-prototype) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-generator-api`](https://github.com/uk-gov-mirror/ONSdigital.dp-generator-api) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-geo`](https://github.com/uk-gov-mirror/ONSdigital.dp-geo) | Library for handling geographical areas, e.g. calculating bounding box from long/lat point | 2026-10-27 |

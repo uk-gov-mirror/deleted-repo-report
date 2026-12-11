@@ -21622,6 +21622,16 @@
     "original_url": "https://github.com/dfid/aidstream-ogd"
   },
   {
+    "deleted_on": "2026-12-11",
+    "description": null,
+    "full_name": "uk-gov-mirror/dhsc-govuk.FingertipsNext",
+    "mirror_name": "dhsc-govuk.FingertipsNext",
+    "mirror_url": "https://github.com/uk-gov-mirror/dhsc-govuk.FingertipsNext",
+    "name": "FingertipsNext",
+    "org": "dhsc-govuk",
+    "original_url": "https://github.com/dhsc-govuk/FingertipsNext"
+  },
+  {
     "deleted_on": "2026-08-26",
     "description": null,
     "full_name": "uk-gov-mirror/digital-land.manage-planning-data-prototype",
@@ -28029,6 +28039,26 @@
     "original_url": "https://github.com/ministryofjustice/chux-dev-typescript"
   },
   {
+    "deleted_on": "2026-12-11",
+    "description": "Placeholder for review case documents project",
+    "full_name": "uk-gov-mirror/ministryofjustice.cica-review-case-documents",
+    "mirror_name": "ministryofjustice.cica-review-case-documents",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.cica-review-case-documents",
+    "name": "cica-review-case-documents",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/cica-review-case-documents"
+  },
+  {
+    "deleted_on": "2026-12-11",
+    "description": "CICA Document search ingestion pipeline ",
+    "full_name": "uk-gov-mirror/ministryofjustice.cica-review-case-documents-airflow",
+    "mirror_name": "ministryofjustice.cica-review-case-documents-airflow",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.cica-review-case-documents-airflow",
+    "name": "cica-review-case-documents-airflow",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/cica-review-case-documents-airflow"
+  },
+  {
     "deleted_on": "2026-10-22",
     "description": "OPG CircleCI Orbs: Managed by opg-org-infra & Terraform",
     "full_name": "uk-gov-mirror/ministryofjustice.circleci-orbs",
@@ -30341,6 +30371,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-people-on-probation-api"
   },
   {
+    "deleted_on": "2026-12-11",
+    "description": "People on probation platform (bootstrapped 2026-03-16)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-people-on-probation-ui",
+    "mirror_name": "ministryofjustice.hmpps-people-on-probation-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-people-on-probation-ui",
+    "name": "hmpps-people-on-probation-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-people-on-probation-ui"
+  },
+  {
     "deleted_on": "2026-08-11",
     "description": "An API wrapper around a model developed by the MoJ Analytical Platform for scoring the confidence of people matches across MoJ systems",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-person-match-score",
@@ -31823,6 +31863,16 @@
     "name": "modernisation-platform-hello-world.replaced.2026-09-03",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/modernisation-platform-hello-world.replaced.2026-09-03"
+  },
+  {
+    "deleted_on": "2026-12-11",
+    "description": "Repository for the Modernisation Platform Team's Ask Channel Slackbot \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.modernisation-platform-slackbot",
+    "mirror_name": "ministryofjustice.modernisation-platform-slackbot",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-slackbot",
+    "name": "modernisation-platform-slackbot",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/modernisation-platform-slackbot"
   },
   {
     "approximate_date_source": "last-git-activity",
