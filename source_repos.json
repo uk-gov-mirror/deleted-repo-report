@@ -22842,6 +22842,16 @@
     "original_url": "https://github.com/hmcts/civil-sdk"
   },
   {
+    "deleted_on": "2026-12-14",
+    "description": "Fastify service for AI Assisted Business Analysis on HMCTS Common Platform",
+    "full_name": "uk-gov-mirror/hmcts.cpp-context-ai-assisted-business-analyst",
+    "mirror_name": "hmcts.cpp-context-ai-assisted-business-analyst",
+    "mirror_url": "https://github.com/uk-gov-mirror/hmcts.cpp-context-ai-assisted-business-analyst",
+    "name": "cpp-context-ai-assisted-business-analyst",
+    "org": "hmcts",
+    "original_url": "https://github.com/hmcts/cpp-context-ai-assisted-business-analyst"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2021-04-20",
     "description": "Divorce Case Data Formatter converts Front End Session Data to CCD data format",
@@ -29630,6 +29640,36 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-estate-map"
   },
   {
+    "deleted_on": "2026-12-14",
+    "description": "This is a proposal for an optional service that would allow people on probation to submit a short video and answer some questions to check in with their Probation Practitioner instead of or in addition to them seeing them face to face.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-esupervision-api",
+    "mirror_name": "ministryofjustice.hmpps-esupervision-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-esupervision-api",
+    "name": "hmpps-esupervision-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-esupervision-api"
+  },
+  {
+    "deleted_on": "2026-12-14",
+    "description": "Playwright E2E tests for online check ins and eSupervision user journeys (bootstrapped 2026-06-04)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-esupervision-e2e-tests",
+    "mirror_name": "ministryofjustice.hmpps-esupervision-e2e-tests",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-esupervision-e2e-tests",
+    "name": "hmpps-esupervision-e2e-tests",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-esupervision-e2e-tests"
+  },
+  {
+    "deleted_on": "2026-12-14",
+    "description": "This is a proposal for an optional service that would allow people on probation to submit a short video and answer some questions to check in with their Probation Practitioner instead of or in addition to them seeing them face to face.",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-esupervision-ui",
+    "mirror_name": "ministryofjustice.hmpps-esupervision-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-esupervision-ui",
+    "name": "hmpps-esupervision-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-esupervision-ui"
+  },
+  {
     "deleted_on": "2026-12-09",
     "description": "Business/domain interface for providing Find and Refer an Intervention Service",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-find-and-refer-an-intervention-service",
@@ -30028,6 +30068,16 @@
     "name": "hmpps-manage-assess-risks-and-needs",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-manage-assess-risks-and-needs"
+  },
+  {
+    "deleted_on": "2026-12-14",
+    "description": "This is for practitioners to manage online check ins for their people on probation. It is linked to via Managing People on Probation. (bootstrapped 2026-06-16)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-manage-online-check-ins-ui",
+    "mirror_name": "ministryofjustice.hmpps-manage-online-check-ins-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-manage-online-check-ins-ui",
+    "name": "hmpps-manage-online-check-ins-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-manage-online-check-ins-ui"
   },
   {
     "deleted_on": "2026-08-21",
@@ -30611,6 +30661,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-prisoner-to-nomis-update"
   },
   {
+    "deleted_on": "2026-12-14",
+    "description": "This is a service that would allow people on probation to submit a short video and answer some questions to check in with their Probation Practitioner instead of or in addition to them seeing them face to face. (bootstrapped 2025-11-12)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-probation-check-in-ui",
+    "mirror_name": "ministryofjustice.hmpps-probation-check-in-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-probation-check-in-ui",
+    "name": "hmpps-probation-check-in-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-probation-check-in-ui"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2025-10-01",
     "description": "End-To-End tests for Probation In Court application (bootstrapped 2025-10-01)",
@@ -30973,6 +31033,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-sre-python-lib.replaced.2026-09-20"
   },
   {
+    "deleted_on": "2026-12-14",
+    "description": "API for strengths based needs assessments",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-strengths-based-needs-assessments-api",
+    "mirror_name": "ministryofjustice.hmpps-strengths-based-needs-assessments-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-strengths-based-needs-assessments-api",
+    "name": "hmpps-strengths-based-needs-assessments-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-strengths-based-needs-assessments-api"
+  },
+  {
     "deleted_on": "2026-11-11",
     "description": "An API to allow the recording of prisoners' challenges, strengths, conditions and support recommendations, and to create and review the prisoner's education support plan. The support plan provides support to those with neurodiversity and other additional learning needs. (bootstrapped 2025-05-09)",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-support-additional-needs-api",
@@ -31171,6 +31241,16 @@
     "name": "hmpps-wmt",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/hmpps-wmt"
+  },
+  {
+    "deleted_on": "2026-12-14",
+    "description": "WMT Migration from prod to preprod",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-wmt-migration",
+    "mirror_name": "ministryofjustice.hmpps-wmt-migration",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-wmt-migration",
+    "name": "hmpps-wmt-migration",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-wmt-migration"
   },
   {
     "approximate_date_source": "archive.org-gh-org",
