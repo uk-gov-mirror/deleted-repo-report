@@ -1,7 +1,7 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3890**
-Organisations affected: **103**
+Total deleted repositories: **3960**
+Organisations affected: **104**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
 
@@ -10,24 +10,25 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 169]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1258, 515, 239]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
 
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
-| [ONSdigital](https://github.com/ONSdigital) | [**1091**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 90.0% |
-| [ministryofjustice](https://github.com/ministryofjustice) | [**616**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 36.0% |
+| [ONSdigital](https://github.com/ONSdigital) | [**1093**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 90.2% |
+| [ministryofjustice](https://github.com/ministryofjustice) | [**616**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 35.8% |
 | [nhsdigital](https://github.com/nhsdigital) | [**275**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.4% |
 | [hmrc](https://github.com/hmrc) | [**226**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
-| [defra](https://github.com/defra) | [**208**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.6% |
+| [defra](https://github.com/defra) | [**208**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.5% |
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
-| [UKHomeOffice](https://github.com/UKHomeOffice) | [**117**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
-| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 71.2% |
+| [UKHomeOffice](https://github.com/UKHomeOffice) | [**118**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
+| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 70.7% |
+| [cabinetoffice](https://github.com/cabinetoffice) | [**68**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22cabinetoffice.%22) | 69.4% |
 | [moj-analytical-services](https://github.com/moj-analytical-services) | [**65**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22moj-analytical-services.%22) | 78.3% |
-| [DFE-Digital](https://github.com/DFE-Digital) | [**63**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.7% |
+| [DFE-Digital](https://github.com/DFE-Digital) | [**64**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.8% |
 | [CPS-Innovation](https://github.com/CPS-Innovation) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CPS-Innovation.%22) | 100.0% |
 | [companieshouse](https://github.com/companieshouse) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22companieshouse.%22) | 6.6% |
 | [ukwa](https://github.com/ukwa) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukwa.%22) | 46.1% |
@@ -68,7 +69,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [nhsbsa-data-analytics](https://github.com/nhsbsa-data-analytics) | [**4**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsbsa-data-analytics.%22) | 9.5% |
 | [nw-gmsa](https://github.com/nw-gmsa) | [**4**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nw-gmsa.%22) | 36.4% |
 | [NHSDigital-ITDev](https://github.com/NHSDigital-ITDev) | [**3**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHSDigital-ITDev.%22) | 100.0% |
-| [cabinetoffice](https://github.com/cabinetoffice) | [**3**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22cabinetoffice.%22) | 2.6% |
 | [nhsuk-archive](https://github.com/nhsuk-archive) | [**3**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsuk-archive.%22) | 1.6% |
 | [Birmingham-and-Solihull-ICS](https://github.com/Birmingham-and-Solihull-ICS) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Birmingham-and-Solihull-ICS.%22) | 100.0% |
 | [DHCW-Digital-Health-and-Care-Wales](https://github.com/DHCW-Digital-Health-and-Care-Wales) | [**2**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DHCW-Digital-Health-and-Care-Wales.%22) | 6.9% |
@@ -98,7 +98,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [NHSISL](https://github.com/NHSISL) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22NHSISL.%22) | 7.1% |
 | [Network-Rail-Business-Systems](https://github.com/Network-Rail-Business-Systems) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Network-Rail-Business-Systems.%22) | 5.3% |
 | [ONSBigData](https://github.com/ONSBigData) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSBigData.%22) | 2.6% |
-| [Somerset-NHS-FT-DS-Improvement](https://github.com/Somerset-NHS-FT-DS-Improvement) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Somerset-NHS-FT-DS-Improvement.%22) | 12.5% |
+| [Somerset-NHS-FT-DS-Improvement](https://github.com/Somerset-NHS-FT-DS-Improvement) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Somerset-NHS-FT-DS-Improvement.%22) | 11.1% |
 | [TransportForLondon](https://github.com/TransportForLondon) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22TransportForLondon.%22) | 7.7% |
 | [UKHomeOfficeForms](https://github.com/UKHomeOfficeForms) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOfficeForms.%22) | 2.3% |
 | [VMDDTE](https://github.com/VMDDTE) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22VMDDTE.%22) | 16.7% |
@@ -117,14 +117,17 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [oaknational](https://github.com/oaknational) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22oaknational.%22) | 2.7% |
 | [scottishgovernment](https://github.com/scottishgovernment) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22scottishgovernment.%22) | 3.0% |
 | [technologyenhancedlearning](https://github.com/technologyenhancedlearning) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22technologyenhancedlearning.%22) | 1.7% |
+| [ukgov-equality-hub](https://github.com/ukgov-equality-hub) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukgov-equality-hub.%22) | 3.7% |
 | [ukhsa-flusurvey](https://github.com/ukhsa-flusurvey) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukhsa-flusurvey.%22) | 50.0% |
 | [ukparliament](https://github.com/ukparliament) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 0.6% |
 | [wgdsu](https://github.com/wgdsu) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22wgdsu.%22) | 12.5% |
 
-## [ONSdigital](https://github.com/ONSdigital) (1091)
+## [ONSdigital](https://github.com/ONSdigital) (1093)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`data_architect_learning_pathway`](https://github.com/uk-gov-mirror/ONSdigital.data_architect_learning_pathway) | The learning pathway for ONS data architects.  | 2026-12-15 |
+| [`enterprise_metadata_model_updates`](https://github.com/uk-gov-mirror/ONSdigital.enterprise_metadata_model_updates) | Architecture artifacts around the EMM metadata model, updated regularly | 2026-12-15 |
 | [`babbage`](https://github.com/uk-gov-mirror/ONSdigital.babbage) | Legacy part of the ONS website | 2026-12-10 |
 | [`dis-api-clients-python`](https://github.com/uk-gov-mirror/ONSdigital.dis-api-clients-python) | A collection of API clients written in Python for use across the ONS. | 2026-12-10 |
 | [`dis-imf-uploader`](https://github.com/uk-gov-mirror/ONSdigital.dis-imf-uploader) | upload imf files | 2026-12-10 |
@@ -2881,10 +2884,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`opsdroid-skill-slack-to-s3`](https://github.com/uk-gov-mirror/informatics-lab.opsdroid-skill-slack-to-s3) | 💬 A skill for opsdroid to backup slack files to S3 |  |
 | [`video-service-scheduler`](https://github.com/uk-gov-mirror/informatics-lab.video-service-scheduler) |  |  |
 
-## [UKHomeOffice](https://github.com/UKHomeOffice) (117)
+## [UKHomeOffice](https://github.com/UKHomeOffice) (118)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`ukvi-complaints`](https://github.com/uk-gov-mirror/UKHomeOffice.ukvi-complaints) |  | 2026-12-15 |
 | [`docker-gitlab`](https://github.com/uk-gov-mirror/UKHomeOffice.docker-gitlab) | A repo for creating gitlab | 2026-11-20 |
 | [`laravel-tech-test-interview-template`](https://github.com/uk-gov-mirror/UKHomeOffice.laravel-tech-test-interview-template) |  | 2026-10-22 |
 | [`core-cloud-dynatrace-environment-terraform`](https://github.com/uk-gov-mirror/UKHomeOffice.core-cloud-dynatrace-environment-terraform) | Repository for the Dynatrace Environment resources used by the Core Cloud team | 2026-10-07 |
@@ -3112,6 +3116,79 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`wrls-prototype`](https://github.com/uk-gov-mirror/defra-design.wrls-prototype) | Prototype for the Water Resources Licensing Service | 2026-11-30 |
 | [`wrls-versions`](https://github.com/uk-gov-mirror/defra-design.wrls-versions) | A prototype intended for clickable testing to explore having history + version with a new side-nav but using the old/existing layouts for the content of licence pages | 2026-11-30 |
 
+## [cabinetoffice](https://github.com/cabinetoffice) (68)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`CDP-FTS-Service`](https://github.com/uk-gov-mirror/cabinetoffice.CDP-FTS-Service) | CDP-FTS-Service | 2026-12-15 |
+| [`Create-Organisation-Lookup-For-RGCS`](https://github.com/uk-gov-mirror/cabinetoffice.Create-Organisation-Lookup-For-RGCS) |  | 2026-12-15 |
+| [`Developer-recruitment-assessment-assets`](https://github.com/uk-gov-mirror/cabinetoffice.Developer-recruitment-assessment-assets) |  | 2026-12-15 |
+| [`GCS-Create-Organisation-Lookup-People-Survey`](https://github.com/uk-gov-mirror/cabinetoffice.GCS-Create-Organisation-Lookup-People-Survey) |  | 2026-12-15 |
+| [`GCS-People-Survey-Diversity-and-Inclusion`](https://github.com/uk-gov-mirror/cabinetoffice.GCS-People-Survey-Diversity-and-Inclusion) |  | 2026-12-15 |
+| [`GCSDataPortal`](https://github.com/uk-gov-mirror/cabinetoffice.GCSDataPortal) |  | 2026-12-15 |
+| [`Government-Grants-Information-System-Metadata`](https://github.com/uk-gov-mirror/cabinetoffice.Government-Grants-Information-System-Metadata) |  GGIS is a database collecting and storing information about the grants paid by central government on a yearly basis | 2026-12-15 |
+| [`Grants-Lifecycle-Utility`](https://github.com/uk-gov-mirror/cabinetoffice.Grants-Lifecycle-Utility) | Grants Lifecycle Utility | 2026-12-15 |
+| [`Make-RGCS-Data-Audit-Guidance`](https://github.com/uk-gov-mirror/cabinetoffice.Make-RGCS-Data-Audit-Guidance) |  | 2026-12-15 |
+| [`Map_Organisations_GCS_Data_Audit`](https://github.com/uk-gov-mirror/cabinetoffice.Map_Organisations_GCS_Data_Audit) | Maps the organisations used in the 2021 GCS Data Audit to the organisations used in 2022. | 2026-12-15 |
+| [`Monitor-Gcs-Data-Portal`](https://github.com/uk-gov-mirror/cabinetoffice.Monitor-Gcs-Data-Portal) | Processes information from the Prometheus exporter to monitor metrics from GCS Data Portal | 2026-12-15 |
+| [`ONS-Trade-Analysis`](https://github.com/uk-gov-mirror/cabinetoffice.ONS-Trade-Analysis) | A method of downloading Office for National Statistics (ONS) time-series data using CDIDs | 2026-12-15 |
+| [`Query_Organisations_API`](https://github.com/uk-gov-mirror/cabinetoffice.Query_Organisations_API) | This R script queries the organisations API to create a complete list of organisations in government. It then cleans the data to create a dataset for the GCS Data Audit 2022, which is further used to build a visualisation of the relationships between cross-government organisations. | 2026-12-15 |
+| [`Reshaping-GCS`](https://github.com/uk-gov-mirror/cabinetoffice.Reshaping-GCS) | A package of R functions for use in the Reshaping GCS programme. | 2026-12-15 |
+| [`Scrape-List-Of-Government-Organisations`](https://github.com/uk-gov-mirror/cabinetoffice.Scrape-List-Of-Government-Organisations) |  | 2026-12-15 |
+| [`Update-Org-Lookup`](https://github.com/uk-gov-mirror/cabinetoffice.Update-Org-Lookup) | This R script updates the organisation lookup distributed in the GCS Data Audit 2022. | 2026-12-15 |
+| [`cciaf`](https://github.com/uk-gov-mirror/cabinetoffice.cciaf) | GCG Continuous Improvement Assessment Framework Scoring Tool | 2026-12-15 |
+| [`cciaf-prototypes`](https://github.com/uk-gov-mirror/cabinetoffice.cciaf-prototypes) | CCIAF prototype space | 2026-12-15 |
+| [`ccs-intranet-wagtail`](https://github.com/uk-gov-mirror/cabinetoffice.ccs-intranet-wagtail) | ccs-intranet-wagtail | 2026-12-15 |
+| [`child-poverty-EDS-analysis`](https://github.com/uk-gov-mirror/cabinetoffice.child-poverty-EDS-analysis) |  | 2026-12-15 |
+| [`co-cookie-consent`](https://github.com/uk-gov-mirror/cabinetoffice.co-cookie-consent) | Cookie consent | 2026-12-15 |
+| [`co-jao`](https://github.com/uk-gov-mirror/cabinetoffice.co-jao) |  | 2026-12-15 |
+| [`co-papt-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.co-papt-prototype) | Prototype for the Public appointments project | 2026-12-15 |
+| [`cointranet-infra`](https://github.com/uk-gov-mirror/cabinetoffice.cointranet-infra) |  | 2026-12-15 |
+| [`cookie-consent-sfdc`](https://github.com/uk-gov-mirror/cabinetoffice.cookie-consent-sfdc) |  | 2026-12-15 |
+| [`cookie-consent-wp`](https://github.com/uk-gov-mirror/cabinetoffice.cookie-consent-wp) | Plugin provided by Affinity to apply 2020 cookie consent functionality to Wordpress instances | 2026-12-15 |
+| [`cop26-edge`](https://github.com/uk-gov-mirror/cabinetoffice.cop26-edge) | COP26's edge in AWS - CloudFront, WAF, Shield, logging | 2026-12-15 |
+| [`fb-submission-exporter`](https://github.com/uk-gov-mirror/cabinetoffice.fb-submission-exporter) |  | 2026-12-15 |
+| [`gap-automated-tests`](https://github.com/uk-gov-mirror/cabinetoffice.gap-automated-tests) |  | 2026-12-15 |
+| [`gap-find-api-admin`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-api-admin) |  | 2026-12-15 |
+| [`gap-find-applicant-backend`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-applicant-backend) | gap-find-applicant-backend | 2026-12-15 |
+| [`gap-find-apply-web`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-apply-web) | gap-find-apply-web | 2026-12-15 |
+| [`gap-find-backend`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-backend) | gap-find-backend | 2026-12-15 |
+| [`gap-find-lambda-scheduled-publishing`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-lambda-scheduled-publishing) | gap-find-lambda-scheduled-publishing | 2026-12-15 |
+| [`gap-find-lambda-submission-export`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-lambda-submission-export) | gap-find-lambda-submission-export | 2026-12-15 |
+| [`gap-find-lambda-upload`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-lambda-upload) | gap-find-lambda-upload | 2026-12-15 |
+| [`gap-find-open-data-api`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-open-data-api) |  | 2026-12-15 |
+| [`gap-find-spotlight-publisher`](https://github.com/uk-gov-mirror/cabinetoffice.gap-find-spotlight-publisher) |  | 2026-12-15 |
+| [`gap-lambda-update-open-search`](https://github.com/uk-gov-mirror/cabinetoffice.gap-lambda-update-open-search) |  | 2026-12-15 |
+| [`gap-serenity-bdd-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.gap-serenity-bdd-prototype) | A prototype to demonstrate the capabilities of the serenity BDD end to end test suite.  | 2026-12-15 |
+| [`gap-user-service`](https://github.com/uk-gov-mirror/cabinetoffice.gap-user-service) |  | 2026-12-15 |
+| [`gcgs-cdp-documentation`](https://github.com/uk-gov-mirror/cabinetoffice.gcgs-cdp-documentation) |  | 2026-12-15 |
+| [`ggis-prototypes`](https://github.com/uk-gov-mirror/cabinetoffice.ggis-prototypes) | Repository containing all the prototypes for the Government Grants Information System (GGIS) | 2026-12-15 |
+| [`grants-centre-of-expertise`](https://github.com/uk-gov-mirror/cabinetoffice.grants-centre-of-expertise) |  | 2026-12-15 |
+| [`has-nomination-form`](https://github.com/uk-gov-mirror/cabinetoffice.has-nomination-form) | Honours & Appointments nomination form | 2026-12-15 |
+| [`isc-content-blocks`](https://github.com/uk-gov-mirror/cabinetoffice.isc-content-blocks) |  | 2026-12-15 |
+| [`laravel-breeze-govuk-frontend`](https://github.com/uk-gov-mirror/cabinetoffice.laravel-breeze-govuk-frontend) | A Laravel Breeze scaffolding for GOV.UK Frontend | 2026-12-15 |
+| [`laravel-govuk-frontend-preset`](https://github.com/uk-gov-mirror/cabinetoffice.laravel-govuk-frontend-preset) | Laravel 6.0+/7.0+ UI/frontend preset for GOV.UK Frontend | 2026-12-15 |
+| [`lgbt-survey-viewer`](https://github.com/uk-gov-mirror/cabinetoffice.lgbt-survey-viewer) | Code and data needed to create the LGBT Survey 2017 Data Viewer. | 2026-12-15 |
+| [`life-chances-fund`](https://github.com/uk-gov-mirror/cabinetoffice.life-chances-fund) |  | 2026-12-15 |
+| [`life-chances-fund-2`](https://github.com/uk-gov-mirror/cabinetoffice.life-chances-fund-2) |  | 2026-12-15 |
+| [`mandatory-questions-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.mandatory-questions-prototype) | constructed using govuk-prototype-kit | 2026-12-15 |
+| [`mta-sts.cabinetoffice.gov.uk`](https://github.com/uk-gov-mirror/cabinetoffice.mta-sts.cabinetoffice.gov.uk) |  | 2026-12-15 |
+| [`national-leadership-centre-docs`](https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-docs) | Technical documentation for the NLC | 2026-12-15 |
+| [`national-leadership-centre-drupal`](https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-drupal) |  | 2026-12-15 |
+| [`national-leadership-centre-elgg`](https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-elgg) |  | 2026-12-15 |
+| [`national-leadership-centre-neo4j`](https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-neo4j) |  | 2026-12-15 |
+| [`national-leadership-centre-terraform`](https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-terraform) | Terraform modules for bringing up vpc and eks | 2026-12-15 |
+| [`national-leadership-centre-terragrunt`](https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-terragrunt) | Terragrunt configs for vpc and eks creation | 2026-12-15 |
+| [`node-login`](https://github.com/uk-gov-mirror/cabinetoffice.node-login) | Node login module | 2026-12-15 |
+| [`ocds_uk_extension`](https://github.com/uk-gov-mirror/cabinetoffice.ocds_uk_extension) |  | 2026-12-15 |
+| [`ova-verification-alpha-phase-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.ova-verification-alpha-phase-prototype) | Alpha prototype for Verification of Service | 2026-12-15 |
+| [`request-service-access`](https://github.com/uk-gov-mirror/cabinetoffice.request-service-access) | The Request Service application is a tool designed to streamline and automate the process of managing request for GitHub/AWS and other services | 2026-12-15 |
+| [`sfdc-useful-components`](https://github.com/uk-gov-mirror/cabinetoffice.sfdc-useful-components) | A set of useful Salesforce components | 2026-12-15 |
+| [`sftp-transfer-family-terraform`](https://github.com/uk-gov-mirror/cabinetoffice.sftp-transfer-family-terraform) | Tearraform IaC to create AWS transfer family public sftp | 2026-12-15 |
+| [`ova-finder-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.ova-finder-prototype) |  | 2026-11-28 |
+| [`ova-veteransportal-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.ova-veteransportal-prototype) | ova- office of veterans Affairs portal prototype | 2026-11-28 |
+| [`cabinetoffice.github.io`](https://github.com/uk-gov-mirror/cabinetoffice.cabinetoffice.github.io) | Guidance and policy from Cabinet Office Digital | 2020-12-02* |
+
 ## [moj-analytical-services](https://github.com/moj-analytical-services) (65)
 
 | Repository | Description | Deleted On |
@@ -3182,10 +3259,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`occupeye_shiny_app`](https://github.com/uk-gov-mirror/moj-analytical-services.occupeye_shiny_app) |  | 2020-10-19* |
 | [`sr_prioritisation_chart`](https://github.com/uk-gov-mirror/moj-analytical-services.sr_prioritisation_chart) |  | 2020-09-12* |
 
-## [DFE-Digital](https://github.com/DFE-Digital) (63)
+## [DFE-Digital](https://github.com/DFE-Digital) (64)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`API-SIP-SharePointOnline`](https://github.com/uk-gov-mirror/DFE-Digital.API-SIP-SharePointOnline) |  | 2026-12-15 |
 | [`architecture-manual`](https://github.com/uk-gov-mirror/DFE-Digital.architecture-manual) | The new manual for architecture in DfE | 2026-12-10 |
 | [`terraform-linting-actions`](https://github.com/uk-gov-mirror/DFE-Digital.terraform-linting-actions) |  | 2026-12-10 |
 | [`compass`](https://github.com/uk-gov-mirror/DFE-Digital.compass) | Central Operation performance and compliance reporting product | 2026-12-05 |
@@ -4197,14 +4275,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`cp-kafka-docker-images`](https://github.com/uk-gov-mirror/NHSDigital-ITDev.cp-kafka-docker-images) | Docker images for launching the confluent platform | 2026-11-26 |
 | [`tutorial-network`](https://github.com/uk-gov-mirror/NHSDigital-ITDev.tutorial-network) | Example project from Hyperledger Fabric | 2026-11-26 |
 
-## [cabinetoffice](https://github.com/cabinetoffice) (3)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`ova-finder-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.ova-finder-prototype) |  | 2026-11-28 |
-| [`ova-veteransportal-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.ova-veteransportal-prototype) | ova- office of veterans Affairs portal prototype | 2026-11-28 |
-| [`cabinetoffice.github.io`](https://github.com/uk-gov-mirror/cabinetoffice.cabinetoffice.github.io) | Guidance and policy from Cabinet Office Digital | 2020-12-02* |
-
 ## [nhsuk-archive](https://github.com/nhsuk-archive) (3)
 
 | Repository | Description | Deleted On |
@@ -4507,6 +4577,12 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | Repository | Description | Deleted On |
 | --- | --- | --- |
 | [`UserMigrationService`](https://github.com/uk-gov-mirror/technologyenhancedlearning.UserMigrationService) |  | 2026-11-20 |
+
+## [ukgov-equality-hub](https://github.com/ukgov-equality-hub) (1)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`gender-pay-gap.replaced.2026-09-03`](https://github.com/uk-gov-mirror/ukgov-equality-hub.gender-pay-gap.replaced.2026-09-03) | Gender pay gap service | 2026-12-15 |
 
 ## [ukhsa-flusurvey](https://github.com/ukhsa-flusurvey) (1)
 

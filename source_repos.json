@@ -657,6 +657,16 @@
     "original_url": "https://github.com/Crown-Commercial-Service/gca-cvt-backend"
   },
   {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/DFE-Digital.API-SIP-SharePointOnline",
+    "mirror_name": "DFE-Digital.API-SIP-SharePointOnline",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.API-SIP-SharePointOnline",
+    "name": "API-SIP-SharePointOnline",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/API-SIP-SharePointOnline"
+  },
+  {
     "deleted_on": "2026-09-29",
     "description": null,
     "full_name": "uk-gov-mirror/DFE-Digital.ConsoleAppBQTest",
@@ -5207,6 +5217,16 @@
     "original_url": "https://github.com/ONSdigital/data-prep-lambda"
   },
   {
+    "deleted_on": "2026-12-15",
+    "description": "The learning pathway for ONS data architects. ",
+    "full_name": "uk-gov-mirror/ONSdigital.data_architect_learning_pathway",
+    "mirror_name": "ONSdigital.data_architect_learning_pathway",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.data_architect_learning_pathway",
+    "name": "data_architect_learning_pathway",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/data_architect_learning_pathway"
+  },
+  {
     "deleted_on": "2026-10-23",
     "description": "ONS Data Engineering Learning Pathway",
     "full_name": "uk-gov-mirror/ONSdigital.data_engineer_learning_pathway",
@@ -8088,6 +8108,16 @@
     "name": "els-api-poc",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/els-api-poc"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Architecture artifacts around the EMM metadata model, updated regularly",
+    "full_name": "uk-gov-mirror/ONSdigital.enterprise_metadata_model_updates",
+    "mirror_name": "ONSdigital.enterprise_metadata_model_updates",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.enterprise_metadata_model_updates",
+    "name": "enterprise_metadata_model_updates",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/enterprise_metadata_model_updates"
   },
   {
     "deleted_on": "2026-10-27",
@@ -17380,6 +17410,16 @@
     "original_url": "https://github.com/UKHomeOffice/swagger"
   },
   {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/UKHomeOffice.ukvi-complaints",
+    "mirror_name": "UKHomeOffice.ukvi-complaints",
+    "mirror_url": "https://github.com/uk-gov-mirror/UKHomeOffice.ukvi-complaints",
+    "name": "ukvi-complaints",
+    "org": "UKHomeOffice",
+    "original_url": "https://github.com/UKHomeOffice/ukvi-complaints"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2021-01-24",
     "description": "Automated Cucumber-JVM test pack for WCS built on the Serenity BDD framework",
@@ -17542,6 +17582,166 @@
     "original_url": "https://github.com/britishcouncil/pact-testing-setup"
   },
   {
+    "deleted_on": "2026-12-15",
+    "description": "CDP-FTS-Service",
+    "full_name": "uk-gov-mirror/cabinetoffice.CDP-FTS-Service",
+    "mirror_name": "cabinetoffice.CDP-FTS-Service",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.CDP-FTS-Service",
+    "name": "CDP-FTS-Service",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/CDP-FTS-Service"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.Create-Organisation-Lookup-For-RGCS",
+    "mirror_name": "cabinetoffice.Create-Organisation-Lookup-For-RGCS",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Create-Organisation-Lookup-For-RGCS",
+    "name": "Create-Organisation-Lookup-For-RGCS",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Create-Organisation-Lookup-For-RGCS"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.Developer-recruitment-assessment-assets",
+    "mirror_name": "cabinetoffice.Developer-recruitment-assessment-assets",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Developer-recruitment-assessment-assets",
+    "name": "Developer-recruitment-assessment-assets",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Developer-recruitment-assessment-assets"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.GCS-Create-Organisation-Lookup-People-Survey",
+    "mirror_name": "cabinetoffice.GCS-Create-Organisation-Lookup-People-Survey",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.GCS-Create-Organisation-Lookup-People-Survey",
+    "name": "GCS-Create-Organisation-Lookup-People-Survey",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/GCS-Create-Organisation-Lookup-People-Survey"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.GCS-People-Survey-Diversity-and-Inclusion",
+    "mirror_name": "cabinetoffice.GCS-People-Survey-Diversity-and-Inclusion",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.GCS-People-Survey-Diversity-and-Inclusion",
+    "name": "GCS-People-Survey-Diversity-and-Inclusion",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/GCS-People-Survey-Diversity-and-Inclusion"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.GCSDataPortal",
+    "mirror_name": "cabinetoffice.GCSDataPortal",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.GCSDataPortal",
+    "name": "GCSDataPortal",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/GCSDataPortal"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": " GGIS is a database collecting and storing information about the grants paid by central government on a yearly basis",
+    "full_name": "uk-gov-mirror/cabinetoffice.Government-Grants-Information-System-Metadata",
+    "mirror_name": "cabinetoffice.Government-Grants-Information-System-Metadata",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Government-Grants-Information-System-Metadata",
+    "name": "Government-Grants-Information-System-Metadata",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Government-Grants-Information-System-Metadata"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Grants Lifecycle Utility",
+    "full_name": "uk-gov-mirror/cabinetoffice.Grants-Lifecycle-Utility",
+    "mirror_name": "cabinetoffice.Grants-Lifecycle-Utility",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Grants-Lifecycle-Utility",
+    "name": "Grants-Lifecycle-Utility",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Grants-Lifecycle-Utility"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.Make-RGCS-Data-Audit-Guidance",
+    "mirror_name": "cabinetoffice.Make-RGCS-Data-Audit-Guidance",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Make-RGCS-Data-Audit-Guidance",
+    "name": "Make-RGCS-Data-Audit-Guidance",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Make-RGCS-Data-Audit-Guidance"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Maps the organisations used in the 2021 GCS Data Audit to the organisations used in 2022.",
+    "full_name": "uk-gov-mirror/cabinetoffice.Map_Organisations_GCS_Data_Audit",
+    "mirror_name": "cabinetoffice.Map_Organisations_GCS_Data_Audit",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Map_Organisations_GCS_Data_Audit",
+    "name": "Map_Organisations_GCS_Data_Audit",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Map_Organisations_GCS_Data_Audit"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Processes information from the Prometheus exporter to monitor metrics from GCS Data Portal",
+    "full_name": "uk-gov-mirror/cabinetoffice.Monitor-Gcs-Data-Portal",
+    "mirror_name": "cabinetoffice.Monitor-Gcs-Data-Portal",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Monitor-Gcs-Data-Portal",
+    "name": "Monitor-Gcs-Data-Portal",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Monitor-Gcs-Data-Portal"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "A method of downloading Office for National Statistics (ONS) time-series data using CDIDs",
+    "full_name": "uk-gov-mirror/cabinetoffice.ONS-Trade-Analysis",
+    "mirror_name": "cabinetoffice.ONS-Trade-Analysis",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.ONS-Trade-Analysis",
+    "name": "ONS-Trade-Analysis",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/ONS-Trade-Analysis"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "This R script queries the organisations API to create a complete list of organisations in government. It then cleans the data to create a dataset for the GCS Data Audit 2022, which is further used to build a visualisation of the relationships between cross-government organisations.",
+    "full_name": "uk-gov-mirror/cabinetoffice.Query_Organisations_API",
+    "mirror_name": "cabinetoffice.Query_Organisations_API",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Query_Organisations_API",
+    "name": "Query_Organisations_API",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Query_Organisations_API"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "A package of R functions for use in the Reshaping GCS programme.",
+    "full_name": "uk-gov-mirror/cabinetoffice.Reshaping-GCS",
+    "mirror_name": "cabinetoffice.Reshaping-GCS",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Reshaping-GCS",
+    "name": "Reshaping-GCS",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Reshaping-GCS"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.Scrape-List-Of-Government-Organisations",
+    "mirror_name": "cabinetoffice.Scrape-List-Of-Government-Organisations",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Scrape-List-Of-Government-Organisations",
+    "name": "Scrape-List-Of-Government-Organisations",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Scrape-List-Of-Government-Organisations"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "This R script updates the organisation lookup distributed in the GCS Data Audit 2022.",
+    "full_name": "uk-gov-mirror/cabinetoffice.Update-Org-Lookup",
+    "mirror_name": "cabinetoffice.Update-Org-Lookup",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.Update-Org-Lookup",
+    "name": "Update-Org-Lookup",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/Update-Org-Lookup"
+  },
+  {
     "approximate_date_source": "archive.org-gh-org",
     "deleted_on": "2020-12-02",
     "description": "Guidance and policy from Cabinet Office Digital",
@@ -17551,6 +17751,456 @@
     "name": "cabinetoffice.github.io",
     "org": "cabinetoffice",
     "original_url": "https://github.com/cabinetoffice/cabinetoffice.github.io"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "GCG Continuous Improvement Assessment Framework Scoring Tool",
+    "full_name": "uk-gov-mirror/cabinetoffice.cciaf",
+    "mirror_name": "cabinetoffice.cciaf",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.cciaf",
+    "name": "cciaf",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/cciaf"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "CCIAF prototype space",
+    "full_name": "uk-gov-mirror/cabinetoffice.cciaf-prototypes",
+    "mirror_name": "cabinetoffice.cciaf-prototypes",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.cciaf-prototypes",
+    "name": "cciaf-prototypes",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/cciaf-prototypes"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "ccs-intranet-wagtail",
+    "full_name": "uk-gov-mirror/cabinetoffice.ccs-intranet-wagtail",
+    "mirror_name": "cabinetoffice.ccs-intranet-wagtail",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.ccs-intranet-wagtail",
+    "name": "ccs-intranet-wagtail",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/ccs-intranet-wagtail"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.child-poverty-EDS-analysis",
+    "mirror_name": "cabinetoffice.child-poverty-EDS-analysis",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.child-poverty-EDS-analysis",
+    "name": "child-poverty-EDS-analysis",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/child-poverty-EDS-analysis"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Cookie consent",
+    "full_name": "uk-gov-mirror/cabinetoffice.co-cookie-consent",
+    "mirror_name": "cabinetoffice.co-cookie-consent",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.co-cookie-consent",
+    "name": "co-cookie-consent",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/co-cookie-consent"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.co-jao",
+    "mirror_name": "cabinetoffice.co-jao",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.co-jao",
+    "name": "co-jao",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/co-jao"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Prototype for the Public appointments project",
+    "full_name": "uk-gov-mirror/cabinetoffice.co-papt-prototype",
+    "mirror_name": "cabinetoffice.co-papt-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.co-papt-prototype",
+    "name": "co-papt-prototype",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/co-papt-prototype"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.cointranet-infra",
+    "mirror_name": "cabinetoffice.cointranet-infra",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.cointranet-infra",
+    "name": "cointranet-infra",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/cointranet-infra"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.cookie-consent-sfdc",
+    "mirror_name": "cabinetoffice.cookie-consent-sfdc",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.cookie-consent-sfdc",
+    "name": "cookie-consent-sfdc",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/cookie-consent-sfdc"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Plugin provided by Affinity to apply 2020 cookie consent functionality to Wordpress instances",
+    "full_name": "uk-gov-mirror/cabinetoffice.cookie-consent-wp",
+    "mirror_name": "cabinetoffice.cookie-consent-wp",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.cookie-consent-wp",
+    "name": "cookie-consent-wp",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/cookie-consent-wp"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "COP26's edge in AWS - CloudFront, WAF, Shield, logging",
+    "full_name": "uk-gov-mirror/cabinetoffice.cop26-edge",
+    "mirror_name": "cabinetoffice.cop26-edge",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.cop26-edge",
+    "name": "cop26-edge",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/cop26-edge"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.fb-submission-exporter",
+    "mirror_name": "cabinetoffice.fb-submission-exporter",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.fb-submission-exporter",
+    "name": "fb-submission-exporter",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/fb-submission-exporter"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-automated-tests",
+    "mirror_name": "cabinetoffice.gap-automated-tests",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-automated-tests",
+    "name": "gap-automated-tests",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-automated-tests"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-api-admin",
+    "mirror_name": "cabinetoffice.gap-find-api-admin",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-api-admin",
+    "name": "gap-find-api-admin",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-api-admin"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "gap-find-applicant-backend",
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-applicant-backend",
+    "mirror_name": "cabinetoffice.gap-find-applicant-backend",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-applicant-backend",
+    "name": "gap-find-applicant-backend",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-applicant-backend"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "gap-find-apply-web",
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-apply-web",
+    "mirror_name": "cabinetoffice.gap-find-apply-web",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-apply-web",
+    "name": "gap-find-apply-web",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-apply-web"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "gap-find-backend",
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-backend",
+    "mirror_name": "cabinetoffice.gap-find-backend",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-backend",
+    "name": "gap-find-backend",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-backend"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "gap-find-lambda-scheduled-publishing",
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-lambda-scheduled-publishing",
+    "mirror_name": "cabinetoffice.gap-find-lambda-scheduled-publishing",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-lambda-scheduled-publishing",
+    "name": "gap-find-lambda-scheduled-publishing",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-lambda-scheduled-publishing"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "gap-find-lambda-submission-export",
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-lambda-submission-export",
+    "mirror_name": "cabinetoffice.gap-find-lambda-submission-export",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-lambda-submission-export",
+    "name": "gap-find-lambda-submission-export",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-lambda-submission-export"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "gap-find-lambda-upload",
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-lambda-upload",
+    "mirror_name": "cabinetoffice.gap-find-lambda-upload",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-lambda-upload",
+    "name": "gap-find-lambda-upload",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-lambda-upload"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-open-data-api",
+    "mirror_name": "cabinetoffice.gap-find-open-data-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-open-data-api",
+    "name": "gap-find-open-data-api",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-open-data-api"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-find-spotlight-publisher",
+    "mirror_name": "cabinetoffice.gap-find-spotlight-publisher",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-find-spotlight-publisher",
+    "name": "gap-find-spotlight-publisher",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-find-spotlight-publisher"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-lambda-update-open-search",
+    "mirror_name": "cabinetoffice.gap-lambda-update-open-search",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-lambda-update-open-search",
+    "name": "gap-lambda-update-open-search",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-lambda-update-open-search"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "A prototype to demonstrate the capabilities of the serenity BDD end to end test suite. ",
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-serenity-bdd-prototype",
+    "mirror_name": "cabinetoffice.gap-serenity-bdd-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-serenity-bdd-prototype",
+    "name": "gap-serenity-bdd-prototype",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-serenity-bdd-prototype"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.gap-user-service",
+    "mirror_name": "cabinetoffice.gap-user-service",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gap-user-service",
+    "name": "gap-user-service",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gap-user-service"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.gcgs-cdp-documentation",
+    "mirror_name": "cabinetoffice.gcgs-cdp-documentation",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.gcgs-cdp-documentation",
+    "name": "gcgs-cdp-documentation",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/gcgs-cdp-documentation"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Repository containing all the prototypes for the Government Grants Information System (GGIS)",
+    "full_name": "uk-gov-mirror/cabinetoffice.ggis-prototypes",
+    "mirror_name": "cabinetoffice.ggis-prototypes",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.ggis-prototypes",
+    "name": "ggis-prototypes",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/ggis-prototypes"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.grants-centre-of-expertise",
+    "mirror_name": "cabinetoffice.grants-centre-of-expertise",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.grants-centre-of-expertise",
+    "name": "grants-centre-of-expertise",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/grants-centre-of-expertise"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Honours & Appointments nomination form",
+    "full_name": "uk-gov-mirror/cabinetoffice.has-nomination-form",
+    "mirror_name": "cabinetoffice.has-nomination-form",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.has-nomination-form",
+    "name": "has-nomination-form",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/has-nomination-form"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.isc-content-blocks",
+    "mirror_name": "cabinetoffice.isc-content-blocks",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.isc-content-blocks",
+    "name": "isc-content-blocks",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/isc-content-blocks"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "A Laravel Breeze scaffolding for GOV.UK Frontend",
+    "full_name": "uk-gov-mirror/cabinetoffice.laravel-breeze-govuk-frontend",
+    "mirror_name": "cabinetoffice.laravel-breeze-govuk-frontend",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.laravel-breeze-govuk-frontend",
+    "name": "laravel-breeze-govuk-frontend",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/laravel-breeze-govuk-frontend"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Laravel 6.0+/7.0+ UI/frontend preset for GOV.UK Frontend",
+    "full_name": "uk-gov-mirror/cabinetoffice.laravel-govuk-frontend-preset",
+    "mirror_name": "cabinetoffice.laravel-govuk-frontend-preset",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.laravel-govuk-frontend-preset",
+    "name": "laravel-govuk-frontend-preset",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/laravel-govuk-frontend-preset"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Code and data needed to create the LGBT Survey 2017 Data Viewer.",
+    "full_name": "uk-gov-mirror/cabinetoffice.lgbt-survey-viewer",
+    "mirror_name": "cabinetoffice.lgbt-survey-viewer",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.lgbt-survey-viewer",
+    "name": "lgbt-survey-viewer",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/lgbt-survey-viewer"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.life-chances-fund",
+    "mirror_name": "cabinetoffice.life-chances-fund",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.life-chances-fund",
+    "name": "life-chances-fund",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/life-chances-fund"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.life-chances-fund-2",
+    "mirror_name": "cabinetoffice.life-chances-fund-2",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.life-chances-fund-2",
+    "name": "life-chances-fund-2",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/life-chances-fund-2"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "constructed using govuk-prototype-kit",
+    "full_name": "uk-gov-mirror/cabinetoffice.mandatory-questions-prototype",
+    "mirror_name": "cabinetoffice.mandatory-questions-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.mandatory-questions-prototype",
+    "name": "mandatory-questions-prototype",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/mandatory-questions-prototype"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.mta-sts.cabinetoffice.gov.uk",
+    "mirror_name": "cabinetoffice.mta-sts.cabinetoffice.gov.uk",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.mta-sts.cabinetoffice.gov.uk",
+    "name": "mta-sts.cabinetoffice.gov.uk",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/mta-sts.cabinetoffice.gov.uk"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Technical documentation for the NLC",
+    "full_name": "uk-gov-mirror/cabinetoffice.national-leadership-centre-docs",
+    "mirror_name": "cabinetoffice.national-leadership-centre-docs",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-docs",
+    "name": "national-leadership-centre-docs",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/national-leadership-centre-docs"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.national-leadership-centre-drupal",
+    "mirror_name": "cabinetoffice.national-leadership-centre-drupal",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-drupal",
+    "name": "national-leadership-centre-drupal",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/national-leadership-centre-drupal"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.national-leadership-centre-elgg",
+    "mirror_name": "cabinetoffice.national-leadership-centre-elgg",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-elgg",
+    "name": "national-leadership-centre-elgg",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/national-leadership-centre-elgg"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.national-leadership-centre-neo4j",
+    "mirror_name": "cabinetoffice.national-leadership-centre-neo4j",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-neo4j",
+    "name": "national-leadership-centre-neo4j",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/national-leadership-centre-neo4j"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Terraform modules for bringing up vpc and eks",
+    "full_name": "uk-gov-mirror/cabinetoffice.national-leadership-centre-terraform",
+    "mirror_name": "cabinetoffice.national-leadership-centre-terraform",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-terraform",
+    "name": "national-leadership-centre-terraform",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/national-leadership-centre-terraform"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Terragrunt configs for vpc and eks creation",
+    "full_name": "uk-gov-mirror/cabinetoffice.national-leadership-centre-terragrunt",
+    "mirror_name": "cabinetoffice.national-leadership-centre-terragrunt",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.national-leadership-centre-terragrunt",
+    "name": "national-leadership-centre-terragrunt",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/national-leadership-centre-terragrunt"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Node login module",
+    "full_name": "uk-gov-mirror/cabinetoffice.node-login",
+    "mirror_name": "cabinetoffice.node-login",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.node-login",
+    "name": "node-login",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/node-login"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": null,
+    "full_name": "uk-gov-mirror/cabinetoffice.ocds_uk_extension",
+    "mirror_name": "cabinetoffice.ocds_uk_extension",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.ocds_uk_extension",
+    "name": "ocds_uk_extension",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/ocds_uk_extension"
   },
   {
     "deleted_on": "2026-11-28",
@@ -17563,6 +18213,16 @@
     "original_url": "https://github.com/cabinetoffice/ova-finder-prototype"
   },
   {
+    "deleted_on": "2026-12-15",
+    "description": "Alpha prototype for Verification of Service",
+    "full_name": "uk-gov-mirror/cabinetoffice.ova-verification-alpha-phase-prototype",
+    "mirror_name": "cabinetoffice.ova-verification-alpha-phase-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.ova-verification-alpha-phase-prototype",
+    "name": "ova-verification-alpha-phase-prototype",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/ova-verification-alpha-phase-prototype"
+  },
+  {
     "deleted_on": "2026-11-28",
     "description": "ova- office of veterans Affairs portal prototype",
     "full_name": "uk-gov-mirror/cabinetoffice.ova-veteransportal-prototype",
@@ -17571,6 +18231,36 @@
     "name": "ova-veteransportal-prototype",
     "org": "cabinetoffice",
     "original_url": "https://github.com/cabinetoffice/ova-veteransportal-prototype"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "The Request Service application is a tool designed to streamline and automate the process of managing request for GitHub/AWS and other services",
+    "full_name": "uk-gov-mirror/cabinetoffice.request-service-access",
+    "mirror_name": "cabinetoffice.request-service-access",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.request-service-access",
+    "name": "request-service-access",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/request-service-access"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "A set of useful Salesforce components",
+    "full_name": "uk-gov-mirror/cabinetoffice.sfdc-useful-components",
+    "mirror_name": "cabinetoffice.sfdc-useful-components",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.sfdc-useful-components",
+    "name": "sfdc-useful-components",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/sfdc-useful-components"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Tearraform IaC to create AWS transfer family public sftp",
+    "full_name": "uk-gov-mirror/cabinetoffice.sftp-transfer-family-terraform",
+    "mirror_name": "cabinetoffice.sftp-transfer-family-terraform",
+    "mirror_url": "https://github.com/uk-gov-mirror/cabinetoffice.sftp-transfer-family-terraform",
+    "name": "sftp-transfer-family-terraform",
+    "org": "cabinetoffice",
+    "original_url": "https://github.com/cabinetoffice/sftp-transfer-family-terraform"
   },
   {
     "approximate_date_source": "last-git-activity",
@@ -39613,6 +40303,16 @@
     "name": "verify-apostille-smoke-tests",
     "org": "ukforeignoffice",
     "original_url": "https://github.com/ukforeignoffice/verify-apostille-smoke-tests"
+  },
+  {
+    "deleted_on": "2026-12-15",
+    "description": "Gender pay gap service",
+    "full_name": "uk-gov-mirror/ukgov-equality-hub.gender-pay-gap.replaced.2026-09-03",
+    "mirror_name": "ukgov-equality-hub.gender-pay-gap.replaced.2026-09-03",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukgov-equality-hub.gender-pay-gap.replaced.2026-09-03",
+    "name": "gender-pay-gap.replaced.2026-09-03",
+    "org": "ukgov-equality-hub",
+    "original_url": "https://github.com/ukgov-equality-hub/gender-pay-gap.replaced.2026-09-03"
   },
   {
     "deleted_on": "2026-09-19",
