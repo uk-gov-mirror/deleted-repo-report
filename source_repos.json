@@ -29221,6 +29221,16 @@
     "original_url": "https://github.com/ministryofjustice/hdc-cvl-prototype"
   },
   {
+    "deleted_on": "2026-12-16",
+    "description": "Common database creation and migrations and testing for HwPV apps",
+    "full_name": "uk-gov-mirror/ministryofjustice.help-with-prison-visits-database",
+    "mirror_name": "ministryofjustice.help-with-prison-visits-database",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.help-with-prison-visits-database",
+    "name": "help-with-prison-visits-database",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/help-with-prison-visits-database"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-11-17",
     "description": "Hillsborough Inquests",
