@@ -9310,6 +9310,16 @@
     "original_url": "https://github.com/ONSdigital/find-an-answer-alpha"
   },
   {
+    "deleted_on": "2026-12-17",
+    "description": "app for practicing welsh vocabulary",
+    "full_name": "uk-gov-mirror/ONSdigital.flashcards",
+    "mirror_name": "ONSdigital.flashcards",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.flashcards",
+    "name": "flashcards",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/flashcards"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": "Simple flask app to prototype login form",
     "full_name": "uk-gov-mirror/ONSdigital.flaskr",
@@ -33558,6 +33568,16 @@
     "name": "platform-operations",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/platform-operations"
+  },
+  {
+    "deleted_on": "2026-12-17",
+    "description": "Performance tests for Prepare a Case",
+    "full_name": "uk-gov-mirror/ministryofjustice.prepare-a-case-gatling-performance-tests",
+    "mirror_name": "ministryofjustice.prepare-a-case-gatling-performance-tests",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.prepare-a-case-gatling-performance-tests",
+    "name": "prepare-a-case-gatling-performance-tests",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/prepare-a-case-gatling-performance-tests"
   },
   {
     "deleted_on": "2026-11-19",

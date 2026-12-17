@@ -6,6 +6,8 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [ONSdigital](https://github.com/ONSdigital) | [`flashcards`](https://github.com/uk-gov-mirror/ONSdigital.flashcards) | app for practicing welsh vocabulary | 2026-12-17 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`prepare-a-case-gatling-performance-tests`](https://github.com/uk-gov-mirror/ministryofjustice.prepare-a-case-gatling-performance-tests) | Performance tests for Prepare a Case | 2026-12-17 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`help-with-prison-visits-database`](https://github.com/uk-gov-mirror/ministryofjustice.help-with-prison-visits-database) | Common database creation and migrations and testing for HwPV apps | 2026-12-16 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`API-SIP-SharePointOnline`](https://github.com/uk-gov-mirror/DFE-Digital.API-SIP-SharePointOnline) |  | 2026-12-15 |
 | [ONSdigital](https://github.com/ONSdigital) | [`data_architect_learning_pathway`](https://github.com/uk-gov-mirror/ONSdigital.data_architect_learning_pathway) | The learning pathway for ONS data architects.  | 2026-12-15 |
@@ -1004,5 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-adot-collector`](https://github.com/uk-gov-mirror/ONSdigital.dp-adot-collector) | Opentelemetry container used for observability of applications | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-api-audit-spike`](https://github.com/uk-gov-mirror/ONSdigital.dp-api-audit-spike) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-api-tests`](https://github.com/uk-gov-mirror/ONSdigital.dp-api-tests) | Automated API acceptance tests  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-apipoc-client`](https://github.com/uk-gov-mirror/ONSdigital.dp-apipoc-client) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-apipoc-devtools`](https://github.com/uk-gov-mirror/ONSdigital.dp-apipoc-devtools) | Builds a docker images of Golang 1.8, OpenJDK 1.8, Gradle 3.3 and lsof | 2026-10-27 |
