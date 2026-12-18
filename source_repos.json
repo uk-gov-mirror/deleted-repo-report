@@ -5057,6 +5057,16 @@
     "original_url": "https://github.com/ONSdigital/confluence-enhancer"
   },
   {
+    "deleted_on": "2026-12-18",
+    "description": null,
+    "full_name": "uk-gov-mirror/ONSdigital.construction-survey-results",
+    "mirror_name": "ONSdigital.construction-survey-results",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.construction-survey-results",
+    "name": "construction-survey-results",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/construction-survey-results"
+  },
+  {
     "deleted_on": "2026-11-20",
     "description": "ONS content object notation",
     "full_name": "uk-gov-mirror/ONSdigital.content-library",
@@ -9992,6 +10002,16 @@
     "original_url": "https://github.com/ONSdigital/monitoring-alerting-poc"
   },
   {
+    "deleted_on": "2026-12-18",
+    "description": null,
+    "full_name": "uk-gov-mirror/ONSdigital.monthly-business-survey-results",
+    "mirror_name": "ONSdigital.monthly-business-survey-results",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.monthly-business-survey-results",
+    "name": "monthly-business-survey-results",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/monthly-business-survey-results"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": null,
     "full_name": "uk-gov-mirror/ONSdigital.nature-of-crime-r",
@@ -13342,6 +13362,26 @@
     "name": "working-linkage-exercise",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/working-linkage-exercise"
+  },
+  {
+    "deleted_on": "2026-12-18",
+    "description": "UI prototypes for the GBIS alpha phase",
+    "full_name": "uk-gov-mirror/Ofgem-Future-Heat.GreatBritishInsulationScheme-AlphaPrototypes",
+    "mirror_name": "Ofgem-Future-Heat.GreatBritishInsulationScheme-AlphaPrototypes",
+    "mirror_url": "https://github.com/uk-gov-mirror/Ofgem-Future-Heat.GreatBritishInsulationScheme-AlphaPrototypes",
+    "name": "GreatBritishInsulationScheme-AlphaPrototypes",
+    "org": "Ofgem-Future-Heat",
+    "original_url": "https://github.com/Ofgem-Future-Heat/GreatBritishInsulationScheme-AlphaPrototypes"
+  },
+  {
+    "deleted_on": "2026-12-18",
+    "description": "Ofgem Design System",
+    "full_name": "uk-gov-mirror/Ofgem-Future-Heat.Ofgem-Design-System",
+    "mirror_name": "Ofgem-Future-Heat.Ofgem-Design-System",
+    "mirror_url": "https://github.com/uk-gov-mirror/Ofgem-Future-Heat.Ofgem-Design-System",
+    "name": "Ofgem-Design-System",
+    "org": "Ofgem-Future-Heat",
+    "original_url": "https://github.com/Ofgem-Future-Heat/Ofgem-Design-System"
   },
   {
     "approximate_date_source": "last-git-activity",
@@ -17582,6 +17622,16 @@
     "original_url": "https://github.com/best-practice-and-impact/ONS_minimum_RAP.replaced.2026-10-23"
   },
   {
+    "deleted_on": "2026-12-18",
+    "description": "Quarto book site for the second edition of the AQuA Book. The book is now published. This site will be used for maintenance and revision of the book in future.",
+    "full_name": "uk-gov-mirror/best-practice-and-impact.aqua_book_revision",
+    "mirror_name": "best-practice-and-impact.aqua_book_revision",
+    "mirror_url": "https://github.com/uk-gov-mirror/best-practice-and-impact.aqua_book_revision",
+    "name": "aqua_book_revision",
+    "org": "best-practice-and-impact",
+    "original_url": "https://github.com/best-practice-and-impact/aqua_book_revision"
+  },
+  {
     "deleted_on": "2026-10-07",
     "description": "Pact testing setup and configuration for GEEP project",
     "full_name": "uk-gov-mirror/britishcouncil.pact-testing-setup",
@@ -20882,46 +20932,6 @@
     "original_url": "https://github.com/defra/fcp-cv-postdeployment-tests"
   },
   {
-    "deleted_on": "2026-11-17",
-    "description": "Git repository for service fcp-dal-api-performance-test",
-    "full_name": "uk-gov-mirror/defra.fcp-dal-api-performance-test.replaced.2026-11-16",
-    "mirror_name": "defra.fcp-dal-api-performance-test.replaced.2026-11-16",
-    "mirror_url": "https://github.com/uk-gov-mirror/defra.fcp-dal-api-performance-test.replaced.2026-11-16",
-    "name": "fcp-dal-api-performance-test.replaced.2026-11-16",
-    "org": "defra",
-    "original_url": "https://github.com/defra/fcp-dal-api-performance-test.replaced.2026-11-16"
-  },
-  {
-    "deleted_on": "2026-11-14",
-    "description": "Git repository for service fcp-dal-api-postdeployment-test",
-    "full_name": "uk-gov-mirror/defra.fcp-dal-api-postdeployment-test.replaced.2026-11-14",
-    "mirror_name": "defra.fcp-dal-api-postdeployment-test.replaced.2026-11-14",
-    "mirror_url": "https://github.com/uk-gov-mirror/defra.fcp-dal-api-postdeployment-test.replaced.2026-11-14",
-    "name": "fcp-dal-api-postdeployment-test.replaced.2026-11-14",
-    "org": "defra",
-    "original_url": "https://github.com/defra/fcp-dal-api-postdeployment-test.replaced.2026-11-14"
-  },
-  {
-    "deleted_on": "2026-11-14",
-    "description": "Git repository for service fcp-dal-api",
-    "full_name": "uk-gov-mirror/defra.fcp-dal-api.replaced.2026-11-14",
-    "mirror_name": "defra.fcp-dal-api.replaced.2026-11-14",
-    "mirror_url": "https://github.com/uk-gov-mirror/defra.fcp-dal-api.replaced.2026-11-14",
-    "name": "fcp-dal-api.replaced.2026-11-14",
-    "org": "defra",
-    "original_url": "https://github.com/defra/fcp-dal-api.replaced.2026-11-14"
-  },
-  {
-    "deleted_on": "2026-11-17",
-    "description": "Git repository for service fcp-dal-upstream-mock",
-    "full_name": "uk-gov-mirror/defra.fcp-dal-upstream-mock.replaced.2026-11-16",
-    "mirror_name": "defra.fcp-dal-upstream-mock.replaced.2026-11-16",
-    "mirror_url": "https://github.com/uk-gov-mirror/defra.fcp-dal-upstream-mock.replaced.2026-11-16",
-    "name": "fcp-dal-upstream-mock.replaced.2026-11-16",
-    "org": "defra",
-    "original_url": "https://github.com/defra/fcp-dal-upstream-mock.replaced.2026-11-16"
-  },
-  {
     "deleted_on": "2026-11-07",
     "description": null,
     "full_name": "uk-gov-mirror/defra.fcp-data-access-layer-api",
@@ -21180,6 +21190,16 @@
     "name": "ffc-mpdp-frontend",
     "org": "defra",
     "original_url": "https://github.com/defra/ffc-mpdp-frontend"
+  },
+  {
+    "deleted_on": "2026-12-18",
+    "description": "FFC Pay event monitor",
+    "full_name": "uk-gov-mirror/defra.ffc-pay-event-monitor",
+    "mirror_name": "defra.ffc-pay-event-monitor",
+    "mirror_url": "https://github.com/uk-gov-mirror/defra.ffc-pay-event-monitor",
+    "name": "ffc-pay-event-monitor",
+    "org": "defra",
+    "original_url": "https://github.com/defra/ffc-pay-event-monitor"
   },
   {
     "deleted_on": "2026-11-24",
@@ -21552,16 +21572,6 @@
     "original_url": "https://github.com/defra/grants-payment-service-tests"
   },
   {
-    "deleted_on": "2026-10-28",
-    "description": "Git repository for service grants-payment-service",
-    "full_name": "uk-gov-mirror/defra.grants-payment-service.replaced.2026-10-27",
-    "mirror_name": "defra.grants-payment-service.replaced.2026-10-27",
-    "mirror_url": "https://github.com/uk-gov-mirror/defra.grants-payment-service.replaced.2026-10-27",
-    "name": "grants-payment-service.replaced.2026-10-27",
-    "org": "defra",
-    "original_url": "https://github.com/defra/grants-payment-service.replaced.2026-10-27"
-  },
-  {
     "deleted_on": "2026-10-27",
     "description": "Git repository for service grants-platform-e2e-tests",
     "full_name": "uk-gov-mirror/defra.grants-platform-e2e-tests",
@@ -21790,16 +21800,6 @@
     "name": "land-grants-api-tests.replaced.2026-10-27",
     "org": "defra",
     "original_url": "https://github.com/defra/land-grants-api-tests.replaced.2026-10-27"
-  },
-  {
-    "deleted_on": "2026-11-14",
-    "description": "Git repository for service land-grants-api",
-    "full_name": "uk-gov-mirror/defra.land-grants-api.replaced.2026-11-14",
-    "mirror_name": "defra.land-grants-api.replaced.2026-11-14",
-    "mirror_url": "https://github.com/uk-gov-mirror/defra.land-grants-api.replaced.2026-11-14",
-    "name": "land-grants-api.replaced.2026-11-14",
-    "org": "defra",
-    "original_url": "https://github.com/defra/land-grants-api.replaced.2026-11-14"
   },
   {
     "deleted_on": "2026-10-27",
@@ -31171,6 +31171,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-personal-relationships-api"
   },
   {
+    "deleted_on": "2026-12-18",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-pfs-web-analytics",
+    "mirror_name": "ministryofjustice.hmpps-pfs-web-analytics",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-pfs-web-analytics",
+    "name": "hmpps-pfs-web-analytics",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-pfs-web-analytics"
+  },
+  {
     "deleted_on": "2026-08-22",
     "description": "Generates reports for the probation integration systems",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-pi-watch",
@@ -40363,6 +40373,16 @@
     "name": "data_management_system.replaced.2026-09-03",
     "org": "ukhsa-collaboration",
     "original_url": "https://github.com/ukhsa-collaboration/data_management_system.replaced.2026-09-03"
+  },
+  {
+    "deleted_on": "2026-12-18",
+    "description": "Flu subtyping nextflow pipeline",
+    "full_name": "uk-gov-mirror/ukhsa-collaboration.gpha-mscape-flu-subtyping",
+    "mirror_name": "ukhsa-collaboration.gpha-mscape-flu-subtyping",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukhsa-collaboration.gpha-mscape-flu-subtyping",
+    "name": "gpha-mscape-flu-subtyping",
+    "org": "ukhsa-collaboration",
+    "original_url": "https://github.com/ukhsa-collaboration/gpha-mscape-flu-subtyping"
   },
   {
     "deleted_on": "2026-10-23",

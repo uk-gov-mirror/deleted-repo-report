@@ -6,6 +6,14 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [ONSdigital](https://github.com/ONSdigital) | [`construction-survey-results`](https://github.com/uk-gov-mirror/ONSdigital.construction-survey-results) |  | 2026-12-18 |
+| [ONSdigital](https://github.com/ONSdigital) | [`monthly-business-survey-results`](https://github.com/uk-gov-mirror/ONSdigital.monthly-business-survey-results) |  | 2026-12-18 |
+| [Ofgem-Future-Heat](https://github.com/Ofgem-Future-Heat) | [`GreatBritishInsulationScheme-AlphaPrototypes`](https://github.com/uk-gov-mirror/Ofgem-Future-Heat.GreatBritishInsulationScheme-AlphaPrototypes) | UI prototypes for the GBIS alpha phase | 2026-12-18 |
+| [Ofgem-Future-Heat](https://github.com/Ofgem-Future-Heat) | [`Ofgem-Design-System`](https://github.com/uk-gov-mirror/Ofgem-Future-Heat.Ofgem-Design-System) | Ofgem Design System | 2026-12-18 |
+| [best-practice-and-impact](https://github.com/best-practice-and-impact) | [`aqua_book_revision`](https://github.com/uk-gov-mirror/best-practice-and-impact.aqua_book_revision) | Quarto book site for the second edition of the AQuA Book. The book is now published. This site will be used for maintenance and revision of the book in future. | 2026-12-18 |
+| [defra](https://github.com/defra) | [`ffc-pay-event-monitor`](https://github.com/uk-gov-mirror/defra.ffc-pay-event-monitor) | FFC Pay event monitor | 2026-12-18 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`hmpps-pfs-web-analytics`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-pfs-web-analytics) |  | 2026-12-18 |
+| [ukhsa-collaboration](https://github.com/ukhsa-collaboration) | [`gpha-mscape-flu-subtyping`](https://github.com/uk-gov-mirror/ukhsa-collaboration.gpha-mscape-flu-subtyping) | Flu subtyping nextflow pipeline | 2026-12-18 |
 | [ONSdigital](https://github.com/ONSdigital) | [`flashcards`](https://github.com/uk-gov-mirror/ONSdigital.flashcards) | app for practicing welsh vocabulary | 2026-12-17 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`prepare-a-case-gatling-performance-tests`](https://github.com/uk-gov-mirror/ministryofjustice.prepare-a-case-gatling-performance-tests) | Performance tests for Prepare a Case | 2026-12-17 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`help-with-prison-visits-database`](https://github.com/uk-gov-mirror/ministryofjustice.help-with-prison-visits-database) | Common database creation and migrations and testing for HwPV apps | 2026-12-16 |
@@ -635,8 +643,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-table-renderer`](https://github.com/uk-gov-mirror/ONSdigital.dp-table-renderer) | Renders a table in multiple formats, given data in json format | 2026-11-17 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-topic-api`](https://github.com/uk-gov-mirror/ONSdigital.dp-topic-api) | Enables greater flexibility in creating journeys through the website | 2026-11-17 |
 | [ONSdigital](https://github.com/ONSdigital) | [`survey-assist-pii`](https://github.com/uk-gov-mirror/ONSdigital.survey-assist-pii) | PII validation library for Survey Assist | 2026-11-17 |
-| [defra](https://github.com/defra) | [`fcp-dal-api-performance-test.replaced.2026-11-16`](https://github.com/uk-gov-mirror/defra.fcp-dal-api-performance-test.replaced.2026-11-16) | Git repository for service fcp-dal-api-performance-test | 2026-11-17 |
-| [defra](https://github.com/defra) | [`fcp-dal-upstream-mock.replaced.2026-11-16`](https://github.com/uk-gov-mirror/defra.fcp-dal-upstream-mock.replaced.2026-11-16) | Git repository for service fcp-dal-upstream-mock | 2026-11-17 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`bichard7-next-infrastructure-docker-images`](https://github.com/uk-gov-mirror/ministryofjustice.bichard7-next-infrastructure-docker-images) | Docker image builds for the Bichard 7 project | 2026-11-17 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`bichard7-next-shared-infrastructure`](https://github.com/uk-gov-mirror/ministryofjustice.bichard7-next-shared-infrastructure) | Terraform code for the shared Bichard infrastructure | 2026-11-17 |
 | [nhsuk](https://github.com/nhsuk) | [`wagtail-streamfield-index`](https://github.com/uk-gov-mirror/nhsuk.wagtail-streamfield-index) | A searchable index of streamfield data in Wagtail | 2026-11-17 |
@@ -651,8 +657,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-import-cantabular-dimension-options`](https://github.com/uk-gov-mirror/ONSdigital.dp-import-cantabular-dimension-options) | Extracts dimension options (aka categories) from the Cantabular server and writes them to the dataset API. | 2026-11-14 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-population-types-api`](https://github.com/uk-gov-mirror/ONSdigital.dp-population-types-api) | A REST API wrapper around the Cantabular Extended GraphQL API allowing querying of information about observations, variables, and categories. | 2026-11-14 |
 | [defra](https://github.com/defra) | [`farming-grants-agreements-ui.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.farming-grants-agreements-ui.replaced.2026-11-14) | Git repository for service farming-grants-agreements-ui | 2026-11-14 |
-| [defra](https://github.com/defra) | [`fcp-dal-api-postdeployment-test.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.fcp-dal-api-postdeployment-test.replaced.2026-11-14) | Git repository for service fcp-dal-api-postdeployment-test | 2026-11-14 |
-| [defra](https://github.com/defra) | [`fcp-dal-api.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.fcp-dal-api.replaced.2026-11-14) | Git repository for service fcp-dal-api | 2026-11-14 |
 | [defra](https://github.com/defra) | [`fcp-mel-file-service.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.fcp-mel-file-service.replaced.2026-11-14) | Git repository for service fcp-mel-file-service | 2026-11-14 |
 | [defra](https://github.com/defra) | [`fg-cw-backend.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.fg-cw-backend.replaced.2026-11-14) | Git repository for service fg-cw-backend | 2026-11-14 |
 | [defra](https://github.com/defra) | [`fg-cw-frontend.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.fg-cw-frontend.replaced.2026-11-14) | Git repository for service fg-cw-frontend | 2026-11-14 |
@@ -668,7 +672,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [defra](https://github.com/defra) | [`grants-ui-performance-tests.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.grants-ui-performance-tests.replaced.2026-11-14) | Git repository for service grants-ui-performance-tests | 2026-11-14 |
 | [defra](https://github.com/defra) | [`grants-ui-woodland-tests.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.grants-ui-woodland-tests.replaced.2026-11-14) | Git repository for service grants-ui-woodland-tests | 2026-11-14 |
 | [defra](https://github.com/defra) | [`grants-ui.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.grants-ui.replaced.2026-11-14) | Git repository for service grants-ui | 2026-11-14 |
-| [defra](https://github.com/defra) | [`land-grants-api.replaced.2026-11-14`](https://github.com/uk-gov-mirror/defra.land-grants-api.replaced.2026-11-14) | Git repository for service land-grants-api | 2026-11-14 |
 | [ONSdigital](https://github.com/ONSdigital) | [`spp-self-service-prototype`](https://github.com/uk-gov-mirror/ONSdigital.spp-self-service-prototype) |  | 2026-11-13 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`platform-operations`](https://github.com/uk-gov-mirror/ministryofjustice.platform-operations) | A place for the core work of the Platform Operations team | 2026-11-13 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dis-search-test-bed`](https://github.com/uk-gov-mirror/ONSdigital.dis-search-test-bed) | Search Test bed | 2026-11-12 |
@@ -799,7 +802,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`sml-public`](https://github.com/uk-gov-mirror/ONSdigital.sml-public) | User documentation for the ONS Statistical Methods Library | 2026-10-28 |
 | [communitiesuk](https://github.com/communitiesuk) | [`business-case-improvement-app`](https://github.com/uk-gov-mirror/communitiesuk.business-case-improvement-app) | App for the Business Case Improvement Project | 2026-10-28 |
 | [defra](https://github.com/defra) | [`grants-config-land-grants.replaced.2026-10-27`](https://github.com/uk-gov-mirror/defra.grants-config-land-grants.replaced.2026-10-27) | Git repository for service grants-config-land-grants | 2026-10-28 |
-| [defra](https://github.com/defra) | [`grants-payment-service.replaced.2026-10-27`](https://github.com/uk-gov-mirror/defra.grants-payment-service.replaced.2026-10-27) | Git repository for service grants-payment-service | 2026-10-28 |
 | [defra](https://github.com/defra) | [`land-grants-api-tests.replaced.2026-10-27`](https://github.com/uk-gov-mirror/defra.land-grants-api-tests.replaced.2026-10-27) | Git repository for service land-grants-api-tests | 2026-10-28 |
 | [hmcts](https://github.com/hmcts) | [`adoption-slack-alerts`](https://github.com/uk-gov-mirror/hmcts.adoption-slack-alerts) | An Azure Function App that relays events from Azure Monitor logs to a slack channel | 2026-10-28 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`hmpps-veracode-discovery`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-veracode-discovery) | Service that queries the veracode api and collects information about hmpps projects and pushes it to the service catalogue. | 2026-10-28 |
@@ -1004,5 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`docker-aws-apache-wsgi`](https://github.com/uk-gov-mirror/ONSdigital.docker-aws-apache-wsgi) | Docker Base Images for EQ Products | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dockers`](https://github.com/uk-gov-mirror/ONSdigital.dockers) | Repository for Dockerfiles | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`dp-adot-collector`](https://github.com/uk-gov-mirror/ONSdigital.dp-adot-collector) | Opentelemetry container used for observability of applications | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-api-audit-spike`](https://github.com/uk-gov-mirror/ONSdigital.dp-api-audit-spike) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-api-tests`](https://github.com/uk-gov-mirror/ONSdigital.dp-api-tests) | Automated API acceptance tests  | 2026-10-27 |
