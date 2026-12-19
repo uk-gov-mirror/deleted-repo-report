@@ -1,6 +1,6 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3965**
+Total deleted repositories: **3986**
 Organisations affected: **105**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
@@ -10,22 +10,22 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1257, 510, 250]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1257, 510, 271]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
 
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
-| [ONSdigital](https://github.com/ONSdigital) | [**1096**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 90.5% |
-| [ministryofjustice](https://github.com/ministryofjustice) | [**619**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 36.0% |
-| [nhsdigital](https://github.com/nhsdigital) | [**275**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.4% |
+| [ONSdigital](https://github.com/ONSdigital) | [**1098**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 90.7% |
+| [ministryofjustice](https://github.com/ministryofjustice) | [**620**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 36.0% |
+| [nhsdigital](https://github.com/nhsdigital) | [**275**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.2% |
 | [hmrc](https://github.com/hmrc) | [**226**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
 | [defra](https://github.com/defra) | [**203**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.3% |
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
 | [UKHomeOffice](https://github.com/UKHomeOffice) | [**118**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
-| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 70.7% |
+| [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 70.3% |
 | [cabinetoffice](https://github.com/cabinetoffice) | [**68**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22cabinetoffice.%22) | 69.4% |
 | [moj-analytical-services](https://github.com/moj-analytical-services) | [**65**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22moj-analytical-services.%22) | 78.3% |
 | [DFE-Digital](https://github.com/DFE-Digital) | [**64**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.8% |
@@ -43,6 +43,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [nhsd-a2si](https://github.com/nhsd-a2si) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsd-a2si.%22) | 93.8% |
 | [datasciencecampus](https://github.com/datasciencecampus) | [**28**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22datasciencecampus.%22) | 47.5% |
 | [ukforeignoffice](https://github.com/ukforeignoffice) | [**23**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukforeignoffice.%22) | 63.9% |
+| [ukparliament](https://github.com/ukparliament) | [**19**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 15.1% |
 | [insolvencyservice](https://github.com/insolvencyservice) | [**17**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22insolvencyservice.%22) | 54.8% |
 | [nhsengland](https://github.com/nhsengland) | [**16**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsengland.%22) | 6.5% |
 | [dvsa](https://github.com/dvsa) | [**15**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dvsa.%22) | 5.1% |
@@ -120,13 +121,14 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [technologyenhancedlearning](https://github.com/technologyenhancedlearning) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22technologyenhancedlearning.%22) | 1.7% |
 | [ukgov-equality-hub](https://github.com/ukgov-equality-hub) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukgov-equality-hub.%22) | 3.7% |
 | [ukhsa-flusurvey](https://github.com/ukhsa-flusurvey) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukhsa-flusurvey.%22) | 50.0% |
-| [ukparliament](https://github.com/ukparliament) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 0.6% |
 | [wgdsu](https://github.com/wgdsu) | [**1**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22wgdsu.%22) | 12.5% |
 
-## [ONSdigital](https://github.com/ONSdigital) (1096)
+## [ONSdigital](https://github.com/ONSdigital) (1098)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`eq-runner-prototypes`](https://github.com/uk-gov-mirror/ONSdigital.eq-runner-prototypes) | https://eq-runner-prototypes.netlify.app/ | 2026-12-19 |
+| [`scalelink`](https://github.com/uk-gov-mirror/ONSdigital.scalelink) | Python and PySpark implementation of Goldstein et al.'s Scalelink method of data linkage. | 2026-12-19 |
 | [`construction-survey-results`](https://github.com/uk-gov-mirror/ONSdigital.construction-survey-results) |  | 2026-12-18 |
 | [`monthly-business-survey-results`](https://github.com/uk-gov-mirror/ONSdigital.monthly-business-survey-results) |  | 2026-12-18 |
 | [`flashcards`](https://github.com/uk-gov-mirror/ONSdigital.flashcards) | app for practicing welsh vocabulary | 2026-12-17 |
@@ -1224,10 +1226,11 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`blaise-pubsub-functions`](https://github.com/uk-gov-mirror/ONSdigital.blaise-pubsub-functions) |  | 2020-08-28* |
 | [`takeon-ServerlessUI-multiplescreens`](https://github.com/uk-gov-mirror/ONSdigital.takeon-ServerlessUI-multiplescreens) |  |  |
 
-## [ministryofjustice](https://github.com/ministryofjustice) (619)
+## [ministryofjustice](https://github.com/ministryofjustice) (620)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`whereabouts-api`](https://github.com/uk-gov-mirror/ministryofjustice.whereabouts-api) |  | 2026-12-19 |
 | [`hmpps-pfs-web-analytics`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-pfs-web-analytics) |  | 2026-12-18 |
 | [`prepare-a-case-gatling-performance-tests`](https://github.com/uk-gov-mirror/ministryofjustice.prepare-a-case-gatling-performance-tests) | Performance tests for Prepare a Case | 2026-12-17 |
 | [`help-with-prison-visits-database`](https://github.com/uk-gov-mirror/ministryofjustice.help-with-prison-visits-database) | Common database creation and migrations and testing for HwPV apps | 2026-12-16 |
@@ -3941,6 +3944,30 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`ETD-prototype-upload`](https://github.com/uk-gov-mirror/ukforeignoffice.ETD-prototype-upload) |  |  |
 | [`legalisation-prototype`](https://github.com/uk-gov-mirror/ukforeignoffice.legalisation-prototype) | Legalisation prototype |  |
 
+## [ukparliament](https://github.com/ukparliament) (19)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`bill-paper`](https://github.com/uk-gov-mirror/ukparliament.bill-paper) |  | 2026-12-19 |
+| [`committees`](https://github.com/uk-gov-mirror/ukparliament.committees) |  | 2026-12-19 |
+| [`constituency-responsibilities`](https://github.com/uk-gov-mirror/ukparliament.constituency-responsibilities) |  | 2026-12-19 |
+| [`data-library`](https://github.com/uk-gov-mirror/ukparliament.data-library) |  | 2026-12-19 |
+| [`lead-devops-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-devops-engineer-technical-exercise) | Lead DevOps Engineer Technical Exercise | 2026-12-19 |
+| [`lead-platform-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-platform-engineer-technical-exercise) | Lead Platform Engineer Technical Exercise | 2026-12-19 |
+| [`library-feeds`](https://github.com/uk-gov-mirror/ukparliament.library-feeds) |  | 2026-12-19 |
+| [`mnis-prodder`](https://github.com/uk-gov-mirror/ukparliament.mnis-prodder) |  | 2026-12-19 |
+| [`my-constituency-app`](https://github.com/uk-gov-mirror/ukparliament.my-constituency-app) |  | 2026-12-19 |
+| [`procedure-browser`](https://github.com/uk-gov-mirror/ukparliament.procedure-browser) |  | 2026-12-19 |
+| [`product-developer-home-exercise`](https://github.com/uk-gov-mirror/ukparliament.product-developer-home-exercise) |  | 2026-12-19 |
+| [`publications-data`](https://github.com/uk-gov-mirror/ukparliament.publications-data) |  | 2026-12-19 |
+| [`question-checker`](https://github.com/uk-gov-mirror/ukparliament.question-checker) |  | 2026-12-19 |
+| [`regnal_years`](https://github.com/uk-gov-mirror/ukparliament.regnal_years) |  | 2026-12-19 |
+| [`uk-general-elections`](https://github.com/uk-gov-mirror/ukparliament.uk-general-elections) |  | 2026-12-19 |
+| [`uk-treaties`](https://github.com/uk-gov-mirror/ukparliament.uk-treaties) |  | 2026-12-19 |
+| [`uk.parliament-visual-files`](https://github.com/uk-gov-mirror/ukparliament.uk.parliament-visual-files) |  | 2026-12-19 |
+| [`written-answer-bots`](https://github.com/uk-gov-mirror/ukparliament.written-answer-bots) |  | 2026-12-19 |
+| [`chefcookbook.template`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.template) |  | 2026-10-07 |
+
 ## [insolvencyservice](https://github.com/insolvencyservice) (17)
 
 | Repository | Description | Deleted On |
@@ -4600,12 +4627,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | Repository | Description | Deleted On |
 | --- | --- | --- |
 | [`study-definition`](https://github.com/uk-gov-mirror/ukhsa-flusurvey.study-definition) | Surveys and study rules for Flusurvey | 2026-10-23 |
-
-## [ukparliament](https://github.com/ukparliament) (1)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`chefcookbook.template`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.template) |  | 2026-10-07 |
 
 ## [wgdsu](https://github.com/wgdsu) (1)
 

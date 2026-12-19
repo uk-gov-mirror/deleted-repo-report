@@ -8631,6 +8631,16 @@
     "original_url": "https://github.com/ONSdigital/eq-runner-mock-cir"
   },
   {
+    "deleted_on": "2026-12-19",
+    "description": "https://eq-runner-prototypes.netlify.app/",
+    "full_name": "uk-gov-mirror/ONSdigital.eq-runner-prototypes",
+    "mirror_name": "ONSdigital.eq-runner-prototypes",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.eq-runner-prototypes",
+    "name": "eq-runner-prototypes",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/eq-runner-prototypes"
+  },
+  {
     "deleted_on": "2026-10-27",
     "description": "EQ Sass framework",
     "full_name": "uk-gov-mirror/ONSdigital.eq-sass",
@@ -11473,6 +11483,16 @@
     "name": "sbt-play-defaults",
     "org": "ONSdigital",
     "original_url": "https://github.com/ONSdigital/sbt-play-defaults"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": "Python and PySpark implementation of Goldstein et al.'s Scalelink method of data linkage.",
+    "full_name": "uk-gov-mirror/ONSdigital.scalelink",
+    "mirror_name": "ONSdigital.scalelink",
+    "mirror_url": "https://github.com/uk-gov-mirror/ONSdigital.scalelink",
+    "name": "scalelink",
+    "org": "ONSdigital",
+    "original_url": "https://github.com/ONSdigital/scalelink"
   },
   {
     "deleted_on": "2026-10-27",
@@ -34148,6 +34168,16 @@
     "original_url": "https://github.com/ministryofjustice/wasm"
   },
   {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.whereabouts-api",
+    "mirror_name": "ministryofjustice.whereabouts-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.whereabouts-api",
+    "name": "whereabouts-api",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/whereabouts-api"
+  },
+  {
     "deleted_on": "2026-11-19",
     "description": "Download and convert word documents to pdf and html",
     "full_name": "uk-gov-mirror/ministryofjustice.worddoc_convert",
@@ -40472,6 +40502,16 @@
     "original_url": "https://github.com/ukncsc/MailCheck.Public.TlsRpt"
   },
   {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.bill-paper",
+    "mirror_name": "ukparliament.bill-paper",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.bill-paper",
+    "name": "bill-paper",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/bill-paper"
+  },
+  {
     "deleted_on": "2026-10-07",
     "description": null,
     "full_name": "uk-gov-mirror/ukparliament.chefcookbook.template",
@@ -40480,6 +40520,176 @@
     "name": "chefcookbook.template",
     "org": "ukparliament",
     "original_url": "https://github.com/ukparliament/chefcookbook.template"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.committees",
+    "mirror_name": "ukparliament.committees",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.committees",
+    "name": "committees",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/committees"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.constituency-responsibilities",
+    "mirror_name": "ukparliament.constituency-responsibilities",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.constituency-responsibilities",
+    "name": "constituency-responsibilities",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/constituency-responsibilities"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.data-library",
+    "mirror_name": "ukparliament.data-library",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.data-library",
+    "name": "data-library",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/data-library"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": "Lead DevOps Engineer Technical Exercise",
+    "full_name": "uk-gov-mirror/ukparliament.lead-devops-engineer-technical-exercise",
+    "mirror_name": "ukparliament.lead-devops-engineer-technical-exercise",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.lead-devops-engineer-technical-exercise",
+    "name": "lead-devops-engineer-technical-exercise",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/lead-devops-engineer-technical-exercise"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": "Lead Platform Engineer Technical Exercise",
+    "full_name": "uk-gov-mirror/ukparliament.lead-platform-engineer-technical-exercise",
+    "mirror_name": "ukparliament.lead-platform-engineer-technical-exercise",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.lead-platform-engineer-technical-exercise",
+    "name": "lead-platform-engineer-technical-exercise",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/lead-platform-engineer-technical-exercise"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.library-feeds",
+    "mirror_name": "ukparliament.library-feeds",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.library-feeds",
+    "name": "library-feeds",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/library-feeds"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.mnis-prodder",
+    "mirror_name": "ukparliament.mnis-prodder",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.mnis-prodder",
+    "name": "mnis-prodder",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/mnis-prodder"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.my-constituency-app",
+    "mirror_name": "ukparliament.my-constituency-app",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.my-constituency-app",
+    "name": "my-constituency-app",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/my-constituency-app"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.procedure-browser",
+    "mirror_name": "ukparliament.procedure-browser",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.procedure-browser",
+    "name": "procedure-browser",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/procedure-browser"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.product-developer-home-exercise",
+    "mirror_name": "ukparliament.product-developer-home-exercise",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.product-developer-home-exercise",
+    "name": "product-developer-home-exercise",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/product-developer-home-exercise"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.publications-data",
+    "mirror_name": "ukparliament.publications-data",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.publications-data",
+    "name": "publications-data",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/publications-data"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.question-checker",
+    "mirror_name": "ukparliament.question-checker",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.question-checker",
+    "name": "question-checker",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/question-checker"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.regnal_years",
+    "mirror_name": "ukparliament.regnal_years",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.regnal_years",
+    "name": "regnal_years",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/regnal_years"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.uk-general-elections",
+    "mirror_name": "ukparliament.uk-general-elections",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.uk-general-elections",
+    "name": "uk-general-elections",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/uk-general-elections"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.uk-treaties",
+    "mirror_name": "ukparliament.uk-treaties",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.uk-treaties",
+    "name": "uk-treaties",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/uk-treaties"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.uk.parliament-visual-files",
+    "mirror_name": "ukparliament.uk.parliament-visual-files",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.uk.parliament-visual-files",
+    "name": "uk.parliament-visual-files",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/uk.parliament-visual-files"
+  },
+  {
+    "deleted_on": "2026-12-19",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.written-answer-bots",
+    "mirror_name": "ukparliament.written-answer-bots",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.written-answer-bots",
+    "name": "written-answer-bots",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/written-answer-bots"
   },
   {
     "deleted_on": "2026-11-06",

@@ -6,6 +6,27 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [ONSdigital](https://github.com/ONSdigital) | [`eq-runner-prototypes`](https://github.com/uk-gov-mirror/ONSdigital.eq-runner-prototypes) | https://eq-runner-prototypes.netlify.app/ | 2026-12-19 |
+| [ONSdigital](https://github.com/ONSdigital) | [`scalelink`](https://github.com/uk-gov-mirror/ONSdigital.scalelink) | Python and PySpark implementation of Goldstein et al.'s Scalelink method of data linkage. | 2026-12-19 |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`whereabouts-api`](https://github.com/uk-gov-mirror/ministryofjustice.whereabouts-api) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`bill-paper`](https://github.com/uk-gov-mirror/ukparliament.bill-paper) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`committees`](https://github.com/uk-gov-mirror/ukparliament.committees) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`constituency-responsibilities`](https://github.com/uk-gov-mirror/ukparliament.constituency-responsibilities) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`data-library`](https://github.com/uk-gov-mirror/ukparliament.data-library) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`lead-devops-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-devops-engineer-technical-exercise) | Lead DevOps Engineer Technical Exercise | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`lead-platform-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-platform-engineer-technical-exercise) | Lead Platform Engineer Technical Exercise | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`library-feeds`](https://github.com/uk-gov-mirror/ukparliament.library-feeds) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`mnis-prodder`](https://github.com/uk-gov-mirror/ukparliament.mnis-prodder) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`my-constituency-app`](https://github.com/uk-gov-mirror/ukparliament.my-constituency-app) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`procedure-browser`](https://github.com/uk-gov-mirror/ukparliament.procedure-browser) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`product-developer-home-exercise`](https://github.com/uk-gov-mirror/ukparliament.product-developer-home-exercise) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`publications-data`](https://github.com/uk-gov-mirror/ukparliament.publications-data) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`question-checker`](https://github.com/uk-gov-mirror/ukparliament.question-checker) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`regnal_years`](https://github.com/uk-gov-mirror/ukparliament.regnal_years) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`uk-general-elections`](https://github.com/uk-gov-mirror/ukparliament.uk-general-elections) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`uk-treaties`](https://github.com/uk-gov-mirror/ukparliament.uk-treaties) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`uk.parliament-visual-files`](https://github.com/uk-gov-mirror/ukparliament.uk.parliament-visual-files) |  | 2026-12-19 |
+| [ukparliament](https://github.com/ukparliament) | [`written-answer-bots`](https://github.com/uk-gov-mirror/ukparliament.written-answer-bots) |  | 2026-12-19 |
 | [ONSdigital](https://github.com/ONSdigital) | [`construction-survey-results`](https://github.com/uk-gov-mirror/ONSdigital.construction-survey-results) |  | 2026-12-18 |
 | [ONSdigital](https://github.com/ONSdigital) | [`monthly-business-survey-results`](https://github.com/uk-gov-mirror/ONSdigital.monthly-business-survey-results) |  | 2026-12-18 |
 | [Ofgem-Future-Heat](https://github.com/Ofgem-Future-Heat) | [`GreatBritishInsulationScheme-AlphaPrototypes`](https://github.com/uk-gov-mirror/Ofgem-Future-Heat.GreatBritishInsulationScheme-AlphaPrototypes) | UI prototypes for the GBIS alpha phase | 2026-12-18 |
@@ -985,24 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`csv-to-csvw-action`](https://github.com/uk-gov-mirror/ONSdigital.csv-to-csvw-action) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`csv-to-csvw-action-example`](https://github.com/uk-gov-mirror/ONSdigital.csv-to-csvw-action-example) |  | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`csvcubed-demo`](https://github.com/uk-gov-mirror/ONSdigital.csvcubed-demo) | Demonstration database for csvcubed | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`csvcubed-devtools`](https://github.com/uk-gov-mirror/ONSdigital.csvcubed-devtools) | Development tools for use in the csvcubed set of projects | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`csvcubed-pmd`](https://github.com/uk-gov-mirror/ONSdigital.csvcubed-pmd) | Utilities to convert csvcubed CSV-Ws to RDF acceptable to PMD | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`ct-transit-gateway-poc`](https://github.com/uk-gov-mirror/ONSdigital.ct-transit-gateway-poc) | Terraform Templates for gated egress, | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`data-prep-lambda`](https://github.com/uk-gov-mirror/ONSdigital.data-prep-lambda) | Lambda for the Data Prep component. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dave-test`](https://github.com/uk-gov-mirror/ONSdigital.dave-test) | dave | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dd-csv-parser-java`](https://github.com/uk-gov-mirror/ONSdigital.dd-csv-parser-java) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`design-system-chart-exporter`](https://github.com/uk-gov-mirror/ONSdigital.design-system-chart-exporter) | A FastAPI service for generating and exporting, ONS Design System chart images | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`design-system-prototypes`](https://github.com/uk-gov-mirror/ONSdigital.design-system-prototypes) | Prototypes for researching new features and changes to the ONS Design System | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-django-behave-spike`](https://github.com/uk-gov-mirror/ONSdigital.dis-django-behave-spike) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-lambda-lockbox-email-notification`](https://github.com/uk-gov-mirror/ONSdigital.dis-lambda-lockbox-email-notification) | a lambda function for automatic email notification when files are added to encrypted bucket | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-lambda-lockbox-email-stack`](https://github.com/uk-gov-mirror/ONSdigital.dis-lambda-lockbox-email-stack) | Lambda for lockbox email notification | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-router-nginx-poc`](https://github.com/uk-gov-mirror/ONSdigital.dis-router-nginx-poc) | Several POCS for exploring the concept of an NGINX router configured from an external source | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-routing-api-poc`](https://github.com/uk-gov-mirror/ONSdigital.dis-routing-api-poc) | Proof of concept for a Router API that would be the database interface to CRUD path based routes and redirects. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-routing-go-poc`](https://github.com/uk-gov-mirror/ONSdigital.dis-routing-go-poc) | Proof of Concept for dynamically loadable routing and redirects in Go | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-routing-performance-test`](https://github.com/uk-gov-mirror/ONSdigital.dis-routing-performance-test) | Performance Tests for Routing Investigation POCs | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-test-cli`](https://github.com/uk-gov-mirror/ONSdigital.dis-test-cli) | test | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dis-wagtail-alpha`](https://github.com/uk-gov-mirror/ONSdigital.dis-wagtail-alpha) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`django-oauth2-test`](https://github.com/uk-gov-mirror/ONSdigital.django-oauth2-test) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`docker-aws-apache-wsgi`](https://github.com/uk-gov-mirror/ONSdigital.docker-aws-apache-wsgi) | Docker Base Images for EQ Products | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dockers`](https://github.com/uk-gov-mirror/ONSdigital.dockers) | Repository for Dockerfiles | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`dp-adot-collector`](https://github.com/uk-gov-mirror/ONSdigital.dp-adot-collector) | Opentelemetry container used for observability of applications | 2026-10-27 |
