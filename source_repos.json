@@ -23032,6 +23032,16 @@
     "original_url": "https://github.com/dwp/cmg-portal-prototype"
   },
   {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.compensation-recovery-service",
+    "mirror_name": "dwp.compensation-recovery-service",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.compensation-recovery-service",
+    "name": "compensation-recovery-service",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/compensation-recovery-service"
+  },
+  {
     "approximate_date_source": "archive.org-gh-org",
     "deleted_on": "2023-01-27",
     "description": "This repo will house code for research prototypes for the Compensation Recovery Unit",
@@ -23286,6 +23296,16 @@
     "name": "hardened-guac-chrome.replaced.2026-09-03",
     "org": "dwp",
     "original_url": "https://github.com/dwp/hardened-guac-chrome.replaced.2026-09-03"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": "Prototype for Migrate to UC (or Managed Migration System)",
+    "full_name": "uk-gov-mirror/dwp.mms-prototype",
+    "mirror_name": "dwp.mms-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.mms-prototype",
+    "name": "mms-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/mms-prototype"
   },
   {
     "deleted_on": "2026-09-03",
@@ -40502,6 +40522,16 @@
     "original_url": "https://github.com/ukncsc/MailCheck.Public.TlsRpt"
   },
   {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.accountability-hack-petition-analyzer",
+    "mirror_name": "ukparliament.accountability-hack-petition-analyzer",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.accountability-hack-petition-analyzer",
+    "name": "accountability-hack-petition-analyzer",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/accountability-hack-petition-analyzer"
+  },
+  {
     "deleted_on": "2026-12-19",
     "description": null,
     "full_name": "uk-gov-mirror/ukparliament.bill-paper",
@@ -40512,6 +40542,36 @@
     "original_url": "https://github.com/ukparliament/bill-paper"
   },
   {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.cdp.ecs-cloudwatch-logs",
+    "mirror_name": "ukparliament.cdp.ecs-cloudwatch-logs",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.cdp.ecs-cloudwatch-logs",
+    "name": "cdp.ecs-cloudwatch-logs",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/cdp.ecs-cloudwatch-logs"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.chefcookbook.gocd-agent",
+    "mirror_name": "ukparliament.chefcookbook.gocd-agent",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.chefcookbook.gocd-agent",
+    "name": "chefcookbook.gocd-agent",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/chefcookbook.gocd-agent"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.chefcookbook.gocd-update-in-environment",
+    "mirror_name": "ukparliament.chefcookbook.gocd-update-in-environment",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.chefcookbook.gocd-update-in-environment",
+    "name": "chefcookbook.gocd-update-in-environment",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/chefcookbook.gocd-update-in-environment"
+  },
+  {
     "deleted_on": "2026-10-07",
     "description": null,
     "full_name": "uk-gov-mirror/ukparliament.chefcookbook.template",
@@ -40520,6 +40580,16 @@
     "name": "chefcookbook.template",
     "org": "ukparliament",
     "original_url": "https://github.com/ukparliament/chefcookbook.template"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.chefcookbook.template-win",
+    "mirror_name": "ukparliament.chefcookbook.template-win",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.chefcookbook.template-win",
+    "name": "chefcookbook.template-win",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/chefcookbook.template-win"
   },
   {
     "deleted_on": "2026-12-19",
@@ -40552,6 +40622,16 @@
     "original_url": "https://github.com/ukparliament/data-library"
   },
   {
+    "deleted_on": "2026-12-20",
+    "description": "A prototype of a GROM-style gem that uses a Go native extension to improve (hopefully) performance",
+    "full_name": "uk-gov-mirror/ukparliament.gromnative",
+    "mirror_name": "ukparliament.gromnative",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.gromnative",
+    "name": "gromnative",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/gromnative"
+  },
+  {
     "deleted_on": "2026-12-19",
     "description": "Lead DevOps Engineer Technical Exercise",
     "full_name": "uk-gov-mirror/ukparliament.lead-devops-engineer-technical-exercise",
@@ -40582,6 +40662,26 @@
     "original_url": "https://github.com/ukparliament/library-feeds"
   },
   {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.members-query-application",
+    "mirror_name": "ukparliament.members-query-application",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.members-query-application",
+    "name": "members-query-application",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/members-query-application"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": "A number of mini grom-like tests to investigate performance bottlenecks",
+    "full_name": "uk-gov-mirror/ukparliament.minigrom",
+    "mirror_name": "ukparliament.minigrom",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.minigrom",
+    "name": "minigrom",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/minigrom"
+  },
+  {
     "deleted_on": "2026-12-19",
     "description": null,
     "full_name": "uk-gov-mirror/ukparliament.mnis-prodder",
@@ -40600,6 +40700,36 @@
     "name": "my-constituency-app",
     "org": "ukparliament",
     "original_url": "https://github.com/ukparliament/my-constituency-app"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.packer.docker-registrator",
+    "mirror_name": "ukparliament.packer.docker-registrator",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.packer.docker-registrator",
+    "name": "packer.docker-registrator",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/packer.docker-registrator"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": "Static HTML prototyping of Parliamentary web services by the Outputs team.",
+    "full_name": "uk-gov-mirror/ukparliament.parliament.uk-outputs-prototypes",
+    "mirror_name": "ukparliament.parliament.uk-outputs-prototypes",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.parliament.uk-outputs-prototypes",
+    "name": "parliament.uk-outputs-prototypes",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/parliament.uk-outputs-prototypes"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.parliament.uk-prototype-scraper",
+    "mirror_name": "ukparliament.parliament.uk-prototype-scraper",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.parliament.uk-prototype-scraper",
+    "name": "parliament.uk-prototype-scraper",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/parliament.uk-prototype-scraper"
   },
   {
     "deleted_on": "2026-12-19",
@@ -40632,6 +40762,16 @@
     "original_url": "https://github.com/ukparliament/publications-data"
   },
   {
+    "deleted_on": "2026-12-20",
+    "description": "A simple example prototype running on shunter with pugin-components and Heroku support",
+    "full_name": "uk-gov-mirror/ukparliament.pugin-components-shunter-prototype-example",
+    "mirror_name": "ukparliament.pugin-components-shunter-prototype-example",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.pugin-components-shunter-prototype-example",
+    "name": "pugin-components-shunter-prototype-example",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/pugin-components-shunter-prototype-example"
+  },
+  {
     "deleted_on": "2026-12-19",
     "description": null,
     "full_name": "uk-gov-mirror/ukparliament.question-checker",
@@ -40650,6 +40790,16 @@
     "name": "regnal_years",
     "org": "ukparliament",
     "original_url": "https://github.com/ukparliament/regnal_years"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": "Theme customisations for Second Reading's blog",
+    "full_name": "uk-gov-mirror/ukparliament.secondreading-theme-wp",
+    "mirror_name": "ukparliament.secondreading-theme-wp",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.secondreading-theme-wp",
+    "name": "secondreading-theme-wp",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/secondreading-theme-wp"
   },
   {
     "deleted_on": "2026-12-19",
@@ -40680,6 +40830,16 @@
     "name": "uk.parliament-visual-files",
     "org": "ukparliament",
     "original_url": "https://github.com/ukparliament/uk.parliament-visual-files"
+  },
+  {
+    "deleted_on": "2026-12-20",
+    "description": null,
+    "full_name": "uk-gov-mirror/ukparliament.vagrant",
+    "mirror_name": "ukparliament.vagrant",
+    "mirror_url": "https://github.com/uk-gov-mirror/ukparliament.vagrant",
+    "name": "vagrant",
+    "org": "ukparliament",
+    "original_url": "https://github.com/ukparliament/vagrant"
   },
   {
     "deleted_on": "2026-12-19",

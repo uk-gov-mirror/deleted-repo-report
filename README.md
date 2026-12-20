@@ -1,6 +1,6 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **3986**
+Total deleted repositories: **4002**
 Organisations affected: **105**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
@@ -10,7 +10,7 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1257, 510, 271]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1257, 510, 287]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
@@ -31,19 +31,19 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [DFE-Digital](https://github.com/DFE-Digital) | [**64**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.8% |
 | [CPS-Innovation](https://github.com/CPS-Innovation) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CPS-Innovation.%22) | 100.0% |
 | [companieshouse](https://github.com/companieshouse) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22companieshouse.%22) | 6.6% |
+| [dwp](https://github.com/dwp) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dwp.%22) | 6.6% |
 | [ukwa](https://github.com/ukwa) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukwa.%22) | 46.1% |
 | [nhsconnect](https://github.com/nhsconnect) | [**46**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsconnect.%22) | 26.9% |
-| [dwp](https://github.com/dwp) | [**45**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dwp.%22) | 6.3% |
 | [ONS-Innovation](https://github.com/ONS-Innovation) | [**44**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONS-Innovation.%22) | 38.3% |
 | [UKGovernmentBEIS](https://github.com/UKGovernmentBEIS) | [**43**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKGovernmentBEIS.%22) | 27.0% |
 | [Planning-Inspectorate](https://github.com/Planning-Inspectorate) | [**40**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22Planning-Inspectorate.%22) | 43.0% |
 | [nationalarchives](https://github.com/nationalarchives) | [**39**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nationalarchives.%22) | 6.0% |
+| [ukparliament](https://github.com/ukparliament) | [**33**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 30.6% |
 | [hmcts](https://github.com/hmcts) | [**32**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmcts.%22) | 1.6% |
 | [dvla](https://github.com/dvla) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dvla.%22) | 42.3% |
 | [nhsd-a2si](https://github.com/nhsd-a2si) | [**30**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsd-a2si.%22) | 93.8% |
 | [datasciencecampus](https://github.com/datasciencecampus) | [**28**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22datasciencecampus.%22) | 47.5% |
 | [ukforeignoffice](https://github.com/ukforeignoffice) | [**23**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukforeignoffice.%22) | 63.9% |
-| [ukparliament](https://github.com/ukparliament) | [**19**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukparliament.%22) | 15.1% |
 | [insolvencyservice](https://github.com/insolvencyservice) | [**17**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22insolvencyservice.%22) | 54.8% |
 | [nhsengland](https://github.com/nhsengland) | [**16**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsengland.%22) | 6.5% |
 | [dvsa](https://github.com/dvsa) | [**15**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dvsa.%22) | 5.1% |
@@ -3437,6 +3437,58 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`taf-bris`](https://github.com/uk-gov-mirror/companieshouse.taf-bris) | Automated tests for the BRIS project | 2020-02-10* |
 | [`webincs-reskin-prototype`](https://github.com/uk-gov-mirror/companieshouse.webincs-reskin-prototype) |  |  |
 
+## [dwp](https://github.com/dwp) (47)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`compensation-recovery-service`](https://github.com/uk-gov-mirror/dwp.compensation-recovery-service) |  | 2026-12-20 |
+| [`mms-prototype`](https://github.com/uk-gov-mirror/dwp.mms-prototype) | Prototype for Migrate to UC (or Managed Migration System) | 2026-12-20 |
+| [`aws-authentication.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.aws-authentication.replaced.2026-09-03) | AWS Cognito management | 2026-09-03 |
+| [`dataworks-aws-kickstart-adg.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-aws-kickstart-adg.replaced.2026-09-03) | This repository holds the codes for ingesting and generating analytical dataset for kickstart into dataworks | 2026-09-03 |
+| [`dataworks-aws-tarball-ingester.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-aws-tarball-ingester.replaced.2026-09-03) | TF code for the Tarball Ingester Service | 2026-09-03 |
+| [`dataworks-common-logging.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-common-logging.replaced.2026-09-03) | Kotlin utility library to be used in Dataworks applications to ensure common logging format. | 2026-09-03 |
+| [`dataworks-github-config.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-github-config.replaced.2026-09-03) | Manage GitHub team and repository configuration for DataWorks | 2026-09-03 |
+| [`dataworks-repo-template.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-repo-template.replaced.2026-09-03) | Template repository for DataWorks GitHub | 2026-09-03 |
+| [`dataworks-s3-object-tagger.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-s3-object-tagger.replaced.2026-09-03) | An application to tag S3 objects based on various rules and source config files | 2026-09-03 |
+| [`docker-create-metrics-data-batch.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.docker-create-metrics-data-batch.replaced.2026-09-03) | A container with required extensions and libraries for creating test data for Analytical Environment Performance Monitor | 2026-09-03 |
+| [`hardened-guac-chrome.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.hardened-guac-chrome.replaced.2026-09-03) | The hardened Guacamole Chrome container | 2026-09-03 |
+| [`newstylejsa.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.newstylejsa.replaced.2026-09-03) |  | 2026-09-03 |
+| [`tactical-aws-user-creation.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.tactical-aws-user-creation.replaced.2026-09-03) | Temporary app to create and assign MFA software token code to a user in AWS cognito. | 2026-09-03 |
+| [`github-repo-config-examples`](https://github.com/uk-gov-mirror/dwp.github-repo-config-examples) | Examples and templates for configuring GitHub repositories using Terraform | 2025-08-24* |
+| [`dwp-health`](https://github.com/uk-gov-mirror/dwp.dwp-health) | Another prototype for work going on in the Health PDU | 2024-07-15* |
+| [`fes-work-management`](https://github.com/uk-gov-mirror/dwp.fes-work-management) | FES Prototype | 2024-07-15* |
+| [`pip-prototype-v2`](https://github.com/uk-gov-mirror/dwp.pip-prototype-v2) |  | 2024-07-15* |
+| [`compensation-recovery-unit`](https://github.com/uk-gov-mirror/dwp.compensation-recovery-unit) | This repo will house code for research prototypes for the Compensation Recovery Unit | 2023-01-27* |
+| [`carersallowance-prototype`](https://github.com/uk-gov-mirror/dwp.carersallowance-prototype) |  | 2023-01-18* |
+| [`ciaad-prototype`](https://github.com/uk-gov-mirror/dwp.ciaad-prototype) |  | 2023-01-18* |
+| [`pip-prototype`](https://github.com/uk-gov-mirror/dwp.pip-prototype) |  | 2023-01-18* |
+| [`send-fitnote-prototype`](https://github.com/uk-gov-mirror/dwp.send-fitnote-prototype) |  | 2023-01-18* |
+| [`ca-prototype-ur-2`](https://github.com/uk-gov-mirror/dwp.ca-prototype-ur-2) | Carer‘s Allowance prototype for UR (Pegasus) | 2021-07-09* |
+| [`cmg-portal-prototype`](https://github.com/uk-gov-mirror/dwp.cmg-portal-prototype) |  | 2021-07-09* |
+| [`bank-maintenance-prototype`](https://github.com/uk-gov-mirror/dwp.bank-maintenance-prototype) |  | 2021-04-20* |
+| [`relationships-service-prototype`](https://github.com/uk-gov-mirror/dwp.relationships-service-prototype) | Relationships Service Prototypes and Interaction Design | 2021-04-16* |
+| [`docker-aws-openssl`](https://github.com/uk-gov-mirror/dwp.docker-aws-openssl) | Docker alpine image with AWS CLI and OpenSSL | 2021-02-02* |
+| [`CADSPrototypeCircs`](https://github.com/uk-gov-mirror/dwp.CADSPrototypeCircs) | Prototype for Carer's Allowance Digital Service Change in Circumstances | 2021-01-21* |
+| [`docker-ruby-rspec-aws-sdk`](https://github.com/uk-gov-mirror/dwp.docker-ruby-rspec-aws-sdk) | Official Ruby container with rspec and aws-sdk installed | 2021-01-07* |
+| [`aws-internet-egress`](https://github.com/uk-gov-mirror/dwp.aws-internet-egress) | DataWorks AWS Internet Egress | 2020-12-16* |
+| [`dataworks-aws-ingest-reconcilers`](https://github.com/uk-gov-mirror/dwp.dataworks-aws-ingest-reconcilers) | Manages the reconcilers and trimmers for aws ingestion feeds | 2020-12-01* |
+| [`dataworks-config`](https://github.com/uk-gov-mirror/dwp.dataworks-config) | Repo for storing SSM Parameter Store content | 2020-12-01* |
+| [`emr-cluster-broker`](https://github.com/uk-gov-mirror/dwp.emr-cluster-broker) | A lightweight API to passthrough requests to AWS SDK and create EMR clusters | 2020-11-25* |
+| [`cookies-banner-prototype`](https://github.com/uk-gov-mirror/dwp.cookies-banner-prototype) | Cookies Banner example for the DWP Design System | 2020-11-13* |
+| [`pip-triage`](https://github.com/uk-gov-mirror/dwp.pip-triage) |  | 2020-11-11* |
+| [`emr-cluster-broker-client`](https://github.com/uk-gov-mirror/dwp.emr-cluster-broker-client) | Lambda for sending JSON payloads to the Cluster Broker API | 2020-11-10* |
+| [`prototypes`](https://github.com/uk-gov-mirror/dwp.prototypes) | Prototypes and interaction design work from DWP digital services | 2020-10-29* |
+| [`docker-ansible-pass-gpg`](https://github.com/uk-gov-mirror/dwp.docker-ansible-pass-gpg) | Docker CentOS image with Ansible, Pass and GPG. Used in CI pipeline to run Ansible playbooks. | 2020-10-08* |
+| [`ux-form-validation-prototype`](https://github.com/uk-gov-mirror/dwp.ux-form-validation-prototype) | A prototyping kit for putting together forms with validation | 2020-09-28* |
+| [`streaming-data-importer`](https://github.com/uk-gov-mirror/dwp.streaming-data-importer) | Simple shovel utility to move messages from S3 to Hbase with versioning | 2020-09-22* |
+| [`docker-ansible-git`](https://github.com/uk-gov-mirror/dwp.docker-ansible-git) | Docker CentOS image with Ansible and Git. Used in CI pipeline to install required Ansible roles. | 2020-09-20* |
+| [`dwp-design-examples-app`](https://github.com/uk-gov-mirror/dwp.dwp-design-examples-app) | DWP Design Examples | 2020-09-15* |
+| [`ucfs-claimant-get-award-details`](https://github.com/uk-gov-mirror/dwp.ucfs-claimant-get-award-details) | Get Award Details Lambda code for UCFS Claimant API endpoint | 2020-09-12* |
+| [`carers-allowance-apply-prototype`](https://github.com/uk-gov-mirror/dwp.carers-allowance-apply-prototype) |  | 2020-09-08* |
+| [`dwp-design-examples`](https://github.com/uk-gov-mirror/dwp.dwp-design-examples) | An extension for the prototyping kit so we can test experimental patterns and components. | 2020-09-07* |
+| [`external-ci-users`](https://github.com/uk-gov-mirror/dwp.external-ci-users) | Repo to manage users from a third-party CI/CD tool | 2020-08-20* |
+| [`technow-dwp`](https://github.com/uk-gov-mirror/dwp.technow-dwp) | Prototype for TechNow research (December 2018 onwards). |  |
+
 ## [ukwa](https://github.com/ukwa) (47)
 
 | Repository | Description | Deleted On |
@@ -3539,56 +3591,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`Uk-Core-Test`](https://github.com/uk-gov-mirror/nhsconnect.Uk-Core-Test) | a test repo | 2021-04-20* |
 | [`prm-gp2gp-dashboard-infra`](https://github.com/uk-gov-mirror/nhsconnect.prm-gp2gp-dashboard-infra) |  | 2021-02-18* |
 | [`prm-gp2gp-support-infra`](https://github.com/uk-gov-mirror/nhsconnect.prm-gp2gp-support-infra) |  | 2020-12-11* |
-
-## [dwp](https://github.com/dwp) (45)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`aws-authentication.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.aws-authentication.replaced.2026-09-03) | AWS Cognito management | 2026-09-03 |
-| [`dataworks-aws-kickstart-adg.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-aws-kickstart-adg.replaced.2026-09-03) | This repository holds the codes for ingesting and generating analytical dataset for kickstart into dataworks | 2026-09-03 |
-| [`dataworks-aws-tarball-ingester.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-aws-tarball-ingester.replaced.2026-09-03) | TF code for the Tarball Ingester Service | 2026-09-03 |
-| [`dataworks-common-logging.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-common-logging.replaced.2026-09-03) | Kotlin utility library to be used in Dataworks applications to ensure common logging format. | 2026-09-03 |
-| [`dataworks-github-config.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-github-config.replaced.2026-09-03) | Manage GitHub team and repository configuration for DataWorks | 2026-09-03 |
-| [`dataworks-repo-template.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-repo-template.replaced.2026-09-03) | Template repository for DataWorks GitHub | 2026-09-03 |
-| [`dataworks-s3-object-tagger.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.dataworks-s3-object-tagger.replaced.2026-09-03) | An application to tag S3 objects based on various rules and source config files | 2026-09-03 |
-| [`docker-create-metrics-data-batch.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.docker-create-metrics-data-batch.replaced.2026-09-03) | A container with required extensions and libraries for creating test data for Analytical Environment Performance Monitor | 2026-09-03 |
-| [`hardened-guac-chrome.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.hardened-guac-chrome.replaced.2026-09-03) | The hardened Guacamole Chrome container | 2026-09-03 |
-| [`newstylejsa.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.newstylejsa.replaced.2026-09-03) |  | 2026-09-03 |
-| [`tactical-aws-user-creation.replaced.2026-09-03`](https://github.com/uk-gov-mirror/dwp.tactical-aws-user-creation.replaced.2026-09-03) | Temporary app to create and assign MFA software token code to a user in AWS cognito. | 2026-09-03 |
-| [`github-repo-config-examples`](https://github.com/uk-gov-mirror/dwp.github-repo-config-examples) | Examples and templates for configuring GitHub repositories using Terraform | 2025-08-24* |
-| [`dwp-health`](https://github.com/uk-gov-mirror/dwp.dwp-health) | Another prototype for work going on in the Health PDU | 2024-07-15* |
-| [`fes-work-management`](https://github.com/uk-gov-mirror/dwp.fes-work-management) | FES Prototype | 2024-07-15* |
-| [`pip-prototype-v2`](https://github.com/uk-gov-mirror/dwp.pip-prototype-v2) |  | 2024-07-15* |
-| [`compensation-recovery-unit`](https://github.com/uk-gov-mirror/dwp.compensation-recovery-unit) | This repo will house code for research prototypes for the Compensation Recovery Unit | 2023-01-27* |
-| [`carersallowance-prototype`](https://github.com/uk-gov-mirror/dwp.carersallowance-prototype) |  | 2023-01-18* |
-| [`ciaad-prototype`](https://github.com/uk-gov-mirror/dwp.ciaad-prototype) |  | 2023-01-18* |
-| [`pip-prototype`](https://github.com/uk-gov-mirror/dwp.pip-prototype) |  | 2023-01-18* |
-| [`send-fitnote-prototype`](https://github.com/uk-gov-mirror/dwp.send-fitnote-prototype) |  | 2023-01-18* |
-| [`ca-prototype-ur-2`](https://github.com/uk-gov-mirror/dwp.ca-prototype-ur-2) | Carer‘s Allowance prototype for UR (Pegasus) | 2021-07-09* |
-| [`cmg-portal-prototype`](https://github.com/uk-gov-mirror/dwp.cmg-portal-prototype) |  | 2021-07-09* |
-| [`bank-maintenance-prototype`](https://github.com/uk-gov-mirror/dwp.bank-maintenance-prototype) |  | 2021-04-20* |
-| [`relationships-service-prototype`](https://github.com/uk-gov-mirror/dwp.relationships-service-prototype) | Relationships Service Prototypes and Interaction Design | 2021-04-16* |
-| [`docker-aws-openssl`](https://github.com/uk-gov-mirror/dwp.docker-aws-openssl) | Docker alpine image with AWS CLI and OpenSSL | 2021-02-02* |
-| [`CADSPrototypeCircs`](https://github.com/uk-gov-mirror/dwp.CADSPrototypeCircs) | Prototype for Carer's Allowance Digital Service Change in Circumstances | 2021-01-21* |
-| [`docker-ruby-rspec-aws-sdk`](https://github.com/uk-gov-mirror/dwp.docker-ruby-rspec-aws-sdk) | Official Ruby container with rspec and aws-sdk installed | 2021-01-07* |
-| [`aws-internet-egress`](https://github.com/uk-gov-mirror/dwp.aws-internet-egress) | DataWorks AWS Internet Egress | 2020-12-16* |
-| [`dataworks-aws-ingest-reconcilers`](https://github.com/uk-gov-mirror/dwp.dataworks-aws-ingest-reconcilers) | Manages the reconcilers and trimmers for aws ingestion feeds | 2020-12-01* |
-| [`dataworks-config`](https://github.com/uk-gov-mirror/dwp.dataworks-config) | Repo for storing SSM Parameter Store content | 2020-12-01* |
-| [`emr-cluster-broker`](https://github.com/uk-gov-mirror/dwp.emr-cluster-broker) | A lightweight API to passthrough requests to AWS SDK and create EMR clusters | 2020-11-25* |
-| [`cookies-banner-prototype`](https://github.com/uk-gov-mirror/dwp.cookies-banner-prototype) | Cookies Banner example for the DWP Design System | 2020-11-13* |
-| [`pip-triage`](https://github.com/uk-gov-mirror/dwp.pip-triage) |  | 2020-11-11* |
-| [`emr-cluster-broker-client`](https://github.com/uk-gov-mirror/dwp.emr-cluster-broker-client) | Lambda for sending JSON payloads to the Cluster Broker API | 2020-11-10* |
-| [`prototypes`](https://github.com/uk-gov-mirror/dwp.prototypes) | Prototypes and interaction design work from DWP digital services | 2020-10-29* |
-| [`docker-ansible-pass-gpg`](https://github.com/uk-gov-mirror/dwp.docker-ansible-pass-gpg) | Docker CentOS image with Ansible, Pass and GPG. Used in CI pipeline to run Ansible playbooks. | 2020-10-08* |
-| [`ux-form-validation-prototype`](https://github.com/uk-gov-mirror/dwp.ux-form-validation-prototype) | A prototyping kit for putting together forms with validation | 2020-09-28* |
-| [`streaming-data-importer`](https://github.com/uk-gov-mirror/dwp.streaming-data-importer) | Simple shovel utility to move messages from S3 to Hbase with versioning | 2020-09-22* |
-| [`docker-ansible-git`](https://github.com/uk-gov-mirror/dwp.docker-ansible-git) | Docker CentOS image with Ansible and Git. Used in CI pipeline to install required Ansible roles. | 2020-09-20* |
-| [`dwp-design-examples-app`](https://github.com/uk-gov-mirror/dwp.dwp-design-examples-app) | DWP Design Examples | 2020-09-15* |
-| [`ucfs-claimant-get-award-details`](https://github.com/uk-gov-mirror/dwp.ucfs-claimant-get-award-details) | Get Award Details Lambda code for UCFS Claimant API endpoint | 2020-09-12* |
-| [`carers-allowance-apply-prototype`](https://github.com/uk-gov-mirror/dwp.carers-allowance-apply-prototype) |  | 2020-09-08* |
-| [`dwp-design-examples`](https://github.com/uk-gov-mirror/dwp.dwp-design-examples) | An extension for the prototyping kit so we can test experimental patterns and components. | 2020-09-07* |
-| [`external-ci-users`](https://github.com/uk-gov-mirror/dwp.external-ci-users) | Repo to manage users from a third-party CI/CD tool | 2020-08-20* |
-| [`technow-dwp`](https://github.com/uk-gov-mirror/dwp.technow-dwp) | Prototype for TechNow research (December 2018 onwards). |  |
 
 ## [ONS-Innovation](https://github.com/ONS-Innovation) (44)
 
@@ -3776,6 +3778,44 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`workshop-php-test-driven-development`](https://github.com/uk-gov-mirror/nationalarchives.workshop-php-test-driven-development) | Sandbox for Designer/Developers to practice TDD | 2020-09-30* |
 | [`CodeDeployGitHubDemo`](https://github.com/uk-gov-mirror/nationalarchives.CodeDeployGitHubDemo) |  |  |
 
+## [ukparliament](https://github.com/ukparliament) (33)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`accountability-hack-petition-analyzer`](https://github.com/uk-gov-mirror/ukparliament.accountability-hack-petition-analyzer) |  | 2026-12-20 |
+| [`cdp.ecs-cloudwatch-logs`](https://github.com/uk-gov-mirror/ukparliament.cdp.ecs-cloudwatch-logs) |  | 2026-12-20 |
+| [`chefcookbook.gocd-agent`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.gocd-agent) |  | 2026-12-20 |
+| [`chefcookbook.gocd-update-in-environment`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.gocd-update-in-environment) |  | 2026-12-20 |
+| [`chefcookbook.template-win`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.template-win) |  | 2026-12-20 |
+| [`gromnative`](https://github.com/uk-gov-mirror/ukparliament.gromnative) | A prototype of a GROM-style gem that uses a Go native extension to improve (hopefully) performance | 2026-12-20 |
+| [`members-query-application`](https://github.com/uk-gov-mirror/ukparliament.members-query-application) |  | 2026-12-20 |
+| [`minigrom`](https://github.com/uk-gov-mirror/ukparliament.minigrom) | A number of mini grom-like tests to investigate performance bottlenecks | 2026-12-20 |
+| [`packer.docker-registrator`](https://github.com/uk-gov-mirror/ukparliament.packer.docker-registrator) |  | 2026-12-20 |
+| [`parliament.uk-outputs-prototypes`](https://github.com/uk-gov-mirror/ukparliament.parliament.uk-outputs-prototypes) | Static HTML prototyping of Parliamentary web services by the Outputs team. | 2026-12-20 |
+| [`parliament.uk-prototype-scraper`](https://github.com/uk-gov-mirror/ukparliament.parliament.uk-prototype-scraper) |  | 2026-12-20 |
+| [`pugin-components-shunter-prototype-example`](https://github.com/uk-gov-mirror/ukparliament.pugin-components-shunter-prototype-example) | A simple example prototype running on shunter with pugin-components and Heroku support | 2026-12-20 |
+| [`secondreading-theme-wp`](https://github.com/uk-gov-mirror/ukparliament.secondreading-theme-wp) | Theme customisations for Second Reading's blog | 2026-12-20 |
+| [`vagrant`](https://github.com/uk-gov-mirror/ukparliament.vagrant) |  | 2026-12-20 |
+| [`bill-paper`](https://github.com/uk-gov-mirror/ukparliament.bill-paper) |  | 2026-12-19 |
+| [`committees`](https://github.com/uk-gov-mirror/ukparliament.committees) |  | 2026-12-19 |
+| [`constituency-responsibilities`](https://github.com/uk-gov-mirror/ukparliament.constituency-responsibilities) |  | 2026-12-19 |
+| [`data-library`](https://github.com/uk-gov-mirror/ukparliament.data-library) |  | 2026-12-19 |
+| [`lead-devops-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-devops-engineer-technical-exercise) | Lead DevOps Engineer Technical Exercise | 2026-12-19 |
+| [`lead-platform-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-platform-engineer-technical-exercise) | Lead Platform Engineer Technical Exercise | 2026-12-19 |
+| [`library-feeds`](https://github.com/uk-gov-mirror/ukparliament.library-feeds) |  | 2026-12-19 |
+| [`mnis-prodder`](https://github.com/uk-gov-mirror/ukparliament.mnis-prodder) |  | 2026-12-19 |
+| [`my-constituency-app`](https://github.com/uk-gov-mirror/ukparliament.my-constituency-app) |  | 2026-12-19 |
+| [`procedure-browser`](https://github.com/uk-gov-mirror/ukparliament.procedure-browser) |  | 2026-12-19 |
+| [`product-developer-home-exercise`](https://github.com/uk-gov-mirror/ukparliament.product-developer-home-exercise) |  | 2026-12-19 |
+| [`publications-data`](https://github.com/uk-gov-mirror/ukparliament.publications-data) |  | 2026-12-19 |
+| [`question-checker`](https://github.com/uk-gov-mirror/ukparliament.question-checker) |  | 2026-12-19 |
+| [`regnal_years`](https://github.com/uk-gov-mirror/ukparliament.regnal_years) |  | 2026-12-19 |
+| [`uk-general-elections`](https://github.com/uk-gov-mirror/ukparliament.uk-general-elections) |  | 2026-12-19 |
+| [`uk-treaties`](https://github.com/uk-gov-mirror/ukparliament.uk-treaties) |  | 2026-12-19 |
+| [`uk.parliament-visual-files`](https://github.com/uk-gov-mirror/ukparliament.uk.parliament-visual-files) |  | 2026-12-19 |
+| [`written-answer-bots`](https://github.com/uk-gov-mirror/ukparliament.written-answer-bots) |  | 2026-12-19 |
+| [`chefcookbook.template`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.template) |  | 2026-10-07 |
+
 ## [hmcts](https://github.com/hmcts) (32)
 
 | Repository | Description | Deleted On |
@@ -3943,30 +3983,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`etd-document-upload`](https://github.com/uk-gov-mirror/ukforeignoffice.etd-document-upload) |  | 2020-02-20* |
 | [`ETD-prototype-upload`](https://github.com/uk-gov-mirror/ukforeignoffice.ETD-prototype-upload) |  |  |
 | [`legalisation-prototype`](https://github.com/uk-gov-mirror/ukforeignoffice.legalisation-prototype) | Legalisation prototype |  |
-
-## [ukparliament](https://github.com/ukparliament) (19)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`bill-paper`](https://github.com/uk-gov-mirror/ukparliament.bill-paper) |  | 2026-12-19 |
-| [`committees`](https://github.com/uk-gov-mirror/ukparliament.committees) |  | 2026-12-19 |
-| [`constituency-responsibilities`](https://github.com/uk-gov-mirror/ukparliament.constituency-responsibilities) |  | 2026-12-19 |
-| [`data-library`](https://github.com/uk-gov-mirror/ukparliament.data-library) |  | 2026-12-19 |
-| [`lead-devops-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-devops-engineer-technical-exercise) | Lead DevOps Engineer Technical Exercise | 2026-12-19 |
-| [`lead-platform-engineer-technical-exercise`](https://github.com/uk-gov-mirror/ukparliament.lead-platform-engineer-technical-exercise) | Lead Platform Engineer Technical Exercise | 2026-12-19 |
-| [`library-feeds`](https://github.com/uk-gov-mirror/ukparliament.library-feeds) |  | 2026-12-19 |
-| [`mnis-prodder`](https://github.com/uk-gov-mirror/ukparliament.mnis-prodder) |  | 2026-12-19 |
-| [`my-constituency-app`](https://github.com/uk-gov-mirror/ukparliament.my-constituency-app) |  | 2026-12-19 |
-| [`procedure-browser`](https://github.com/uk-gov-mirror/ukparliament.procedure-browser) |  | 2026-12-19 |
-| [`product-developer-home-exercise`](https://github.com/uk-gov-mirror/ukparliament.product-developer-home-exercise) |  | 2026-12-19 |
-| [`publications-data`](https://github.com/uk-gov-mirror/ukparliament.publications-data) |  | 2026-12-19 |
-| [`question-checker`](https://github.com/uk-gov-mirror/ukparliament.question-checker) |  | 2026-12-19 |
-| [`regnal_years`](https://github.com/uk-gov-mirror/ukparliament.regnal_years) |  | 2026-12-19 |
-| [`uk-general-elections`](https://github.com/uk-gov-mirror/ukparliament.uk-general-elections) |  | 2026-12-19 |
-| [`uk-treaties`](https://github.com/uk-gov-mirror/ukparliament.uk-treaties) |  | 2026-12-19 |
-| [`uk.parliament-visual-files`](https://github.com/uk-gov-mirror/ukparliament.uk.parliament-visual-files) |  | 2026-12-19 |
-| [`written-answer-bots`](https://github.com/uk-gov-mirror/ukparliament.written-answer-bots) |  | 2026-12-19 |
-| [`chefcookbook.template`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.template) |  | 2026-10-07 |
 
 ## [insolvencyservice](https://github.com/insolvencyservice) (17)
 

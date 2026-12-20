@@ -6,6 +6,22 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [dwp](https://github.com/dwp) | [`compensation-recovery-service`](https://github.com/uk-gov-mirror/dwp.compensation-recovery-service) |  | 2026-12-20 |
+| [dwp](https://github.com/dwp) | [`mms-prototype`](https://github.com/uk-gov-mirror/dwp.mms-prototype) | Prototype for Migrate to UC (or Managed Migration System) | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`accountability-hack-petition-analyzer`](https://github.com/uk-gov-mirror/ukparliament.accountability-hack-petition-analyzer) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`cdp.ecs-cloudwatch-logs`](https://github.com/uk-gov-mirror/ukparliament.cdp.ecs-cloudwatch-logs) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`chefcookbook.gocd-agent`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.gocd-agent) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`chefcookbook.gocd-update-in-environment`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.gocd-update-in-environment) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`chefcookbook.template-win`](https://github.com/uk-gov-mirror/ukparliament.chefcookbook.template-win) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`gromnative`](https://github.com/uk-gov-mirror/ukparliament.gromnative) | A prototype of a GROM-style gem that uses a Go native extension to improve (hopefully) performance | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`members-query-application`](https://github.com/uk-gov-mirror/ukparliament.members-query-application) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`minigrom`](https://github.com/uk-gov-mirror/ukparliament.minigrom) | A number of mini grom-like tests to investigate performance bottlenecks | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`packer.docker-registrator`](https://github.com/uk-gov-mirror/ukparliament.packer.docker-registrator) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`parliament.uk-outputs-prototypes`](https://github.com/uk-gov-mirror/ukparliament.parliament.uk-outputs-prototypes) | Static HTML prototyping of Parliamentary web services by the Outputs team. | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`parliament.uk-prototype-scraper`](https://github.com/uk-gov-mirror/ukparliament.parliament.uk-prototype-scraper) |  | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`pugin-components-shunter-prototype-example`](https://github.com/uk-gov-mirror/ukparliament.pugin-components-shunter-prototype-example) | A simple example prototype running on shunter with pugin-components and Heroku support | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`secondreading-theme-wp`](https://github.com/uk-gov-mirror/ukparliament.secondreading-theme-wp) | Theme customisations for Second Reading's blog | 2026-12-20 |
+| [ukparliament](https://github.com/ukparliament) | [`vagrant`](https://github.com/uk-gov-mirror/ukparliament.vagrant) |  | 2026-12-20 |
 | [ONSdigital](https://github.com/ONSdigital) | [`eq-runner-prototypes`](https://github.com/uk-gov-mirror/ONSdigital.eq-runner-prototypes) | https://eq-runner-prototypes.netlify.app/ | 2026-12-19 |
 | [ONSdigital](https://github.com/ONSdigital) | [`scalelink`](https://github.com/uk-gov-mirror/ONSdigital.scalelink) | Python and PySpark implementation of Goldstein et al.'s Scalelink method of data linkage. | 2026-12-19 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`whereabouts-api`](https://github.com/uk-gov-mirror/ministryofjustice.whereabouts-api) |  | 2026-12-19 |
@@ -990,19 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`census-survey-runner`](https://github.com/uk-gov-mirror/ONSdigital.census-survey-runner) | Census Survey Runner | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`census-website-generator`](https://github.com/uk-gov-mirror/ONSdigital.census-website-generator) | Static site generator for the Census website | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`census-worth-self-help-test`](https://github.com/uk-gov-mirror/ONSdigital.census-worth-self-help-test) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cf-app-monitor`](https://github.com/uk-gov-mirror/ONSdigital.cf-app-monitor) | Small monitor to track /info endpoints across CF implementations | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cf-tests`](https://github.com/uk-gov-mirror/ONSdigital.cf-tests) | Tests for Cloud Foundry deployments | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`chef-cookbooks`](https://github.com/uk-gov-mirror/ONSdigital.chef-cookbooks) | share chef recipes and other artifacts | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cismrp_PUBLIC`](https://github.com/uk-gov-mirror/ONSdigital.cismrp_PUBLIC) | Public version of the cismrp repository | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`classifications-ui`](https://github.com/uk-gov-mirror/ONSdigital.classifications-ui) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cloudflare_exporter`](https://github.com/uk-gov-mirror/ONSdigital.cloudflare_exporter) | Cloned from: https://gitlab.com/gitlab-org/cloudflare_exporter | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cloudwatch-diskusage`](https://github.com/uk-gov-mirror/ONSdigital.cloudwatch-diskusage) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cmd-dev-utils`](https://github.com/uk-gov-mirror/ONSdigital.cmd-dev-utils) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cognito-ad-auth-poc`](https://github.com/uk-gov-mirror/ONSdigital.cognito-ad-auth-poc) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`concourse-demo-notifications`](https://github.com/uk-gov-mirror/ONSdigital.concourse-demo-notifications) | This is part of the concourse demo. This repo contains demonstrates sending notifications. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`cord-cas-deploy`](https://github.com/uk-gov-mirror/ONSdigital.cord-cas-deploy) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`csdb-import`](https://github.com/uk-gov-mirror/ONSdigital.csdb-import) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`csv-streamer-spike`](https://github.com/uk-gov-mirror/ONSdigital.csv-streamer-spike) | Experimental prototype for streaming CSVs and filtering dimensions on-the-fly. | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`csv-to-csvw-action`](https://github.com/uk-gov-mirror/ONSdigital.csv-to-csvw-action) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`csv-to-csvw-action-example`](https://github.com/uk-gov-mirror/ONSdigital.csv-to-csvw-action-example) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`csvcubed-demo`](https://github.com/uk-gov-mirror/ONSdigital.csvcubed-demo) | Demonstration database for csvcubed | 2026-10-27 |
