@@ -22945,6 +22945,76 @@
     "original_url": "https://github.com/dwp/CADSPrototypeCircs"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.ability-to-pay-prototype",
+    "mirror_name": "dwp.ability-to-pay-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.ability-to-pay-prototype",
+    "name": "ability-to-pay-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/ability-to-pay-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.access-to-work-internal",
+    "mirror_name": "dwp.access-to-work-internal",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.access-to-work-internal",
+    "name": "access-to-work-internal",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/access-to-work-internal"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "This prototype is for the Access to Work (AtW) service, showing the latest designs and functionality for the service.",
+    "full_name": "uk-gov-mirror/dwp.access-to-work-prototype",
+    "mirror_name": "dwp.access-to-work-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.access-to-work-prototype",
+    "name": "access-to-work-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/access-to-work-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.agent-led-idv",
+    "mirror_name": "dwp.agent-led-idv",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.agent-led-idv",
+    "name": "agent-led-idv",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/agent-led-idv"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.apply-for-pip-prototype",
+    "mirror_name": "dwp.apply-for-pip-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.apply-for-pip-prototype",
+    "name": "apply-for-pip-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/apply-for-pip-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.attendance-allowance",
+    "mirror_name": "dwp.attendance-allowance",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.attendance-allowance",
+    "name": "attendance-allowance",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/attendance-allowance"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "Attendance Allowance agent-facing prototype",
+    "full_name": "uk-gov-mirror/dwp.attendance-allowance-agent",
+    "mirror_name": "dwp.attendance-allowance-agent",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.attendance-allowance-agent",
+    "name": "attendance-allowance-agent",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/attendance-allowance-agent"
+  },
+  {
     "deleted_on": "2026-09-03",
     "description": "AWS Cognito management",
     "full_name": "uk-gov-mirror/dwp.aws-authentication.replaced.2026-09-03",
@@ -22977,6 +23047,56 @@
     "original_url": "https://github.com/dwp/bank-maintenance-prototype"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.beam-prototype",
+    "mirror_name": "dwp.beam-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.beam-prototype",
+    "name": "beam-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/beam-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.bereavement-service-design",
+    "mirror_name": "dwp.bereavement-service-design",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.bereavement-service-design",
+    "name": "bereavement-service-design",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/bereavement-service-design"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.blank-kit",
+    "mirror_name": "dwp.blank-kit",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.blank-kit",
+    "name": "blank-kit",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/blank-kit"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.bsp-claim-manager",
+    "mirror_name": "dwp.bsp-claim-manager",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.bsp-claim-manager",
+    "name": "bsp-claim-manager",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/bsp-claim-manager"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.bsp-prototype",
+    "mirror_name": "dwp.bsp-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.bsp-prototype",
+    "name": "bsp-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/bsp-prototype"
+  },
+  {
     "approximate_date_source": "archive.org-gh-org",
     "deleted_on": "2021-07-09",
     "description": "Carer\u2018s Allowance prototype for UR (Pegasus)",
@@ -22986,6 +23106,26 @@
     "name": "ca-prototype-ur-2",
     "org": "dwp",
     "original_url": "https://github.com/dwp/ca-prototype-ur-2"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cacsr-refactor",
+    "mirror_name": "dwp.cacsr-refactor",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cacsr-refactor",
+    "name": "cacsr-refactor",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cacsr-refactor"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.carers-alerts-prototype",
+    "mirror_name": "dwp.carers-alerts-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.carers-alerts-prototype",
+    "name": "carers-alerts-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/carers-alerts-prototype"
   },
   {
     "approximate_date_source": "archive.org-gh-repo",
@@ -22999,6 +23139,16 @@
     "original_url": "https://github.com/dwp/carers-allowance-apply-prototype"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.carers-allowance-review",
+    "mirror_name": "dwp.carers-allowance-review",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.carers-allowance-review",
+    "name": "carers-allowance-review",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/carers-allowance-review"
+  },
+  {
     "approximate_date_source": "archive.org-gh-org",
     "deleted_on": "2023-01-18",
     "description": null,
@@ -23008,6 +23158,66 @@
     "name": "carersallowance-prototype",
     "org": "dwp",
     "original_url": "https://github.com/dwp/carersallowance-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "Includes communication record, case manager review and Events log.",
+    "full_name": "uk-gov-mirror/dwp.case-manager-review-prototype",
+    "mirror_name": "dwp.case-manager-review-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.case-manager-review-prototype",
+    "name": "case-manager-review-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/case-manager-review-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cfem-design-and-innovation",
+    "mirror_name": "dwp.cfem-design-and-innovation",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cfem-design-and-innovation",
+    "name": "cfem-design-and-innovation",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cfem-design-and-innovation"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cfems-fraud-referral-capture",
+    "mirror_name": "dwp.cfems-fraud-referral-capture",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cfems-fraud-referral-capture",
+    "name": "cfems-fraud-referral-capture",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cfems-fraud-referral-capture"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cfems-frf",
+    "mirror_name": "dwp.cfems-frf",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cfems-frf",
+    "name": "cfems-frf",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cfems-frf"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cfems-ucd",
+    "mirror_name": "dwp.cfems-ucd",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cfems-ucd",
+    "name": "cfems-ucd",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cfems-ucd"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.child-maintenance-fba",
+    "mirror_name": "dwp.child-maintenance-fba",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.child-maintenance-fba",
+    "name": "child-maintenance-fba",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/child-maintenance-fba"
   },
   {
     "approximate_date_source": "archive.org-gh-org",
@@ -23021,6 +23231,26 @@
     "original_url": "https://github.com/dwp/ciaad-prototype"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.citizen-preference",
+    "mirror_name": "dwp.citizen-preference",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.citizen-preference",
+    "name": "citizen-preference",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/citizen-preference"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cmg-apply",
+    "mirror_name": "dwp.cmg-apply",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cmg-apply",
+    "name": "cmg-apply",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cmg-apply"
+  },
+  {
     "approximate_date_source": "archive.org-gh-org",
     "deleted_on": "2021-07-09",
     "description": null,
@@ -23030,6 +23260,56 @@
     "name": "cmg-portal-prototype",
     "org": "dwp",
     "original_url": "https://github.com/dwp/cmg-portal-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cms-enforcement-prototype",
+    "mirror_name": "dwp.cms-enforcement-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cms-enforcement-prototype",
+    "name": "cms-enforcement-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cms-enforcement-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cms-options-prototype",
+    "mirror_name": "dwp.cms-options-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cms-options-prototype",
+    "name": "cms-options-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cms-options-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.colleague-view",
+    "mirror_name": "dwp.colleague-view",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.colleague-view",
+    "name": "colleague-view",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/colleague-view"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.common-capabilities-mmw",
+    "mirror_name": "dwp.common-capabilities-mmw",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.common-capabilities-mmw",
+    "name": "common-capabilities-mmw",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/common-capabilities-mmw"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.common-capabilities-task",
+    "mirror_name": "dwp.common-capabilities-task",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.common-capabilities-task",
+    "name": "common-capabilities-task",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/common-capabilities-task"
   },
   {
     "deleted_on": "2026-12-20",
@@ -23062,6 +23342,26 @@
     "name": "cookies-banner-prototype",
     "org": "dwp",
     "original_url": "https://github.com/dwp/cookies-banner-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.crs-prototype",
+    "mirror_name": "dwp.crs-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.crs-prototype",
+    "name": "crs-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/crs-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.cysp-forecast-support",
+    "mirror_name": "dwp.cysp-forecast-support",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.cysp-forecast-support",
+    "name": "cysp-forecast-support",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/cysp-forecast-support"
   },
   {
     "approximate_date_source": "last-git-activity",
@@ -23146,6 +23446,26 @@
     "original_url": "https://github.com/dwp/dataworks-s3-object-tagger.replaced.2026-09-03"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.dla-child-prototype",
+    "mirror_name": "dwp.dla-child-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.dla-child-prototype",
+    "name": "dla-child-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/dla-child-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.dlacs-refactor",
+    "mirror_name": "dwp.dlacs-refactor",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.dlacs-refactor",
+    "name": "dlacs-refactor",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/dlacs-refactor"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-09-20",
     "description": "Docker CentOS image with Ansible and Git. Used in CI pipeline to install required Ansible roles.",
@@ -23200,6 +23520,36 @@
     "original_url": "https://github.com/dwp/docker-ruby-rspec-aws-sdk"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.document-fraud-detection",
+    "mirror_name": "dwp.document-fraud-detection",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.document-fraud-detection",
+    "name": "document-fraud-detection",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/document-fraud-detection"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "Submit and manage onboarding registrations from service lines",
+    "full_name": "uk-gov-mirror/dwp.dth-access-manager",
+    "mirror_name": "dwp.dth-access-manager",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.dth-access-manager",
+    "name": "dth-access-manager",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/dth-access-manager"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.dwp-ask",
+    "mirror_name": "dwp.dwp-ask",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.dwp-ask",
+    "name": "dwp-ask",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/dwp-ask"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-09-07",
     "description": "An extension for the prototyping kit so we can test experimental patterns and components.",
@@ -23220,6 +23570,16 @@
     "name": "dwp-design-examples-app",
     "org": "dwp",
     "original_url": "https://github.com/dwp/dwp-design-examples-app"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.dwp-design-manual",
+    "mirror_name": "dwp.dwp-design-manual",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.dwp-design-manual",
+    "name": "dwp-design-manual",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/dwp-design-manual"
   },
   {
     "approximate_date_source": "archive.org-gh-org",
@@ -23255,6 +23615,16 @@
     "original_url": "https://github.com/dwp/emr-cluster-broker-client"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.evidence-prototype",
+    "mirror_name": "dwp.evidence-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.evidence-prototype",
+    "name": "evidence-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/evidence-prototype"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2020-08-20",
     "description": "Repo to manage users from a third-party CI/CD tool",
@@ -23264,6 +23634,16 @@
     "name": "external-ci-users",
     "org": "dwp",
     "original_url": "https://github.com/dwp/external-ci-users"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.fed-bill",
+    "mirror_name": "dwp.fed-bill",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.fed-bill",
+    "name": "fed-bill",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/fed-bill"
   },
   {
     "approximate_date_source": "archive.org-gh-org",
@@ -23277,6 +23657,86 @@
     "original_url": "https://github.com/dwp/fes-work-management"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.funeral-expenses-citizen",
+    "mirror_name": "dwp.funeral-expenses-citizen",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.funeral-expenses-citizen",
+    "name": "funeral-expenses-citizen",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/funeral-expenses-citizen"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.funeral-expenses-payment",
+    "mirror_name": "dwp.funeral-expenses-payment",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.funeral-expenses-payment",
+    "name": "funeral-expenses-payment",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/funeral-expenses-payment"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.funeral-payments-manager",
+    "mirror_name": "dwp.funeral-payments-manager",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.funeral-payments-manager",
+    "name": "funeral-payments-manager",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/funeral-payments-manager"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.future-quality-model-prototype",
+    "mirror_name": "dwp.future-quality-model-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.future-quality-model-prototype",
+    "name": "future-quality-model-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/future-quality-model-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.gail",
+    "mirror_name": "dwp.gail",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.gail",
+    "name": "gail",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/gail"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "This is a prototype repo for HAS Referral Gateway owned and operated by Team Goldeneye",
+    "full_name": "uk-gov-mirror/dwp.gateway-services-prototype",
+    "mirror_name": "dwp.gateway-services-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.gateway-services-prototype",
+    "name": "gateway-services-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/gateway-services-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.get-a-nino",
+    "mirror_name": "dwp.get-a-nino",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.get-a-nino",
+    "name": "get-a-nino",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/get-a-nino"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.get-proof-on-your-phone",
+    "mirror_name": "dwp.get-proof-on-your-phone",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.get-proof-on-your-phone",
+    "name": "get-proof-on-your-phone",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/get-proof-on-your-phone"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2025-08-24",
     "description": "Examples and templates for configuring GitHub repositories using Terraform",
@@ -23286,6 +23746,16 @@
     "name": "github-repo-config-examples",
     "org": "dwp",
     "original_url": "https://github.com/dwp/github-repo-config-examples"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "Tactical products on GOV.UK made by the GOV.UK Signposting team",
+    "full_name": "uk-gov-mirror/dwp.govuk-products-prototype",
+    "mirror_name": "dwp.govuk-products-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.govuk-products-prototype",
+    "name": "govuk-products-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/govuk-products-prototype"
   },
   {
     "deleted_on": "2026-09-03",
@@ -23298,6 +23768,156 @@
     "original_url": "https://github.com/dwp/hardened-guac-chrome.replaced.2026-09-03"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": "Prototypes created as part of the Health Assessment Service for team wren",
+    "full_name": "uk-gov-mirror/dwp.health-assessment-wren",
+    "mirror_name": "dwp.health-assessment-wren",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.health-assessment-wren",
+    "name": "health-assessment-wren",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/health-assessment-wren"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.health-claimant-expenses",
+    "mirror_name": "dwp.health-claimant-expenses",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.health-claimant-expenses",
+    "name": "health-claimant-expenses",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/health-claimant-expenses"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.health-has-complaints",
+    "mirror_name": "dwp.health-has-complaints",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.health-has-complaints",
+    "name": "health-has-complaints",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/health-has-complaints"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.health-initial-review",
+    "mirror_name": "dwp.health-initial-review",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.health-initial-review",
+    "name": "health-initial-review",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/health-initial-review"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.health-quality-review",
+    "mirror_name": "dwp.health-quality-review",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.health-quality-review",
+    "name": "health-quality-review",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/health-quality-review"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.health-workflow-prototype",
+    "mirror_name": "dwp.health-workflow-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.health-workflow-prototype",
+    "name": "health-workflow-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/health-workflow-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.health-workflow-prototype-archive",
+    "mirror_name": "dwp.health-workflow-prototype-archive",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.health-workflow-prototype-archive",
+    "name": "health-workflow-prototype-archive",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/health-workflow-prototype-archive"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.iics-iidbcm-refactor",
+    "mirror_name": "dwp.iics-iidbcm-refactor",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.iics-iidbcm-refactor",
+    "name": "iics-iidbcm-refactor",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/iics-iidbcm-refactor"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.laterlife-agent-prototype",
+    "mirror_name": "dwp.laterlife-agent-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.laterlife-agent-prototype",
+    "name": "laterlife-agent-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/laterlife-agent-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.lifecertificates-prototype",
+    "mirror_name": "dwp.lifecertificates-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.lifecertificates-prototype",
+    "name": "lifecertificates-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/lifecertificates-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.maternity-allowance-citizen",
+    "mirror_name": "dwp.maternity-allowance-citizen",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.maternity-allowance-citizen",
+    "name": "maternity-allowance-citizen",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/maternity-allowance-citizen"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.maternity-allowance-prototype",
+    "mirror_name": "dwp.maternity-allowance-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.maternity-allowance-prototype",
+    "name": "maternity-allowance-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/maternity-allowance-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.mcmc-prototype",
+    "mirror_name": "dwp.mcmc-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.mcmc-prototype",
+    "name": "mcmc-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/mcmc-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.message-centre",
+    "mirror_name": "dwp.message-centre",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.message-centre",
+    "name": "message-centre",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/message-centre"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.migration-test-repo-2",
+    "mirror_name": "dwp.migration-test-repo-2",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.migration-test-repo-2",
+    "name": "migration-test-repo-2",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/migration-test-repo-2"
+  },
+  {
     "deleted_on": "2026-12-20",
     "description": "Prototype for Migrate to UC (or Managed Migration System)",
     "full_name": "uk-gov-mirror/dwp.mms-prototype",
@@ -23308,6 +23928,26 @@
     "original_url": "https://github.com/dwp/mms-prototype"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.moltres-prototype",
+    "mirror_name": "dwp.moltres-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.moltres-prototype",
+    "name": "moltres-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/moltres-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.newstylejsa",
+    "mirror_name": "dwp.newstylejsa",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.newstylejsa",
+    "name": "newstylejsa",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/newstylejsa"
+  },
+  {
     "deleted_on": "2026-09-03",
     "description": null,
     "full_name": "uk-gov-mirror/dwp.newstylejsa.replaced.2026-09-03",
@@ -23316,6 +23956,136 @@
     "name": "newstylejsa.replaced.2026-09-03",
     "org": "dwp",
     "original_url": "https://github.com/dwp/newstylejsa.replaced.2026-09-03"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.nsjsa-agent-prototype",
+    "mirror_name": "dwp.nsjsa-agent-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.nsjsa-agent-prototype",
+    "name": "nsjsa-agent-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/nsjsa-agent-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.one-view-prototype",
+    "mirror_name": "dwp.one-view-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.one-view-prototype",
+    "name": "one-view-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/one-view-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.opcalc-dmoc",
+    "mirror_name": "dwp.opcalc-dmoc",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.opcalc-dmoc",
+    "name": "opcalc-dmoc",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/opcalc-dmoc"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.osp-ui-agent-portal-prototype",
+    "mirror_name": "dwp.osp-ui-agent-portal-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.osp-ui-agent-portal-prototype",
+    "name": "osp-ui-agent-portal-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/osp-ui-agent-portal-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pc-prototype",
+    "mirror_name": "dwp.pc-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pc-prototype",
+    "name": "pc-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pc-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pdlsc-prototype",
+    "mirror_name": "dwp.pdlsc-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pdlsc-prototype",
+    "name": "pdlsc-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pdlsc-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pension-hb-c-prototype",
+    "mirror_name": "dwp.pension-hb-c-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pension-hb-c-prototype",
+    "name": "pension-hb-c-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pension-hb-c-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-agent-rebuild",
+    "mirror_name": "dwp.pip-agent-rebuild",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-agent-rebuild",
+    "name": "pip-agent-rebuild",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-agent-rebuild"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-appointee-invited-digital",
+    "mirror_name": "dwp.pip-appointee-invited-digital",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-appointee-invited-digital",
+    "name": "pip-appointee-invited-digital",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-appointee-invited-digital"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-blueberry",
+    "mirror_name": "dwp.pip-blueberry",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-blueberry",
+    "name": "pip-blueberry",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-blueberry"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-end-to-end",
+    "mirror_name": "dwp.pip-end-to-end",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-end-to-end",
+    "name": "pip-end-to-end",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-end-to-end"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-kiwi",
+    "mirror_name": "dwp.pip-kiwi",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-kiwi",
+    "name": "pip-kiwi",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-kiwi"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-peach",
+    "mirror_name": "dwp.pip-peach",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-peach",
+    "name": "pip-peach",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-peach"
   },
   {
     "approximate_date_source": "archive.org-gh-org",
@@ -23340,6 +24110,16 @@
     "original_url": "https://github.com/dwp/pip-prototype-v2"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-register-agent-service",
+    "mirror_name": "dwp.pip-register-agent-service",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-register-agent-service",
+    "name": "pip-register-agent-service",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-register-agent-service"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2020-11-11",
     "description": null,
@@ -23349,6 +24129,46 @@
     "name": "pip-triage",
     "org": "dwp",
     "original_url": "https://github.com/dwp/pip-triage"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.pip-watermelon",
+    "mirror_name": "dwp.pip-watermelon",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.pip-watermelon",
+    "name": "pip-watermelon",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/pip-watermelon"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.prototype-pension-credit",
+    "mirror_name": "dwp.prototype-pension-credit",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.prototype-pension-credit",
+    "name": "prototype-pension-credit",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/prototype-pension-credit"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.prototype-repay-my-debt",
+    "mirror_name": "dwp.prototype-repay-my-debt",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.prototype-repay-my-debt",
+    "name": "prototype-repay-my-debt",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/prototype-repay-my-debt"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.prototype-spay-winter-fuel",
+    "mirror_name": "dwp.prototype-spay-winter-fuel",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.prototype-spay-winter-fuel",
+    "name": "prototype-spay-winter-fuel",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/prototype-spay-winter-fuel"
   },
   {
     "approximate_date_source": "archive.org-gh-repo",
@@ -23362,6 +24182,36 @@
     "original_url": "https://github.com/dwp/prototypes"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.rar-contributors-prototype",
+    "mirror_name": "dwp.rar-contributors-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.rar-contributors-prototype",
+    "name": "rar-contributors-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/rar-contributors-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.ref-data-services",
+    "mirror_name": "dwp.ref-data-services",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.ref-data-services",
+    "name": "ref-data-services",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/ref-data-services"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.relationships-prototype",
+    "mirror_name": "dwp.relationships-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.relationships-prototype",
+    "name": "relationships-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/relationships-prototype"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2021-04-16",
     "description": "Relationships Service Prototypes and Interaction Design",
@@ -23371,6 +24221,46 @@
     "name": "relationships-service-prototype",
     "org": "dwp",
     "original_url": "https://github.com/dwp/relationships-service-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.report-a-change-once",
+    "mirror_name": "dwp.report-a-change-once",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.report-a-change-once",
+    "name": "report-a-change-once",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/report-a-change-once"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.retirement-maintain",
+    "mirror_name": "dwp.retirement-maintain",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.retirement-maintain",
+    "name": "retirement-maintain",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/retirement-maintain"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.right-of-access-request",
+    "mirror_name": "dwp.right-of-access-request",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.right-of-access-request",
+    "name": "right-of-access-request",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/right-of-access-request"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "Prototype of the 'Send your fit note' service.",
+    "full_name": "uk-gov-mirror/dwp.send-fit-note",
+    "mirror_name": "dwp.send-fit-note",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.send-fit-note",
+    "name": "send-fit-note",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/send-fit-note"
   },
   {
     "approximate_date_source": "archive.org-gh-repo",
@@ -23384,6 +24274,26 @@
     "original_url": "https://github.com/dwp/send-fitnote-prototype"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.service-modernisation-concepts",
+    "mirror_name": "dwp.service-modernisation-concepts",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.service-modernisation-concepts",
+    "name": "service-modernisation-concepts",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/service-modernisation-concepts"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": "special rules end of life prototype",
+    "full_name": "uk-gov-mirror/dwp.srel-prototype",
+    "mirror_name": "dwp.srel-prototype",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.srel-prototype",
+    "name": "srel-prototype",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/srel-prototype"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2020-09-22",
     "description": "Simple shovel utility to move messages from S3 to Hbase with versioning",
@@ -23393,6 +24303,26 @@
     "name": "streaming-data-importer",
     "org": "dwp",
     "original_url": "https://github.com/dwp/streaming-data-importer"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.support-offers-referral-manage",
+    "mirror_name": "dwp.support-offers-referral-manage",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.support-offers-referral-manage",
+    "name": "support-offers-referral-manage",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/support-offers-referral-manage"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.suspense-investigation",
+    "mirror_name": "dwp.suspense-investigation",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.suspense-investigation",
+    "name": "suspense-investigation",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/suspense-investigation"
   },
   {
     "deleted_on": "2026-09-03",
@@ -23415,6 +24345,26 @@
     "original_url": "https://github.com/dwp/technow-dwp"
   },
   {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.tell-us-once",
+    "mirror_name": "dwp.tell-us-once",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.tell-us-once",
+    "name": "tell-us-once",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/tell-us-once"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.transcription-summarisation",
+    "mirror_name": "dwp.transcription-summarisation",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.transcription-summarisation",
+    "name": "transcription-summarisation",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/transcription-summarisation"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-09-12",
     "description": "Get Award Details Lambda code for UCFS Claimant API endpoint",
@@ -23435,6 +24385,16 @@
     "name": "ux-form-validation-prototype",
     "org": "dwp",
     "original_url": "https://github.com/dwp/ux-form-validation-prototype"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/dwp.wa-new-style-esa",
+    "mirror_name": "dwp.wa-new-style-esa",
+    "mirror_url": "https://github.com/uk-gov-mirror/dwp.wa-new-style-esa",
+    "name": "wa-new-style-esa",
+    "org": "dwp",
+    "original_url": "https://github.com/dwp/wa-new-style-esa"
   },
   {
     "deleted_on": "2026-09-03",
@@ -32612,6 +33572,16 @@
     "name": "laughing-fishstick",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/laughing-fishstick"
+  },
+  {
+    "deleted_on": "2026-12-21",
+    "description": null,
+    "full_name": "uk-gov-mirror/ministryofjustice.launchpad-prototype.replaced.2026-09-03",
+    "mirror_name": "ministryofjustice.launchpad-prototype.replaced.2026-09-03",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.launchpad-prototype.replaced.2026-09-03",
+    "name": "launchpad-prototype.replaced.2026-09-03",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/launchpad-prototype.replaced.2026-09-03"
   },
   {
     "deleted_on": "2026-10-16",
