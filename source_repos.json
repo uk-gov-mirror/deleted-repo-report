@@ -18375,6 +18375,36 @@
     "original_url": "https://github.com/communitiesuk/cdp_core"
   },
   {
+    "deleted_on": "2026-12-22",
+    "description": null,
+    "full_name": "uk-gov-mirror/communitiesuk.eip-ero-notifications-api",
+    "mirror_name": "communitiesuk.eip-ero-notifications-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/communitiesuk.eip-ero-notifications-api",
+    "name": "eip-ero-notifications-api",
+    "org": "communitiesuk",
+    "original_url": "https://github.com/communitiesuk/eip-ero-notifications-api"
+  },
+  {
+    "deleted_on": "2026-12-22",
+    "description": "EIP Voter Authority Certificate Print Services",
+    "full_name": "uk-gov-mirror/communitiesuk.eip-ero-print-api",
+    "mirror_name": "communitiesuk.eip-ero-print-api",
+    "mirror_url": "https://github.com/uk-gov-mirror/communitiesuk.eip-ero-print-api",
+    "name": "eip-ero-print-api",
+    "org": "communitiesuk",
+    "original_url": "https://github.com/communitiesuk/eip-ero-print-api"
+  },
+  {
+    "deleted_on": "2026-12-22",
+    "description": "A repository of shared GitHub Action workflows for EROP",
+    "full_name": "uk-gov-mirror/communitiesuk.eip-ero-shared-workflows",
+    "mirror_name": "communitiesuk.eip-ero-shared-workflows",
+    "mirror_url": "https://github.com/uk-gov-mirror/communitiesuk.eip-ero-shared-workflows",
+    "name": "eip-ero-shared-workflows",
+    "org": "communitiesuk",
+    "original_url": "https://github.com/communitiesuk/eip-ero-shared-workflows"
+  },
+  {
     "deleted_on": "2026-11-12",
     "description": "PDF renderer for Home Energy Model based BREL reports evidencing compliance with Part L of Building Regulations",
     "full_name": "uk-gov-mirror/communitiesuk.epb-ecaas-brel-report",
@@ -41031,6 +41061,16 @@
     "name": "wagtail-streamfield-index",
     "org": "nhsuk",
     "original_url": "https://github.com/nhsuk/wagtail-streamfield-index"
+  },
+  {
+    "deleted_on": "2026-12-22",
+    "description": null,
+    "full_name": "uk-gov-mirror/nisra-explore.area-explorer-2011",
+    "mirror_name": "nisra-explore.area-explorer-2011",
+    "mirror_url": "https://github.com/uk-gov-mirror/nisra-explore.area-explorer-2011",
+    "name": "area-explorer-2011",
+    "org": "nisra-explore",
+    "original_url": "https://github.com/nisra-explore/area-explorer-2011"
   },
   {
     "approximate_date_source": "archive.org-gh-repo",

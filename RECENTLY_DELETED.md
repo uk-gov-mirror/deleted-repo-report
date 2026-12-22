@@ -6,6 +6,10 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [communitiesuk](https://github.com/communitiesuk) | [`eip-ero-notifications-api`](https://github.com/uk-gov-mirror/communitiesuk.eip-ero-notifications-api) |  | 2026-12-22 |
+| [communitiesuk](https://github.com/communitiesuk) | [`eip-ero-print-api`](https://github.com/uk-gov-mirror/communitiesuk.eip-ero-print-api) | EIP Voter Authority Certificate Print Services | 2026-12-22 |
+| [communitiesuk](https://github.com/communitiesuk) | [`eip-ero-shared-workflows`](https://github.com/uk-gov-mirror/communitiesuk.eip-ero-shared-workflows) | A repository of shared GitHub Action workflows for EROP | 2026-12-22 |
+| [nisra-explore](https://github.com/nisra-explore) | [`area-explorer-2011`](https://github.com/uk-gov-mirror/nisra-explore.area-explorer-2011) |  | 2026-12-22 |
 | [dwp](https://github.com/dwp) | [`ability-to-pay-prototype`](https://github.com/uk-gov-mirror/dwp.ability-to-pay-prototype) |  | 2026-12-21 |
 | [dwp](https://github.com/dwp) | [`access-to-work-internal`](https://github.com/uk-gov-mirror/dwp.access-to-work-internal) |  | 2026-12-21 |
 | [dwp](https://github.com/dwp) | [`access-to-work-prototype`](https://github.com/uk-gov-mirror/dwp.access-to-work-prototype) | This prototype is for the Access to Work (AtW) service, showing the latest designs and functionality for the service. | 2026-12-21 |
@@ -1002,7 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`br-ch-api`](https://github.com/uk-gov-mirror/ONSdigital.br-ch-api) | Supports retrieval of Companies House (Company Registration) admin data. | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`br-paye-api`](https://github.com/uk-gov-mirror/ONSdigital.br-paye-api) | Supports retrieval of Paye As You Earn (PAYE) admin data. | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`br-schema`](https://github.com/uk-gov-mirror/ONSdigital.br-schema) | Database schema and search index creation for the Business Register (BR) | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`br-test-data`](https://github.com/uk-gov-mirror/ONSdigital.br-test-data) | Synthetic data for testing the business register | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`br-unit-api`](https://github.com/uk-gov-mirror/ONSdigital.br-unit-api) |  | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`br-vat-api`](https://github.com/uk-gov-mirror/ONSdigital.br-vat-api) | API for Business Register VAT data | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`business-index-bulk-ui`](https://github.com/uk-gov-mirror/ONSdigital.business-index-bulk-ui) | User Interface to generate a file of bulk match or bulk query requests for submission to the business index bulk request service | 2026-10-27 |
