@@ -729,6 +729,16 @@
     "original_url": "https://github.com/DFE-Digital/dau-rise-universal-hubs"
   },
   {
+    "deleted_on": "2026-12-23",
+    "description": null,
+    "full_name": "uk-gov-mirror/DFE-Digital.dau-sssr-pipeline-daily-run",
+    "mirror_name": "DFE-Digital.dau-sssr-pipeline-daily-run",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.dau-sssr-pipeline-daily-run",
+    "name": "dau-sssr-pipeline-daily-run",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/dau-sssr-pipeline-daily-run"
+  },
+  {
     "deleted_on": "2026-09-03",
     "description": null,
     "full_name": "uk-gov-mirror/DFE-Digital.dauPortalTools.replaced.2026-09-03",
@@ -801,6 +811,16 @@
     "name": "funding-service-cfs-backend",
     "org": "DFE-Digital",
     "original_url": "https://github.com/DFE-Digital/funding-service-cfs-backend"
+  },
+  {
+    "deleted_on": "2026-12-23",
+    "description": "The web application for the Calculate Funding Service (CFS), providing users with a user-friendly interface to manage funding specifications, calculations, datasets, providers, approvals, and releases.",
+    "full_name": "uk-gov-mirror/DFE-Digital.funding-service-cfs-frontend",
+    "mirror_name": "DFE-Digital.funding-service-cfs-frontend",
+    "mirror_url": "https://github.com/uk-gov-mirror/DFE-Digital.funding-service-cfs-frontend",
+    "name": "funding-service-cfs-frontend",
+    "org": "DFE-Digital",
+    "original_url": "https://github.com/DFE-Digital/funding-service-cfs-frontend"
   },
   {
     "deleted_on": "2026-10-27",
@@ -29879,6 +29899,16 @@
     "original_url": "https://github.com/ministryofjustice/cloud-platform-terraform-upgrade"
   },
   {
+    "deleted_on": "2026-12-23",
+    "description": "Streamlit dashboard for analysing the AWS Cost Optimisation Hub recommendations",
+    "full_name": "uk-gov-mirror/ministryofjustice.coat-coh-exploratory-analysis",
+    "mirror_name": "ministryofjustice.coat-coh-exploratory-analysis",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.coat-coh-exploratory-analysis",
+    "name": "coat-coh-exploratory-analysis",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/coat-coh-exploratory-analysis"
+  },
+  {
     "deleted_on": "2026-08-22",
     "description": "Application to proxy requests to the Community API and authenticate based on OAuth roles.",
     "full_name": "uk-gov-mirror/ministryofjustice.community-proxy",
@@ -32553,6 +32583,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-registers-to-nomis-update"
   },
   {
+    "deleted_on": "2026-12-23",
+    "description": "A repository to validate the new renovate configs",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-renovate-config-validation",
+    "mirror_name": "ministryofjustice.hmpps-renovate-config-validation",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-renovate-config-validation",
+    "name": "hmpps-renovate-config-validation",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-renovate-config-validation"
+  },
+  {
     "deleted_on": "2026-11-11",
     "description": "A service for resettlement passport  to prepare prisoner for release proof of concept",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-resettlement-passport-api",
@@ -33715,6 +33755,66 @@
     "original_url": "https://github.com/ministryofjustice/modernisation-platform-slackbot"
   },
   {
+    "deleted_on": "2026-12-23",
+    "description": "Module offers various WAF rules in AWS as a module and custom ones such as IP Address blocking from an ssm parameter, as well as AWS managed ones. \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-aws-waf",
+    "mirror_name": "ministryofjustice.modernisation-platform-terraform-aws-waf",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-aws-waf",
+    "name": "modernisation-platform-terraform-aws-waf",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/modernisation-platform-terraform-aws-waf"
+  },
+  {
+    "deleted_on": "2026-12-23",
+    "description": "Module for enabling and configuring common baseline services such as SecurityHub \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-baselines",
+    "mirror_name": "ministryofjustice.modernisation-platform-terraform-baselines",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-baselines",
+    "name": "modernisation-platform-terraform-baselines",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/modernisation-platform-terraform-baselines"
+  },
+  {
+    "deleted_on": "2026-12-23",
+    "description": "Module for creating an IAM role that can be assumed from another account \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-cross-account-access",
+    "mirror_name": "ministryofjustice.modernisation-platform-terraform-cross-account-access",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-cross-account-access",
+    "name": "modernisation-platform-terraform-cross-account-access",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/modernisation-platform-terraform-cross-account-access"
+  },
+  {
+    "deleted_on": "2026-12-23",
+    "description": "Module for creating organizational units and accounts within AWS Organizations from JSON files \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-environments",
+    "mirror_name": "ministryofjustice.modernisation-platform-terraform-environments",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-environments",
+    "name": "modernisation-platform-terraform-environments",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/modernisation-platform-terraform-environments"
+  },
+  {
+    "deleted_on": "2026-12-23",
+    "description": "Module for creating defined IAM users as superadmins \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-iam-superadmins",
+    "mirror_name": "ministryofjustice.modernisation-platform-terraform-iam-superadmins",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-iam-superadmins",
+    "name": "modernisation-platform-terraform-iam-superadmins",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/modernisation-platform-terraform-iam-superadmins"
+  },
+  {
+    "deleted_on": "2026-12-23",
+    "description": "Repository for the Modernisation Platform user interface codebase \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.modernisation-platform-ui",
+    "mirror_name": "ministryofjustice.modernisation-platform-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-ui",
+    "name": "modernisation-platform-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/modernisation-platform-ui"
+  },
+  {
     "approximate_date_source": "last-git-activity",
     "deleted_on": "2021-04-09",
     "description": "Gov.UK Prototype Kit. This repository is defined and managed in Terraform",
@@ -33764,6 +33864,16 @@
     "name": "moj-simple-jwt-auth",
     "org": "ministryofjustice",
     "original_url": "https://github.com/ministryofjustice/moj-simple-jwt-auth"
+  },
+  {
+    "deleted_on": "2026-12-23",
+    "description": "Periodic audit-log-driven sync of GitHub teams to AWS IAM Identity Center (poller + Terraform module) \u2022 This repository is defined and managed in Terraform",
+    "full_name": "uk-gov-mirror/ministryofjustice.moj-terraform-github-periodic-sync",
+    "mirror_name": "ministryofjustice.moj-terraform-github-periodic-sync",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.moj-terraform-github-periodic-sync",
+    "name": "moj-terraform-github-periodic-sync",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/moj-terraform-github-periodic-sync"
   },
   {
     "deleted_on": "2026-11-19",

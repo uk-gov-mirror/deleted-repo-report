@@ -1,6 +1,6 @@
 # Deleted UK Government code repositories
 
-Total deleted repositories: **4103**
+Total deleted repositories: **4114**
 Organisations affected: **106**
 
 See [RECENTLY_DELETED.md](RECENTLY_DELETED.md) for the most recently deleted repositories.
@@ -10,7 +10,7 @@ xychart-beta
     title "Repositories deleted per month"
     x-axis ["2020", "​​", "​​​", "​​​​", "​​​​​", "​​​​​​", "​​​​​​​", "​​​​​​​​", "​​​​​​​​​", "​​​​​​​​​​", "​​​​​​​​​​​", "​​​​​​​​​​​​", "2021", "​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​", "2022", "​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2023", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2024", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2025", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "2026", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​", "​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"]
     y-axis "Deleted repos"
-    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1257, 510, 388]
+    bar [1, 4, 1, 4, 2, 0, 9, 5, 133, 99, 132, 98, 79, 32, 49, 76, 13, 20, 12, 6, 7, 1, 15, 4, 6, 5, 3, 9, 17, 9, 2, 4, 3, 0, 0, 1, 29, 5, 3, 2, 5, 2, 0, 1, 1, 2, 4, 13, 22, 3, 3, 4, 6, 6, 8, 6, 4, 4, 5, 6, 2, 13, 9, 10, 5, 11, 12, 14, 10, 16, 23, 2, 2, 12, 5, 40, 206, 0, 2, 229, 272, 1257, 510, 399]
 ```
 
 Deleted dates with a \* are approximate, inferred from the last commit or archive.org snapshot. This is the last date we know it was available.
@@ -18,18 +18,18 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | Organisation | Deleted Repos | % Deleted |
 | --- | ---: | ---: |
 | [ONSdigital](https://github.com/ONSdigital) | [**1098**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ONSdigital.%22) | 90.7% |
-| [ministryofjustice](https://github.com/ministryofjustice) | [**621**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 36.1% |
+| [ministryofjustice](https://github.com/ministryofjustice) | [**630**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ministryofjustice.%22) | 37.0% |
 | [nhsdigital](https://github.com/nhsdigital) | [**275**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22nhsdigital.%22) | 62.2% |
 | [hmrc](https://github.com/hmrc) | [**226**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22hmrc.%22) | 10.9% |
-| [defra](https://github.com/defra) | [**203**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.3% |
+| [defra](https://github.com/defra) | [**203**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra.%22) | 9.2% |
 | [SkillsFundingAgency](https://github.com/SkillsFundingAgency) | [**155**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22SkillsFundingAgency.%22) | 22.5% |
 | [informatics-lab](https://github.com/informatics-lab) | [**154**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22informatics-lab.%22) | 100.0% |
 | [dwp](https://github.com/dwp) | [**143**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22dwp.%22) | 20.5% |
 | [UKHomeOffice](https://github.com/UKHomeOffice) | [**118**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22UKHomeOffice.%22) | 8.7% |
 | [defra-design](https://github.com/defra-design) | [**104**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22defra-design.%22) | 70.3% |
 | [cabinetoffice](https://github.com/cabinetoffice) | [**68**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22cabinetoffice.%22) | 69.4% |
+| [DFE-Digital](https://github.com/DFE-Digital) | [**66**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 7.0% |
 | [moj-analytical-services](https://github.com/moj-analytical-services) | [**65**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22moj-analytical-services.%22) | 78.3% |
-| [DFE-Digital](https://github.com/DFE-Digital) | [**64**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22DFE-Digital.%22) | 6.8% |
 | [CPS-Innovation](https://github.com/CPS-Innovation) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22CPS-Innovation.%22) | 100.0% |
 | [companieshouse](https://github.com/companieshouse) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22companieshouse.%22) | 6.6% |
 | [ukwa](https://github.com/ukwa) | [**47**](https://github.com/orgs/uk-gov-mirror/repositories?q=mirror%3Afalse+fork%3Afalse+archived%3Afalse+%22ukwa.%22) | 46.1% |
@@ -1227,10 +1227,19 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`blaise-pubsub-functions`](https://github.com/uk-gov-mirror/ONSdigital.blaise-pubsub-functions) |  | 2020-08-28* |
 | [`takeon-ServerlessUI-multiplescreens`](https://github.com/uk-gov-mirror/ONSdigital.takeon-ServerlessUI-multiplescreens) |  |  |
 
-## [ministryofjustice](https://github.com/ministryofjustice) (621)
+## [ministryofjustice](https://github.com/ministryofjustice) (630)
 
 | Repository | Description | Deleted On |
 | --- | --- | --- |
+| [`coat-coh-exploratory-analysis`](https://github.com/uk-gov-mirror/ministryofjustice.coat-coh-exploratory-analysis) | Streamlit dashboard for analysing the AWS Cost Optimisation Hub recommendations | 2026-12-23 |
+| [`hmpps-renovate-config-validation`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-renovate-config-validation) | A repository to validate the new renovate configs | 2026-12-23 |
+| [`modernisation-platform-terraform-aws-waf`](https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-aws-waf) | Module offers various WAF rules in AWS as a module and custom ones such as IP Address blocking from an ssm parameter, as well as AWS managed ones. • This repository is defined and managed in Terraform | 2026-12-23 |
+| [`modernisation-platform-terraform-baselines`](https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-baselines) | Module for enabling and configuring common baseline services such as SecurityHub • This repository is defined and managed in Terraform | 2026-12-23 |
+| [`modernisation-platform-terraform-cross-account-access`](https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-cross-account-access) | Module for creating an IAM role that can be assumed from another account • This repository is defined and managed in Terraform | 2026-12-23 |
+| [`modernisation-platform-terraform-environments`](https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-environments) | Module for creating organizational units and accounts within AWS Organizations from JSON files • This repository is defined and managed in Terraform | 2026-12-23 |
+| [`modernisation-platform-terraform-iam-superadmins`](https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-terraform-iam-superadmins) | Module for creating defined IAM users as superadmins • This repository is defined and managed in Terraform | 2026-12-23 |
+| [`modernisation-platform-ui`](https://github.com/uk-gov-mirror/ministryofjustice.modernisation-platform-ui) | Repository for the Modernisation Platform user interface codebase • This repository is defined and managed in Terraform | 2026-12-23 |
+| [`moj-terraform-github-periodic-sync`](https://github.com/uk-gov-mirror/ministryofjustice.moj-terraform-github-periodic-sync) | Periodic audit-log-driven sync of GitHub teams to AWS IAM Identity Center (poller + Terraform module) • This repository is defined and managed in Terraform | 2026-12-23 |
 | [`launchpad-prototype.replaced.2026-09-03`](https://github.com/uk-gov-mirror/ministryofjustice.launchpad-prototype.replaced.2026-09-03) |  | 2026-12-21 |
 | [`whereabouts-api`](https://github.com/uk-gov-mirror/ministryofjustice.whereabouts-api) |  | 2026-12-19 |
 | [`hmpps-pfs-web-analytics`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-pfs-web-analytics) |  | 2026-12-18 |
@@ -3344,6 +3353,77 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`ova-veteransportal-prototype`](https://github.com/uk-gov-mirror/cabinetoffice.ova-veteransportal-prototype) | ova- office of veterans Affairs portal prototype | 2026-11-28 |
 | [`cabinetoffice.github.io`](https://github.com/uk-gov-mirror/cabinetoffice.cabinetoffice.github.io) | Guidance and policy from Cabinet Office Digital | 2020-12-02* |
 
+## [DFE-Digital](https://github.com/DFE-Digital) (66)
+
+| Repository | Description | Deleted On |
+| --- | --- | --- |
+| [`dau-sssr-pipeline-daily-run`](https://github.com/uk-gov-mirror/DFE-Digital.dau-sssr-pipeline-daily-run) |  | 2026-12-23 |
+| [`funding-service-cfs-frontend`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-cfs-frontend) | The web application for the Calculate Funding Service (CFS), providing users with a user-friendly interface to manage funding specifications, calculations, datasets, providers, approvals, and releases. | 2026-12-23 |
+| [`API-SIP-SharePointOnline`](https://github.com/uk-gov-mirror/DFE-Digital.API-SIP-SharePointOnline) |  | 2026-12-15 |
+| [`architecture-manual`](https://github.com/uk-gov-mirror/DFE-Digital.architecture-manual) | The new manual for architecture in DfE | 2026-12-10 |
+| [`terraform-linting-actions`](https://github.com/uk-gov-mirror/DFE-Digital.terraform-linting-actions) |  | 2026-12-10 |
+| [`compass`](https://github.com/uk-gov-mirror/DFE-Digital.compass) | Central Operation performance and compliance reporting product | 2026-12-05 |
+| [`funding-service-fcs`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs) | funding-service-fcs | 2026-12-04 |
+| [`funding-service-fcs-crm-data-export`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-crm-data-export) | FCS CRM Data Export  | 2026-12-04 |
+| [`funding-service-fcs-devops`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-devops) |  | 2026-12-04 |
+| [`funding-service-fcs-tools`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-tools) | FCS Tool Repo | 2026-12-04 |
+| [`test-prototype.replaced.2026-09-03`](https://github.com/uk-gov-mirror/DFE-Digital.test-prototype.replaced.2026-09-03) | A prototype for testing Cloud Platform's OIDC implementation | 2026-11-27 |
+| [`funding-service-fcs.replaced.2026-11-13`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs.replaced.2026-11-13) | The Funding Calculation Service (FCS) supports the management, calculation, allocation, and administration of funding and contracts across the Funding & Contracts platform. | 2026-11-14 |
+| [`funding-service-cfs-backend`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-cfs-backend) | Backend services for the Calculate Funding platform, responsible for funding calculations, orchestration, and related APIs. | 2026-10-28 |
+| [`funding-service-df-bdd-playwright-tests`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-bdd-playwright-tests) |  | 2026-10-27 |
+| [`funding-service-df-dc-api`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-api) | .NET 8 Web API for secure document management in the DF system. Features automated virus scanning before uploading to Azure Blob Storage, secure retrieval/download endpoints, and upload status tracking. Protected by FAUPI APIM Gateway for enterprise-grade security. | 2026-10-27 |
+| [`funding-service-df-dc-datastore-func`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-datastore-func) |  | 2026-10-27 |
+| [`funding-service-df-dc-fileshifter-func`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-fileshifter-func) |  | 2026-10-27 |
+| [`funding-service-df-dc-shared-infrastructure`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-shared-infrastructure) |  | 2026-10-27 |
+| [`funding-service-df-external-api`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-external-api) | The core backend API for the Digital Form Builder, serving as a secure bridge between the frontend builder and the SQL database. Designed to scale and handle heavy user request loads, it manages authentication and request authorization. Hosted behind a Web Application Firewall (WAF) to ensure high availability and robust security. | 2026-10-27 |
+| [`funding-service-df-formbuilder`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-formbuilder) | Digital Forms Builder for creating advanced HTML-based data collection forms. Features dynamic page repetition, conditional logic routing, automated calculations, and file upload support. Used to gather funding and compliance data from schools and service providers through streamlined, interactive online forms. | 2026-10-27 |
+| [`funding-service-df-selenium-testing`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-selenium-testing) |  | 2026-10-27 |
+| [`funding-service-df-shared-infrastructure`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-shared-infrastructure) |  | 2026-10-27 |
+| [`funding-service-df-submissions-func`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-submissions-func) |  | 2026-10-27 |
+| [`ConsoleAppBQTest`](https://github.com/uk-gov-mirror/DFE-Digital.ConsoleAppBQTest) |  | 2026-09-29 |
+| [`find-information-products-services-frontend`](https://github.com/uk-gov-mirror/DFE-Digital.find-information-products-services-frontend) |  | 2026-09-29 |
+| [`dau-rise-universal-hubs`](https://github.com/uk-gov-mirror/DFE-Digital.dau-rise-universal-hubs) |  | 2026-09-09 |
+| [`dauPortalTools.replaced.2026-09-03`](https://github.com/uk-gov-mirror/DFE-Digital.dauPortalTools.replaced.2026-09-03) |  | 2026-09-03 |
+| [`login.dfe.validation.replaced.2026-09-03`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.validation.replaced.2026-09-03) |  | 2026-09-03 |
+| [`deprecated-login.dfe.saml-proxy`](https://github.com/uk-gov-mirror/DFE-Digital.deprecated-login.dfe.saml-proxy) | SAML proxy for use in the login.dfe service | 2026-04-28* |
+| [`login.dfe.applications`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.applications) | API for application consuming DfE Sign-in | 2026-04-28* |
+| [`login.dfe.devices`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.devices) | API for managing devices and validating user entered codes for devices | 2026-04-28* |
+| [`login.dfe.directories`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.directories) | Directories API for the login.dfe service | 2026-04-28* |
+| [`login.dfe.examples.angular-1x`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.examples.angular-1x) | Angular 1.x sample client | 2026-04-28* |
+| [`login.dfe.help`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.help) | User help section of DfE Sign-in | 2026-04-28* |
+| [`login.dfe.idams-dsi-migration`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.idams-dsi-migration) | This repo will hold the deployment artifacts, pipeline templates for the IDAMS-DSI Migration work | 2026-04-28* |
+| [`login.dfe.infrastructure`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.infrastructure) | DfE-Signin Azure infrastructure automation using ARM templates | 2026-04-28* |
+| [`login.dfe.manage`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.manage) | Login.DfE relying party for "Service Owners" to provision/manage DfE Sign-in details.  | 2026-04-28* |
+| [`login.dfe.node-boilerplate`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.node-boilerplate) | Boiler plate project for node projects | 2026-04-28* |
+| [`login.dfe.org-management.web`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.org-management.web) |  | 2026-04-28* |
+| [`login.dfe.organisations`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.organisations) |  | 2026-04-28* |
+| [`login.dfe.osa-api`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.osa-api) |  | 2026-04-28* |
+| [`login.dfe.portal`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.portal) | Portal client application for login.dfe | 2026-04-28* |
+| [`login.dfe.public-api`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.public-api) | API for external consumers to interact with DfE login | 2026-04-28* |
+| [`login.dfe.sa`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.sa) | Landing page to replace old Secure Access urls | 2026-04-28* |
+| [`login.dfe.samlclient`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.samlclient) | Example SAML client to connect to DfE Login SAML Proxy | 2026-04-28* |
+| [`login.dfe.search`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.search) | API for searching aggregated data with DfE Sign-in | 2026-04-28* |
+| [`login.dfe.services`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.services) | DfE Service launch pad | 2026-04-28* |
+| [`login.dfe.support`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.support) | Application for support staff to service user requests | 2026-04-28* |
+| [`dsi-platform`](https://github.com/uk-gov-mirror/DFE-Digital.dsi-platform) | This repository contains various projects to support the DfE Sign-in platform. | 2025-08-28* |
+| [`tra-backstage-poc`](https://github.com/uk-gov-mirror/DFE-Digital.tra-backstage-poc) |  | 2024-11-14* |
+| [`ey-reform-prototype`](https://github.com/uk-gov-mirror/DFE-Digital.ey-reform-prototype) |  | 2023-11-14* |
+| [`login.dfe.saml-assertions`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.saml-assertions) |  | 2023-02-05* |
+| [`ghbfs-cms-prototype`](https://github.com/uk-gov-mirror/DFE-Digital.ghbfs-cms-prototype) |  | 2022-09-30* |
+| [`login.dfe.org-management.api`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.org-management.api) |  | 2021-08-10* |
+| [`review-school-college-data`](https://github.com/uk-gov-mirror/DFE-Digital.review-school-college-data) | Department for Education's Review My School or College Data (RSCD) service (Private beta) | 2021-07-06* |
+| [`get-into-teaching-design-history`](https://github.com/uk-gov-mirror/DFE-Digital.get-into-teaching-design-history) | Design history for Get Into Teaching Website | 2021-05-06* |
+| [`login.dfe.saml-proxy`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.saml-proxy) | Thin proxy OIDC->SAML wrapper | 2021-04-28* |
+| [`login.dfe.saml.proxy`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.saml.proxy) |  | 2021-04-09* |
+| [`school-experience-env-dashboard`](https://github.com/uk-gov-mirror/DFE-Digital.school-experience-env-dashboard) |  | 2020-12-21* |
+| [`login.dfe.ncs-uis`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.ncs-uis) | A repo for the new UI for NCS | 2020-12-14* |
+| [`dfe-developer-tech-tests`](https://github.com/uk-gov-mirror/DFE-Digital.dfe-developer-tech-tests) |  | 2020-11-18* |
+| [`search-and-compare-language-prototype`](https://github.com/uk-gov-mirror/DFE-Digital.search-and-compare-language-prototype) |  | 2020-10-30* |
+| [`claim-interface-restructure`](https://github.com/uk-gov-mirror/DFE-Digital.claim-interface-restructure) |  | 2020-10-25* |
+| [`content-designer-training`](https://github.com/uk-gov-mirror/DFE-Digital.content-designer-training) | This is intended for training content designers to use Git, ignore it! | 2020-09-19* |
+| [`login.dfe.uptime-test`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.uptime-test) |  | 2020-09-10* |
+| [`school-jobs-offline`](https://github.com/uk-gov-mirror/DFE-Digital.school-jobs-offline) | Static error page for Teaching Jobs served by https://github.com/DFE-Digital/teacher-vacancy-service | 2020-09-08* |
+
 ## [moj-analytical-services](https://github.com/moj-analytical-services) (65)
 
 | Repository | Description | Deleted On |
@@ -3413,75 +3493,6 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [`matrixbooking`](https://github.com/uk-gov-mirror/moj-analytical-services.matrixbooking) | Analysis of the matrixbooking dataset | 2020-11-03* |
 | [`occupeye_shiny_app`](https://github.com/uk-gov-mirror/moj-analytical-services.occupeye_shiny_app) |  | 2020-10-19* |
 | [`sr_prioritisation_chart`](https://github.com/uk-gov-mirror/moj-analytical-services.sr_prioritisation_chart) |  | 2020-09-12* |
-
-## [DFE-Digital](https://github.com/DFE-Digital) (64)
-
-| Repository | Description | Deleted On |
-| --- | --- | --- |
-| [`API-SIP-SharePointOnline`](https://github.com/uk-gov-mirror/DFE-Digital.API-SIP-SharePointOnline) |  | 2026-12-15 |
-| [`architecture-manual`](https://github.com/uk-gov-mirror/DFE-Digital.architecture-manual) | The new manual for architecture in DfE | 2026-12-10 |
-| [`terraform-linting-actions`](https://github.com/uk-gov-mirror/DFE-Digital.terraform-linting-actions) |  | 2026-12-10 |
-| [`compass`](https://github.com/uk-gov-mirror/DFE-Digital.compass) | Central Operation performance and compliance reporting product | 2026-12-05 |
-| [`funding-service-fcs`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs) | funding-service-fcs | 2026-12-04 |
-| [`funding-service-fcs-crm-data-export`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-crm-data-export) | FCS CRM Data Export  | 2026-12-04 |
-| [`funding-service-fcs-devops`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-devops) |  | 2026-12-04 |
-| [`funding-service-fcs-tools`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs-tools) | FCS Tool Repo | 2026-12-04 |
-| [`test-prototype.replaced.2026-09-03`](https://github.com/uk-gov-mirror/DFE-Digital.test-prototype.replaced.2026-09-03) | A prototype for testing Cloud Platform's OIDC implementation | 2026-11-27 |
-| [`funding-service-fcs.replaced.2026-11-13`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-fcs.replaced.2026-11-13) | The Funding Calculation Service (FCS) supports the management, calculation, allocation, and administration of funding and contracts across the Funding & Contracts platform. | 2026-11-14 |
-| [`funding-service-cfs-backend`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-cfs-backend) | Backend services for the Calculate Funding platform, responsible for funding calculations, orchestration, and related APIs. | 2026-10-28 |
-| [`funding-service-df-bdd-playwright-tests`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-bdd-playwright-tests) |  | 2026-10-27 |
-| [`funding-service-df-dc-api`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-api) | .NET 8 Web API for secure document management in the DF system. Features automated virus scanning before uploading to Azure Blob Storage, secure retrieval/download endpoints, and upload status tracking. Protected by FAUPI APIM Gateway for enterprise-grade security. | 2026-10-27 |
-| [`funding-service-df-dc-datastore-func`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-datastore-func) |  | 2026-10-27 |
-| [`funding-service-df-dc-fileshifter-func`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-fileshifter-func) |  | 2026-10-27 |
-| [`funding-service-df-dc-shared-infrastructure`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-dc-shared-infrastructure) |  | 2026-10-27 |
-| [`funding-service-df-external-api`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-external-api) | The core backend API for the Digital Form Builder, serving as a secure bridge between the frontend builder and the SQL database. Designed to scale and handle heavy user request loads, it manages authentication and request authorization. Hosted behind a Web Application Firewall (WAF) to ensure high availability and robust security. | 2026-10-27 |
-| [`funding-service-df-formbuilder`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-formbuilder) | Digital Forms Builder for creating advanced HTML-based data collection forms. Features dynamic page repetition, conditional logic routing, automated calculations, and file upload support. Used to gather funding and compliance data from schools and service providers through streamlined, interactive online forms. | 2026-10-27 |
-| [`funding-service-df-selenium-testing`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-selenium-testing) |  | 2026-10-27 |
-| [`funding-service-df-shared-infrastructure`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-shared-infrastructure) |  | 2026-10-27 |
-| [`funding-service-df-submissions-func`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-df-submissions-func) |  | 2026-10-27 |
-| [`ConsoleAppBQTest`](https://github.com/uk-gov-mirror/DFE-Digital.ConsoleAppBQTest) |  | 2026-09-29 |
-| [`find-information-products-services-frontend`](https://github.com/uk-gov-mirror/DFE-Digital.find-information-products-services-frontend) |  | 2026-09-29 |
-| [`dau-rise-universal-hubs`](https://github.com/uk-gov-mirror/DFE-Digital.dau-rise-universal-hubs) |  | 2026-09-09 |
-| [`dauPortalTools.replaced.2026-09-03`](https://github.com/uk-gov-mirror/DFE-Digital.dauPortalTools.replaced.2026-09-03) |  | 2026-09-03 |
-| [`login.dfe.validation.replaced.2026-09-03`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.validation.replaced.2026-09-03) |  | 2026-09-03 |
-| [`deprecated-login.dfe.saml-proxy`](https://github.com/uk-gov-mirror/DFE-Digital.deprecated-login.dfe.saml-proxy) | SAML proxy for use in the login.dfe service | 2026-04-28* |
-| [`login.dfe.applications`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.applications) | API for application consuming DfE Sign-in | 2026-04-28* |
-| [`login.dfe.devices`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.devices) | API for managing devices and validating user entered codes for devices | 2026-04-28* |
-| [`login.dfe.directories`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.directories) | Directories API for the login.dfe service | 2026-04-28* |
-| [`login.dfe.examples.angular-1x`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.examples.angular-1x) | Angular 1.x sample client | 2026-04-28* |
-| [`login.dfe.help`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.help) | User help section of DfE Sign-in | 2026-04-28* |
-| [`login.dfe.idams-dsi-migration`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.idams-dsi-migration) | This repo will hold the deployment artifacts, pipeline templates for the IDAMS-DSI Migration work | 2026-04-28* |
-| [`login.dfe.infrastructure`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.infrastructure) | DfE-Signin Azure infrastructure automation using ARM templates | 2026-04-28* |
-| [`login.dfe.manage`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.manage) | Login.DfE relying party for "Service Owners" to provision/manage DfE Sign-in details.  | 2026-04-28* |
-| [`login.dfe.node-boilerplate`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.node-boilerplate) | Boiler plate project for node projects | 2026-04-28* |
-| [`login.dfe.org-management.web`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.org-management.web) |  | 2026-04-28* |
-| [`login.dfe.organisations`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.organisations) |  | 2026-04-28* |
-| [`login.dfe.osa-api`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.osa-api) |  | 2026-04-28* |
-| [`login.dfe.portal`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.portal) | Portal client application for login.dfe | 2026-04-28* |
-| [`login.dfe.public-api`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.public-api) | API for external consumers to interact with DfE login | 2026-04-28* |
-| [`login.dfe.sa`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.sa) | Landing page to replace old Secure Access urls | 2026-04-28* |
-| [`login.dfe.samlclient`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.samlclient) | Example SAML client to connect to DfE Login SAML Proxy | 2026-04-28* |
-| [`login.dfe.search`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.search) | API for searching aggregated data with DfE Sign-in | 2026-04-28* |
-| [`login.dfe.services`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.services) | DfE Service launch pad | 2026-04-28* |
-| [`login.dfe.support`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.support) | Application for support staff to service user requests | 2026-04-28* |
-| [`dsi-platform`](https://github.com/uk-gov-mirror/DFE-Digital.dsi-platform) | This repository contains various projects to support the DfE Sign-in platform. | 2025-08-28* |
-| [`tra-backstage-poc`](https://github.com/uk-gov-mirror/DFE-Digital.tra-backstage-poc) |  | 2024-11-14* |
-| [`ey-reform-prototype`](https://github.com/uk-gov-mirror/DFE-Digital.ey-reform-prototype) |  | 2023-11-14* |
-| [`login.dfe.saml-assertions`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.saml-assertions) |  | 2023-02-05* |
-| [`ghbfs-cms-prototype`](https://github.com/uk-gov-mirror/DFE-Digital.ghbfs-cms-prototype) |  | 2022-09-30* |
-| [`login.dfe.org-management.api`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.org-management.api) |  | 2021-08-10* |
-| [`review-school-college-data`](https://github.com/uk-gov-mirror/DFE-Digital.review-school-college-data) | Department for Education's Review My School or College Data (RSCD) service (Private beta) | 2021-07-06* |
-| [`get-into-teaching-design-history`](https://github.com/uk-gov-mirror/DFE-Digital.get-into-teaching-design-history) | Design history for Get Into Teaching Website | 2021-05-06* |
-| [`login.dfe.saml-proxy`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.saml-proxy) | Thin proxy OIDC->SAML wrapper | 2021-04-28* |
-| [`login.dfe.saml.proxy`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.saml.proxy) |  | 2021-04-09* |
-| [`school-experience-env-dashboard`](https://github.com/uk-gov-mirror/DFE-Digital.school-experience-env-dashboard) |  | 2020-12-21* |
-| [`login.dfe.ncs-uis`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.ncs-uis) | A repo for the new UI for NCS | 2020-12-14* |
-| [`dfe-developer-tech-tests`](https://github.com/uk-gov-mirror/DFE-Digital.dfe-developer-tech-tests) |  | 2020-11-18* |
-| [`search-and-compare-language-prototype`](https://github.com/uk-gov-mirror/DFE-Digital.search-and-compare-language-prototype) |  | 2020-10-30* |
-| [`claim-interface-restructure`](https://github.com/uk-gov-mirror/DFE-Digital.claim-interface-restructure) |  | 2020-10-25* |
-| [`content-designer-training`](https://github.com/uk-gov-mirror/DFE-Digital.content-designer-training) | This is intended for training content designers to use Git, ignore it! | 2020-09-19* |
-| [`login.dfe.uptime-test`](https://github.com/uk-gov-mirror/DFE-Digital.login.dfe.uptime-test) |  | 2020-09-10* |
-| [`school-jobs-offline`](https://github.com/uk-gov-mirror/DFE-Digital.school-jobs-offline) | Static error page for Teaching Jobs served by https://github.com/DFE-Digital/teacher-vacancy-service | 2020-09-08* |
 
 ## [CPS-Innovation](https://github.com/CPS-Innovation) (47)
 
