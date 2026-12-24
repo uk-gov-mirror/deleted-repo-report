@@ -6,6 +6,7 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 
 | Organisation | Repository | Description | Deleted On |
 | --- | --- | --- | --- |
+| [ministryofjustice](https://github.com/ministryofjustice) | [`hmpps-probation-supervision-early-termination-ui`](https://github.com/uk-gov-mirror/ministryofjustice.hmpps-probation-supervision-early-termination-ui) | Interface for early termination from MPOP. (bootstrapped 2026-09-21) | 2026-12-24 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`dau-sssr-pipeline-daily-run`](https://github.com/uk-gov-mirror/DFE-Digital.dau-sssr-pipeline-daily-run) |  | 2026-12-23 |
 | [DFE-Digital](https://github.com/DFE-Digital) | [`funding-service-cfs-frontend`](https://github.com/uk-gov-mirror/DFE-Digital.funding-service-cfs-frontend) | The web application for the Calculate Funding Service (CFS), providing users with a user-friendly interface to manage funding specifications, calculations, datasets, providers, approvals, and releases. | 2026-12-23 |
 | [ministryofjustice](https://github.com/ministryofjustice) | [`coat-coh-exploratory-analysis`](https://github.com/uk-gov-mirror/ministryofjustice.coat-coh-exploratory-analysis) | Streamlit dashboard for analysing the AWS Cost Optimisation Hub recommendations | 2026-12-23 |
@@ -1005,4 +1006,3 @@ Deleted dates with a \* are approximate, inferred from the last commit or archiv
 | [ONSdigital](https://github.com/ONSdigital) | [`aws-elb-replay`](https://github.com/uk-gov-mirror/ONSdigital.aws-elb-replay) | Replays AWS ELB logs | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`aws-graphql-dynamo-pager`](https://github.com/uk-gov-mirror/ONSdigital.aws-graphql-dynamo-pager) | Lamdba for providing non-sparse paging on top of dynamodb for a graphql api | 2026-10-27 |
 | [ONSdigital](https://github.com/ONSdigital) | [`aws_ips_db_terraform`](https://github.com/uk-gov-mirror/ONSdigital.aws_ips_db_terraform) | Terraform scripts to create a VPC in AWS to house a persistent db | 2026-10-27 |
-| [ONSdigital](https://github.com/ONSdigital) | [`babbage-automation`](https://github.com/uk-gov-mirror/ONSdigital.babbage-automation) | Automated testing suite for the babbage front end | 2026-10-27 |

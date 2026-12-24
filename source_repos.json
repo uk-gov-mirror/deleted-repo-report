@@ -32512,6 +32512,16 @@
     "original_url": "https://github.com/ministryofjustice/hmpps-probation-supervision-contacts-ui"
   },
   {
+    "deleted_on": "2026-12-24",
+    "description": "Interface for early termination from MPOP. (bootstrapped 2026-09-21)",
+    "full_name": "uk-gov-mirror/ministryofjustice.hmpps-probation-supervision-early-termination-ui",
+    "mirror_name": "ministryofjustice.hmpps-probation-supervision-early-termination-ui",
+    "mirror_url": "https://github.com/uk-gov-mirror/ministryofjustice.hmpps-probation-supervision-early-termination-ui",
+    "name": "hmpps-probation-supervision-early-termination-ui",
+    "org": "ministryofjustice",
+    "original_url": "https://github.com/ministryofjustice/hmpps-probation-supervision-early-termination-ui"
+  },
+  {
     "deleted_on": "2026-12-07",
     "description": "(bootstrapped 2025-12-04)",
     "full_name": "uk-gov-mirror/ministryofjustice.hmpps-probation-supervision-reminders-ui",
