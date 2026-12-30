@@ -14184,6 +14184,16 @@
     "original_url": "https://github.com/SkillsFundingAgency/das-employeraccounts"
   },
   {
+    "deleted_on": "2026-12-30",
+    "description": "Hub infrastructure resources for hub environments",
+    "full_name": "uk-gov-mirror/SkillsFundingAgency.das-hub-infrastructure",
+    "mirror_name": "SkillsFundingAgency.das-hub-infrastructure",
+    "mirror_url": "https://github.com/uk-gov-mirror/SkillsFundingAgency.das-hub-infrastructure",
+    "name": "das-hub-infrastructure",
+    "org": "SkillsFundingAgency",
+    "original_url": "https://github.com/SkillsFundingAgency/das-hub-infrastructure"
+  },
+  {
     "approximate_date_source": "archive.org-gh-repo",
     "deleted_on": "2020-11-11",
     "description": null,
